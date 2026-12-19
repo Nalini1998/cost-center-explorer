@@ -1,0 +1,222 @@
+{
+  "version": "2026-12-20",
+  "sources": [
+    {
+      "id": "labour-code-45-2019",
+      "title": "Bộ luật Lao động",
+      "actNumber": "45/2019/QH14",
+      "authority": "National Assembly",
+      "issuedDate": "2019-11-20",
+      "effectiveDate": "2021-01-01",
+      "endDate": null,
+      "topics": [
+        "labour",
+        "payroll",
+        "employment",
+        "contracts",
+        "overtime",
+        "leave"
+      ],
+      "statusNote": "MOJ legal database indicates partial invalidation; check amendment history and consolidated wording.",
+      "facts": [
+        "Government Portal lists the Code as issued 20 November 2019 and effective 1 January 2021.",
+        "The Code governs labour standards and employee/employer rights and obligations."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal",
+          "url": "https://chinhphu.vn/?classid=1&docid=198540&pageid=27160&typegroupid=3"
+        },
+        {
+          "label": "MOJ legal database",
+          "url": "https://vbpl.moj.gov.vn/bocongthuong/Pages/vbpq-vanbanlienquan.aspx?ItemID=139264"
+        }
+      ]
+    },
+    {
+      "id": "social-insurance-41-2024",
+      "title": "Luật Bảo hiểm xã hội",
+      "actNumber": "41/2024/QH15",
+      "authority": "National Assembly",
+      "issuedDate": "2024-06-29",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "topics": [
+        "social insurance",
+        "SI",
+        "payroll",
+        "contributions",
+        "benefits"
+      ],
+      "statusNote": "VSS English legal portal lists this instrument as valid; check implementing decrees and circulars.",
+      "facts": [
+        "Government Portal lists the Law as issued 29 June 2024 and effective 1 July 2025.",
+        "The Law replaces the 2014 Social Insurance Law from its effective date."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal",
+          "url": "https://chinhphu.vn/?docid=211199&pageid=27160"
+        },
+        {
+          "label": "Vietnam Social Security",
+          "url": "https://vss.gov.vn/english/legal/Pages/default.aspx?ItemID=3571"
+        }
+      ]
+    },
+    {
+      "id": "pit-law-109-2025",
+      "title": "Luật Thuế thu nhập cá nhân",
+      "actNumber": "109/2025/QH15",
+      "authority": "National Assembly",
+      "issuedDate": "2025-12-10",
+      "effectiveDate": "2026-07-01",
+      "endDate": null,
+      "topics": [
+        "PIT",
+        "tax",
+        "salary",
+        "wages",
+        "dependants",
+        "payroll"
+      ],
+      "statusNote": "Salary/wage provisions for resident individuals apply from the 2026 tax period. Amended by Law 09/2026/QH16; use consolidated text.",
+      "facts": [
+        "Government News identifies Law 109/2025/QH15 as the Law on Personal Income Tax, promulgated 10 December 2025 and effective 1 July 2026.",
+        "Salary and wage provisions for resident individuals apply from the 2026 tax period."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government News",
+          "url": "https://en.baochinhphu.vn/viet-nams-law-on-personal-income-tax-111261126151213405.htm"
+        },
+        {
+          "label": "Consolidated PIT text 112/VBHN-VPQH",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/112-vbhn-vpqh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "law-09-2026",
+      "title": "Law No. 09/2026/QH16 — tax-law amendments",
+      "actNumber": "09/2026/QH16",
+      "authority": "National Assembly",
+      "issuedDate": "2026-04-24",
+      "effectiveDate": "2026-04-24",
+      "endDate": null,
+      "topics": [
+        "PIT",
+        "tax",
+        "payroll"
+      ],
+      "statusNote": "Recorded as an amending law in consolidated PIT text 112/VBHN-VPQH. Check the amended articles in the consolidated document.",
+      "facts": [
+        "The consolidated PIT text identifies Law 09/2026/QH16 as an amending law, effective 24 April 2026."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Consolidated PIT text 112/VBHN-VPQH",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/112-vbhn-vpqh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "decree-293-2025",
+      "title": "Decree 293/2025/NĐ-CP — statutory minimum wages",
+      "actNumber": "293/2025/NĐ-CP",
+      "authority": "Government",
+      "issuedDate": "2025-11-10",
+      "effectiveDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "topics": [
+        "minimum wage",
+        "salary",
+        "payroll",
+        "region"
+      ],
+      "statusNote": "Applies through 31 December 2026 in this index; replaced by Decree 399/2026/NĐ-CP from 1 January 2027.",
+      "facts": [
+        "Government Portal lists the Decree as issued on 10 November 2025 and effective 1 January 2026.",
+        "Government News reports Region I minimum wage of VND 5,310,000 per month and VND 25,500 per hour."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal",
+          "url": "https://vanban.chinhphu.vn/?docid=215832&pageid=27160"
+        },
+        {
+          "label": "Government Policy Portal",
+          "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-293-2025-nd-cp-quy-dinh-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-119251110172808433.htm"
+        }
+      ]
+    },
+    {
+      "id": "decree-399-2026",
+      "title": "Decree 399/2026/NĐ-CP — minimum wages from 2027",
+      "actNumber": "399/2026/NĐ-CP",
+      "authority": "Government",
+      "issuedDate": null,
+      "effectiveDate": "2027-01-01",
+      "endDate": null,
+      "topics": [
+        "minimum wage",
+        "salary",
+        "payroll",
+        "region",
+        "2027"
+      ],
+      "statusNote": "Future-effective as of 20 December 2026. Do not apply before 1 January 2027.",
+      "facts": [
+        "Government News states that the Decree takes effect 1 January 2027 and replaces Decree 293/2025/NĐ-CP.",
+        "Government News reports monthly minimum wages from 2027: Region I VND 5,700,000; Region II VND 5,080,000; Region III VND 4,450,000; Region IV VND 4,040,000."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government News — Decree 399/2026/NĐ-CP",
+          "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm"
+        },
+        {
+          "label": "Government News — minimum wage summary",
+          "url": "https://xaydungchinhsach.chinhphu.vn/tang-luong-toi-thieu-vung-119261103154957063.htm"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-law-code",
+      "title": "Vietnam Law Code",
+      "actNumber": "Official codification portal",
+      "authority": "Ministry of Justice",
+      "issuedDate": null,
+      "effectiveDate": null,
+      "endDate": null,
+      "topics": [
+        "legal research",
+        "labour",
+        "payroll",
+        "PIT",
+        "social insurance"
+      ],
+      "statusNote": "Use as a discovery and cross-reference portal; open each underlying instrument and check status.",
+      "facts": [
+        "The Ministry of Justice announced the Vietnam Law Code as a free reference portal for valid legal documents."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Vietnam Law Code",
+          "url": "https://phapdien.moj.gov.vn/"
+        },
+        {
+          "label": "MOJ legal database",
+          "url": "https://vbpl.moj.gov.vn/"
+        }
+      ]
+    }
+  ]
+}
