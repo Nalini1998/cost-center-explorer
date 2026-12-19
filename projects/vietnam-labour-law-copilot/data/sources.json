@@ -233,7 +233,9 @@
       "statusNote": "Future-effective as of 20 December 2026. Do not apply before 1 January 2027.",
       "facts": [
         "Government News states that the Decree takes effect 1 January 2027 and replaces Decree 293/2025/NĐ-CP.",
-        "Government News reports monthly minimum wages from 2027: Region I VND 5,700,000; Region II VND 5,080,000; Region III VND 4,450,000; Region IV VND 4,040,000."
+        "Government News reports monthly minimum wages from 2027: Region I VND 5,700,000; Region II VND 5,080,000; Region III VND 4,450,000; Region IV VND 4,040,000.",
+        "The Government's official summary says employers should review labour contracts, collective bargaining agreements and internal wage regulations; they must not remove or reduce overtime, night-work, in-kind meal and other statutory pay benefits when adjusting to the new minimum wage.",
+        "More favourable agreed terms already in labour contracts, collective bargaining agreements or other lawful arrangements continue to apply unless the parties agree otherwise. The official summary cites examples of training-related work and hazardous/especially hazardous conditions; assess the full Decree and underlying rules before applying any premium."
       ],
       "fullTextImported": false,
       "officialSources": [
@@ -244,6 +246,10 @@
         {
           "label": "Government News — minimum wage summary",
           "url": "https://xaydungchinhsach.chinhphu.vn/tang-luong-toi-thieu-vung-119261103154957063.htm"
+        },
+        {
+          "label": "Government News — employer review obligations and preserved benefits",
+          "url": "https://cms.baochinhphu.vn/muc-luong-toi-thieu-tu-ngay-1-1-2027-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-102261103113728634.htm"
         }
       ]
     },
