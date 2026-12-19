@@ -1,6 +1,7 @@
 const db=require("../data/sources.json");
 function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();}
 function status(s,d){
+ if(s.currentStatus==="upcoming" || s.currentStatus==="superseded" || s.currentStatus==="partially_amended" || s.currentStatus==="reference")return s.currentStatus.toUpperCase();
  if(["Consolidated text","Reference portal"].includes(s.instrumentType))return "REFERENCE";
  if(s.effectiveDate&&s.effectiveDate>d)return "UPCOMING";
  if(s.endDate&&s.endDate<d)return "SUPERSEDED";
@@ -64,13 +65,13 @@ module.exports=async(req,res)=>{
   sources:records,checklist,reviewRequired:true,payrollWriteEnabled:false});
  const system=[
  "You are Vietnam Labour Law Copilot for HR, Payroll and C&B research.",
- "Use ONLY supplied official source records and selected verified facts; never use outside knowledge.",
+ "Use ONLY supplied official source records and selected verified facts; never use outside knowledge. Prefer Government legal text and cross-check with Thu Vien Phap Luat links where supplied.",
  "Never invent article numbers, clauses, legal wording, rates, thresholds or effective dates.",
  "Compute legal status against the supplied as-of date. Never apply a future-effective instrument early.",
  "Distinguish underlying instruments, consolidated texts and implementing instruments.",
  "When fullTextImported is false, state that article-level conclusions require checking the complete signed text.",
  "For amendment comparisons, state only differences supported by the supplied facts; otherwise list the chain and say detailed clause comparison is not supported.",
- "Cite material statements with [1], [2] matching retrieved record numbers and link official sources.",
+ "Cite material statements with [1], [2] matching retrieved record numbers. Provide both Government and Thu Vien Phap Luat links when available.",
  "Answer in the user's language: conclusion; applicable date/status; HR/payroll impact; citations; gaps; verification checklist.",
  "Research support only, not legal advice. Never instruct any system to change payroll or employee records."
  ].join(" ");
