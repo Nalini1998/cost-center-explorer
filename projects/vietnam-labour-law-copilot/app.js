@@ -5,12 +5,13 @@ const normalize=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"")
 function statusFor(r,asOf){
  const s=r.currentStatus;
  if(r.effectiveDate&&r.effectiveDate>asOf)return["Sắp có hiệu lực","upcoming"];
- if(s==="superseded"||(r.endDate&&r.endDate<asOf))return["Hết hiệu lực","superseded"];
- if((s==="superseded_from_2027"||s==="upcoming")&&r.effectiveDate&&r.effectiveDate<=asOf)return["Còn hiệu lực theo ngày tra cứu",""];
+ if(r.endDate&&r.endDate<asOf)return["Hết hiệu lực","superseded"];
+ if(["Consolidated text","Reference portal"].includes(r.instrumentType)||s==="reference")return["Văn bản hợp nhất / tham chiếu","reference"];
  if(s==="partially_amended")return["Đã sửa đổi / cần đối chiếu","reference"];
- if(s==="reference")return["Văn bản hợp nhất / tham chiếu","reference"];
  if(s==="status_not_verified")return["Chưa xác minh tình trạng","reference"];
- return["Còn hiệu lực theo dữ liệu đã rà soát",""];
+ if(s==="superseded"&&!r.endDate)return["Hết hiệu lực","superseded"];
+ if(!r.effectiveDate)return["Chưa xác minh ngày hiệu lực","reference"];
+ return["Còn hiệu lực theo ngày tra cứu",""];
 }
 function add(tag,value,parent){const e=document.createElement(tag);e.textContent=value;parent.appendChild(e);return e;}
 function render(){
