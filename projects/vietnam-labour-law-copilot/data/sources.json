@@ -1429,7 +1429,7 @@
         "PIT",
         "social insurance"
       ],
-      "statusNote": "Use as a discovery and cross-reference portal; open each underlying instrument and check status.",
+      "statusNote": "Cổng tra cứu và đối chiếu; không phải một văn bản được ban hành trong cửa sổ 5 năm.",
       "facts": [
         "The Ministry of Justice announced the Vietnam Law Code as a free reference portal for valid legal documents."
       ],
@@ -1443,7 +1443,10 @@
           "label": "MOJ legal database",
           "url": "https://vbpl.moj.gov.vn/"
         }
-      ]
+      ],
+      "instrumentType": "Reference portal",
+      "currentStatus": "reference",
+      "withinFiveYearWindow": false
     }
   ],
   "coverageNote": "Curated official metadata and selected verified facts for Vietnam HR/Payroll. Full statutory texts and complete article-level amendment history are not imported; provision-level conclusions require the signed text and its amendment chain.",
