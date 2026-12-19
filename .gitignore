@@ -1,0 +1,7 @@
+.vercel
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+COST_CENTER_IMPORT_ADMIN_KEY.txt
