@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cost Center Explorer</title></head>
+<body>
+  <p style="font:16px system-ui;padding:24px;color:#334155">Loading Cost Center Explorer…</p>
+  <script>
+    (async () => {
+      const response = await fetch("./index.html.gz.b64");
+      if (!response.ok) throw new Error("Could not load the application bundle.");
+      const encoded = (await response.text()).trim();
+      const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+      const html = await new Response(stream).text();
+      document.open();
+      document.write(html);
+      document.close();
+    })().catch(error => {
+      document.body.innerHTML = "<p style='font:16px system-ui;padding:24px;color:#991b1b'>The application could not be loaded: " + String(error.message || error) + "</p>";
+    });
+  </script>
+</body>
+</html>
