@@ -2,6 +2,13 @@
 
 A source-first Vietnam HR/Payroll toolkit by Võ Thị Minh Thương.
 
+## Production links
+- [Vietnam Labour Law Copilot](https://vietnam-labour-law-copilot.vercel.app/)
+- [Payroll Change Impact Agent](https://vietnam-labour-law-copilot.vercel.app/payroll-impact.html)
+- [2026 PIT Calculator](https://vietnam-labour-law-copilot.vercel.app/pit-calculator.html)
+- [Social Insurance Calculator](https://vietnam-labour-law-copilot.vercel.app/si-calculator.html)
+- [Team Building Expense Planner](https://vietnam-labour-law-copilot.vercel.app/team-expense.html)
+
 ## Pages
 - `/` — Legal source register, as-of-date status, amendment chain, AI research and verification checklist.
 - `/payroll-impact.html` — Payroll Change Impact Agent for the 2027 regional minimum-wage change.
