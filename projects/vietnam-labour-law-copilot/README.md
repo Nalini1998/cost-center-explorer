@@ -2,6 +2,8 @@
 
 A source-first research workspace for Vietnam HR, Payroll and C&B.
 
+**Live MVP:** https://vietnam-labour-law-copilot.vercel.app
+
 ## MVP
 - Searches a curated register of official legal instruments.
 - Evaluates applicability by an as-of date.
@@ -19,6 +21,9 @@ A source-first research workspace for Vietnam HR, Payroll and C&B.
 
 ## AI configuration
 Set `AI_GATEWAY_MODEL` to a live Vercel AI Gateway model ID. On Vercel deployments, use OIDC authentication; for local development, set `AI_GATEWAY_API_KEY`. Never commit credentials.
+
+## Next agent concept
+See [Payroll Change Impact Agent](agents/payroll-change-impact-agent/README.md) for the initial product blueprint.
 
 ## Limitations
 This is an independent portfolio project, not legal advice or a complete legal corpus. Source records contain metadata and selected verified facts, not full statutory text. Check official instruments, amendment chains and implementing guidance before any payroll decision. Do not upload confidential employee data.
