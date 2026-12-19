@@ -2,237 +2,87 @@
   "version": "2026-12-20.2",
   "sources": [
     {
-      "id": "labour-code-45-2019",
-      "title": "Bộ luật Lao động",
-      "actNumber": "45/2019/QH14",
-      "authority": "National Assembly",
-      "issuedDate": "2019-11-20",
-      "effectiveDate": "2021-01-01",
+      "id": "law-52-2026",
+      "title": "Luật 52/2026/QH16 — sửa đổi Bộ luật Lao động và Luật Việc làm",
+      "actNumber": "52/2026/QH16",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2026-11-21",
+      "effectiveDate": "2027-03-01",
       "endDate": null,
+      "currentStatus": "upcoming",
+      "withinFiveYearWindow": true,
       "topics": [
         "labour",
-        "payroll",
         "employment",
-        "contracts",
-        "overtime",
-        "leave"
+        "foreign workers",
+        "subcontracting",
+        "salary",
+        "HR"
       ],
-      "statusNote": "Partially amended. Consolidated Text 18/VBHN-VPQH (12 February 2026) includes Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15. Law 52/2026/QH16 is a further amendment effective 1 March 2027; it is not yet effective as of 20 December 2026.",
+      "statusNote": "Chưa có hiệu lực tại ngày 20/12/2026; hiệu lực từ 01/03/2027. Không áp dụng sớm cho kỳ lương trước ngày hiệu lực.",
       "facts": [
-        "Issued 20 November 2019; effective 1 January 2021.",
-        "Consolidated Text 18/VBHN-VPQH dated 12 February 2026 records amendments by Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15.",
-        "Law 52/2026/QH16 further amends selected provisions and takes effect 1 March 2027; not effective on 20 December 2026."
+        "Ban hành ngày 21/11/2026; có hiệu lực 01/03/2027.",
+        "Sửa đổi, bổ sung một số điều của Bộ luật Lao động và Luật Việc làm; cần đối chiếu nội dung từng điều của bản ký chính thức trước khi thay đổi quy trình."
       ],
+      "amends": [],
+      "amendmentReferences": [],
       "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Government Portal — Labour Code",
-          "url": "https://chinhphu.vn/?classid=1&docid=198540&pageid=27160&typegroupid=3"
-        },
-        {
-          "label": "Consolidated Text 18/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
-        },
-        {
-          "label": "Law 52/2026/QH16",
+          "label": "Chính phủ: Luật 52/2026/QH16",
           "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
-        }
-      ],
-      "amendmentReferences": [
-        {
-          "actNumber": "71/2025/QH15",
-          "effectiveDate": "2026-01-01",
-          "status": "effective"
         },
         {
-          "actNumber": "124/2025/QH15",
-          "effectiveDate": "2026-01-01",
-          "status": "effective"
-        },
-        {
-          "actNumber": "113/2025/QH15",
-          "effectiveDate": "2026-07-01",
-          "status": "effective"
-        },
-        {
-          "actNumber": "52/2026/QH16",
-          "effectiveDate": "2027-03-01",
-          "status": "upcoming"
+          "label": "Thư Viện Pháp Luật: bản PDF Luật 52/2026/QH16",
+          "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/lao-dong-tien-luong/nguyenthituuyen/2026-12-05/luat-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-hoat-dong-chu-thap-do-va-luat-viec-lam-2026.pdf"
         }
       ]
     },
     {
-      "id": "social-insurance-41-2024",
-      "title": "Luật Bảo hiểm xã hội",
-      "actNumber": "41/2024/QH15",
-      "authority": "National Assembly",
-      "issuedDate": "2024-06-29",
-      "effectiveDate": "2025-07-01",
+      "id": "law-53-2026",
+      "title": "Luật 53/2026/QH16 — sửa đổi Luật Bảo hiểm xã hội",
+      "actNumber": "53/2026/QH16",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2026-11-21",
+      "effectiveDate": "2027-03-01",
       "endDate": null,
+      "currentStatus": "upcoming",
+      "withinFiveYearWindow": true,
       "topics": [
         "social insurance",
         "SI",
-        "payroll",
+        "eligibility",
         "contributions",
-        "benefits"
+        "benefits",
+        "payroll"
       ],
-      "statusNote": "Amended by Laws 73/2025/QH15, 84/2025/QH15, 113/2025/QH15, 142/2025/QH15 and Law 53/2026/QH16. Law 53/2026/QH16 takes effect 1 March 2027 and is upcoming as of 20 December 2026.",
+      "statusNote": "Chưa có hiệu lực tại ngày 20/12/2026; hiệu lực từ 01/03/2027. Không áp dụng trước ngày này.",
       "facts": [
-        "Government Portal lists the Law as issued 29 June 2024 and effective 1 July 2025.",
-        "The Law replaces the 2014 Social Insurance Law from its effective date."
+        "Ban hành ngày 21/11/2026; có hiệu lực 01/03/2027.",
+        "Sửa đổi Luật BHXH 41/2024/QH15 đã được sửa đổi bởi các luật 73/2025, 84/2025, 113/2025 và 142/2025.",
+        "Cần dùng cùng Văn bản hợp nhất 19/VBHN-VPQH và kiểm tra điều khoản chuyển tiếp."
       ],
+      "amends": [],
+      "amendmentReferences": [],
       "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Government Portal — Law 41/2024/QH15",
-          "url": "https://chinhphu.vn/?docid=211199&pageid=27160"
-        },
-        {
-          "label": "Vietnam Social Security",
-          "url": "https://vss.gov.vn/english/legal/Pages/default.aspx?ItemID=3571"
-        },
-        {
-          "label": "Law 53/2026/QH16",
+          "label": "Chính phủ: Luật 53/2026/QH16",
           "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
-        }
-      ],
-      "amendmentReferences": [
-        {
-          "actNumber": "73/2025/QH15",
-          "status": "referenced in Law 53/2026 preamble"
         },
         {
-          "actNumber": "84/2025/QH15",
-          "status": "referenced in Law 53/2026 preamble"
+          "label": "Thư Viện Pháp Luật: Luật 53/2026/QH16",
+          "url": "https://m.thuvienphapluat.vn/van-ban/Bao-hiem/Luat-Bao-hiem-xa-hoi-sua-doi-2026-so-53-2026-QH16-688192.aspx"
         },
         {
-          "actNumber": "113/2025/QH15",
-          "status": "referenced in Law 53/2026 preamble"
-        },
-        {
-          "actNumber": "142/2025/QH15",
-          "status": "referenced in Law 53/2026 preamble"
-        },
-        {
-          "actNumber": "53/2026/QH16",
-          "effectiveDate": "2027-03-01",
-          "status": "upcoming"
+          "label": "Thư Viện Pháp Luật: Bản PDF Luật 53/2026/QH16",
+          "url": "https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf"
         }
       ]
-    },
-    {
-      "id": "pit-law-109-2025",
-      "title": "Luật Thuế thu nhập cá nhân",
-      "actNumber": "109/2025/QH15",
-      "authority": "National Assembly",
-      "issuedDate": "2025-12-10",
-      "effectiveDate": "2026-07-01",
-      "endDate": null,
-      "topics": [
-        "PIT",
-        "tax",
-        "salary",
-        "wages",
-        "dependants",
-        "payroll"
-      ],
-      "statusNote": "Salary/wage income of resident individuals applies from the 2026 tax period. Read together with Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.",
-      "facts": [
-        "Issued 10 December 2025; effective 1 July 2026.",
-        "Salary/wage income provisions for resident individuals apply from the 2026 tax period.",
-        "Monthly progressive bands are 5%, 10%, 20%, 30% and 35% at taxable-income portions up to VND 10m, over 10m–30m, over 30m–60m, over 60m–100m and over 100m.",
-        "Monthly personal and dependant deductions are VND 15.5m and VND 6.2m. Verify eligibility and exact scope in the full Law and implementing guidance."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Government Portal — Law 109/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216495&orggroupid=1&pageid=27160"
-        },
-        {
-          "label": "Consolidated PIT Text 112/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?docid=218215&pageid=27160"
-        },
-        {
-          "label": "Government News — PIT bands",
-          "url": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-bieu-thue-thu-nhap-ca-nhan-luy-tien-tung-phan-119260327091407544.htm"
-        }
-      ]
-    },
-    {
-      "id": "law-09-2026",
-      "title": "Luật 09/2026/QH16 — sửa đổi các luật thuế",
-      "actNumber": "09/2026/QH16",
-      "authority": "Quốc hội",
-      "issuedDate": "2026-04-24",
-      "effectiveDate": "2026-04-24",
-      "endDate": null,
-      "topics": [
-        "PIT",
-        "VAT",
-        "CIT",
-        "tax",
-        "payroll"
-      ],
-      "statusNote": "Sửa đổi một số điều của Luật Thuế TNCN, Luật Thuế GTGT, Luật Thuế TNDN và Luật Thuế TTĐB; đã được ghi nhận tại 112/VBHN-VPQH.",
-      "facts": [
-        "Ban hành và có hiệu lực ngày 24/04/2026.",
-        "Được liệt kê trong phần căn cứ của Văn bản hợp nhất 112/VBHN-VPQH về Luật Thuế TNCN."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật 09/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?docid=218095&pageid=27160&typegroupid=3"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 112/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx"
-        }
-      ],
-      "instrumentType": "Law",
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "amends": [],
-      "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
-    },
-    {
-      "id": "decree-293-2025",
-      "title": "Nghị định 293/2025/NĐ-CP — mức lương tối thiểu 2026",
-      "actNumber": "293/2025/NĐ-CP",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2025-11-10",
-      "effectiveDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "topics": [
-        "minimum wage",
-        "salary",
-        "payroll",
-        "2026"
-      ],
-      "statusNote": "Áp dụng trong năm 2026; được thay thế từ 01/01/2027 bởi Nghị định 399/2026/NĐ-CP.",
-      "facts": [
-        "Vùng I: 5.310.000 đồng/tháng; Vùng II: 4.730.000 đồng/tháng; Vùng III: 4.140.000 đồng/tháng; Vùng IV: 3.700.000 đồng/tháng.",
-        "Có hiệu lực từ 01/01/2026 đến hết 31/12/2026."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Chính phủ: Nghị định 293/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=215832&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Tình trạng Nghị định 293/2025/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/nghi-dinh-2932025ndcp-ve-luong-toi-thieu-vung-con-hieu-luc-khong-khi-nao-het-hieu-luc-235567.html"
-        }
-      ],
-      "instrumentType": "Decree",
-      "currentStatus": "superseded_from_2027",
-      "withinFiveYearWindow": true,
-      "amends": [],
-      "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
     },
     {
       "id": "decree-399-2026",
@@ -273,174 +123,119 @@
       "lastCheckedAt": "2026-12-20"
     },
     {
-      "id": "vietnam-law-code",
-      "title": "Vietnam Law Code",
-      "actNumber": "Official codification portal",
-      "authority": "Ministry of Justice",
-      "issuedDate": null,
-      "effectiveDate": null,
+      "id": "decree-393-2026",
+      "title": "Nghị định 393/2026/NĐ-CP — người lao động nước ngoài",
+      "actNumber": "393/2026/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2026-10-20",
+      "effectiveDate": "2026-12-05",
       "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
       "topics": [
-        "legal research",
-        "labour",
-        "payroll",
-        "PIT",
-        "social insurance"
+        "foreign workers",
+        "work permit",
+        "expatriate payroll",
+        "HR"
       ],
-      "statusNote": "Use as a discovery and cross-reference portal; open each underlying instrument and check status.",
+      "statusNote": "Văn bản hiện hành từ 05/12/2026; thay thế Nghị định 219/2025/NĐ-CP.",
       "facts": [
-        "The Ministry of Justice announced the Vietnam Law Code as a free reference portal for valid legal documents."
+        "Ban hành ngày 20/10/2026; có hiệu lực 05/12/2026.",
+        "Quy định về điều kiện, trình tự và thủ tục cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và xác nhận không thuộc diện cấp giấy phép lao động."
       ],
+      "amends": [],
+      "amendmentReferences": [],
       "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Vietnam Law Code",
-          "url": "https://phapdien.moj.gov.vn/"
+          "label": "Chính phủ: Nghị định 393/2026/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=220059&pageid=27160"
         },
         {
-          "label": "MOJ legal database",
-          "url": "https://vbpl.moj.gov.vn/"
+          "label": "Chính phủ: Công báo điện tử",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-393-2026-nd-cp-470855/69924.htm"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
         }
       ]
     },
     {
-      "id": "labour-code-consolidated-18-2026",
-      "title": "Consolidated Labour Code",
-      "actNumber": "18/VBHN-VPQH",
-      "instrumentType": "Consolidated text",
-      "authority": "Office of the National Assembly",
-      "issuedDate": "2026-02-12",
-      "effectiveDate": null,
+      "id": "decree-253-2026",
+      "title": "Nghị định 253/2026/NĐ-CP — hướng dẫn thuế TNCN",
+      "actNumber": "253/2026/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2026-06-30",
+      "effectiveDate": "2026-07-01",
       "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
       "topics": [
-        "labour",
-        "consolidated text",
-        "amendments",
-        "employment",
-        "contracts",
+        "PIT",
+        "personal income tax",
+        "salary",
+        "withholding",
         "payroll"
       ],
-      "statusNote": "Consolidates Labour Code 45/2019/QH14 with Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15. Does not include later Law 52/2026/QH16.",
+      "statusNote": "Hướng dẫn Luật Thuế TNCN 109/2025/QH15; cần đọc cùng Luật 09/2026/QH16 và Thông tư 87/2026/TT-BTC.",
       "facts": [
-        "Issued 12 February 2026 by the Office of the National Assembly.",
-        "The preamble identifies the three amending laws included in the consolidation.",
-        "Law 52/2026/QH16 was promulgated later and is not reflected in this consolidated text."
+        "Ban hành ngày 30/06/2026; có hiệu lực 01/07/2026.",
+        "Quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân."
       ],
+      "amends": [],
+      "amendmentReferences": [],
       "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Government Portal — 18/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
+          "label": "Chính phủ: Nghị định 253/2026/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: PDF Nghị định 253/2026/NĐ-CP",
+          "url": "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/TTTT/260702/2026.06.30_N%C4%90%20253_2026_ND-CP_Thue%20TNCN.pdf"
         }
       ]
     },
     {
-      "id": "labour-amendment-52-2026",
-      "title": "Law 52/2026/QH16 — Labour Code and other laws amendment",
-      "actNumber": "52/2026/QH16",
-      "instrumentType": "Law",
-      "authority": "National Assembly",
-      "issuedDate": "2026-11-21",
-      "effectiveDate": "2027-03-01",
+      "id": "circular-87-2026",
+      "title": "Thông tư 87/2026/TT-BTC — hướng dẫn thuế TNCN",
+      "actNumber": "87/2026/TT-BTC",
+      "instrumentType": "Circular",
+      "authority": "Bộ Tài chính",
+      "issuedDate": "2026-06-30",
+      "effectiveDate": "2026-07-01",
       "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
       "topics": [
-        "labour",
-        "employment",
-        "labour code",
-        "amendment",
-        "2027"
+        "PIT",
+        "personal income tax",
+        "salary",
+        "withholding",
+        "payroll"
       ],
-      "statusNote": "Upcoming as of 20 December 2026. Do not apply before 1 March 2027. Review the signed Law for provision-level detail.",
-      "amends": [
-        "45/2019/QH14"
-      ],
+      "statusNote": "Hướng dẫn thi hành Luật Thuế TNCN 109/2025/QH15 và Nghị định 253/2026/NĐ-CP.",
       "facts": [
-        "Issued 21 November 2026; effective 1 March 2027.",
-        "The signed Law amends selected Labour Code provisions and other laws. The full provision-by-provision comparison is not indexed here.",
-        "Do not infer the complete contract or payroll impact from the Act title alone."
+        "Ban hành ngày 30/06/2026; có hiệu lực 01/07/2026.",
+        "Cần đọc cùng Luật Thuế TNCN và Nghị định hướng dẫn tương ứng."
       ],
+      "amends": [],
+      "amendmentReferences": [],
       "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Government Portal — Law 52/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
+          "label": "Chính phủ: Thông tư 87/2026/TT-BTC",
+          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160"
         },
         {
-          "label": "Signed Law PDF",
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso52suadoibosungmotsodieucuablld_luat.signed.pdf"
-        }
-      ]
-    },
-    {
-      "id": "social-insurance-amendment-53-2026",
-      "title": "Law 53/2026/QH16 — Social Insurance Law amendment",
-      "actNumber": "53/2026/QH16",
-      "instrumentType": "Law",
-      "authority": "National Assembly",
-      "issuedDate": "2026-11-21",
-      "effectiveDate": "2027-03-01",
-      "endDate": null,
-      "topics": [
-        "social insurance",
-        "SI",
-        "eligibility",
-        "employer obligations",
-        "benefits",
-        "2027"
-      ],
-      "statusNote": "Upcoming as of 20 December 2026. Do not apply before 1 March 2027. Selected official summaries are indexed; verify the signed law and implementing instruments.",
-      "amends": [
-        "41/2024/QH15"
-      ],
-      "facts": [
-        "Issued 21 November 2026; effective 1 March 2027.",
-        "Government summaries describe changes to compulsory-SI participant categories and selected employer/employee responsibilities.",
-        "The Law clarifies certain continued-compulsory-contribution cases, one-time voluntary contributions for missing periods, employer SI responsibility during employee sick leave, and calculation of certain retirement lump-sum benefits.",
-        "Summary only; not a complete article-level comparison."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Government Portal — Law 53/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
-        },
-        {
-          "label": "Signed Law PDF",
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat53sdbsluatbaohiemxahoi_0001.signed.pdf"
-        },
-        {
-          "label": "Government News — SI law changes",
-          "url": "https://xaydungchinhsach.chinhphu.vn/dieu-chinh-nhieu-quy-dinh-ve-dong-bhxh-va-huong-luong-huu-119261216160104058.htm"
-        }
-      ]
-    },
-    {
-      "id": "social-insurance-decree-158-2025",
-      "title": "Decree 158/2025/NĐ-CP — compulsory social insurance",
-      "actNumber": "158/2025/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government",
-      "issuedDate": "2025-06-25",
-      "effectiveDate": "2025-07-01",
-      "endDate": null,
-      "topics": [
-        "social insurance",
-        "SI",
-        "compulsory SI",
-        "payroll",
-        "contributions",
-        "eligibility"
-      ],
-      "statusNote": "Implementing decree for compulsory SI under Law 41/2024/QH15. Full provision text and subsequent guidance are not imported.",
-      "facts": [
-        "Issued 25 June 2025; effective 1 July 2025.",
-        "Use with Law 41/2024/QH15 and later amendments or implementing guidance relevant to the case."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Government Portal — Decree 158/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=214271&pageid=27160"
+          "label": "Thư Viện Pháp Luật: PDF Thông tư 87/2026/TT-BTC",
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/2026-NVPD/thong-tu-87-2026.pdf"
         }
       ]
     },
@@ -483,158 +278,67 @@
       "lastCheckedAt": "2026-12-20"
     },
     {
-      "id": "pit-decree-253-2026",
-      "title": "Decree 253/2026/NĐ-CP — PIT implementation",
-      "actNumber": "253/2026/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government",
-      "issuedDate": "2026-06-30",
-      "effectiveDate": "2026-07-01",
+      "id": "law-09-2026",
+      "title": "Luật 09/2026/QH16 — sửa đổi các luật thuế",
+      "actNumber": "09/2026/QH16",
+      "authority": "Quốc hội",
+      "issuedDate": "2026-04-24",
+      "effectiveDate": "2026-04-24",
       "endDate": null,
       "topics": [
         "PIT",
+        "VAT",
+        "CIT",
         "tax",
-        "salary",
-        "wages",
-        "withholding",
         "payroll"
       ],
-      "statusNote": "Implementing decree for the Personal Income Tax Law. Full text and subsequent amendments must be checked.",
+      "statusNote": "Sửa đổi một số điều của Luật Thuế TNCN, Luật Thuế GTGT, Luật Thuế TNDN và Luật Thuế TTĐB; đã được ghi nhận tại 112/VBHN-VPQH.",
       "facts": [
-        "Issued 30 June 2026; effective 1 July 2026.",
-        "Provides implementation details for the 2025 Personal Income Tax Law."
+        "Ban hành và có hiệu lực ngày 24/04/2026.",
+        "Được liệt kê trong phần căn cứ của Văn bản hợp nhất 112/VBHN-VPQH về Luật Thuế TNCN."
       ],
       "fullTextImported": false,
       "officialSources": [
         {
-          "label": "Government Portal — Decree 253/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4"
-        }
-      ]
-    },
-    {
-      "id": "pit-circular-87-2026",
-      "title": "Circular 87/2026/TT-BTC — detailed PIT guidance",
-      "actNumber": "87/2026/TT-BTC",
-      "instrumentType": "Circular",
-      "authority": "Ministry of Finance",
-      "issuedDate": "2026-06-30",
-      "effectiveDate": "2026-07-01",
-      "endDate": null,
-      "topics": [
-        "PIT",
-        "tax",
-        "salary",
-        "wages",
-        "payroll",
-        "withholding"
-      ],
-      "statusNote": "Guidance under the 2025 PIT Law and Decree 253/2026/NĐ-CP. Full text is not imported.",
-      "facts": [
-        "Issued 30 June 2026; effective 1 July 2026.",
-        "The Circular details provisions under the 2025 PIT Law and Decree 253/2026/NĐ-CP."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Government Portal — Circular 87/2026/TT-BTC",
-          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160&typegroupid=6"
-        }
-      ]
-    },
-    {
-      "id": "minimum-wage-399-2026",
-      "title": "Decree 399/2026/NĐ-CP — regional minimum wages from 2027",
-      "actNumber": "399/2026/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government",
-      "issuedDate": "2026-11-02",
-      "effectiveDate": "2027-01-01",
-      "endDate": null,
-      "topics": [
-        "minimum wage",
-        "regional minimum wage",
-        "salary",
-        "payroll",
-        "2027"
-      ],
-      "statusNote": "Upcoming as of 20 December 2026. Replaces Decree 293/2025/NĐ-CP from 1 January 2027. Region is determined by the employer's actual operating location and the Decree appendix.",
-      "facts": [
-        "Issued 2 November 2026; effective 1 January 2027 and replaces Decree 293/2025/NĐ-CP.",
-        "2027 monthly/hourly minimum wages: Region I VND 5,700,000 / 27,400; Region II VND 5,080,000 / 24,400; Region III VND 4,450,000 / 21,400; Region IV VND 4,040,000 / 19,400.",
-        "Monthly increase versus 2026: Region I +VND 390,000; Region II +VND 350,000; Region III +VND 310,000; Region IV +VND 340,000.",
-        "The Decree contains the locality/region appendix; confirm actual employer operating location against that appendix."
-      ],
-      "fullTextImported": false,
-      "officialSources": [
-        {
-          "label": "Government Portal — Decree 399/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=220166&pageid=27160&typegroupid=4"
+          "label": "Chính phủ: Luật 09/2026/QH16",
+          "url": "https://vanban.chinhphu.vn/?docid=218095&pageid=27160&typegroupid=3"
         },
         {
-          "label": "Government News — regional wage figures",
-          "url": "https://baochinhphu.vn/muc-luong-toi-thieu-tu-ngay-1-1-2027-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-102261103113728634.htm"
-        },
-        {
-          "label": "Government News — locality appendix",
-          "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-01-01-2027-119261103153601628.htm"
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 112/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx"
         }
-      ]
-    },
-    {
-      "id": "decree-12-2022",
-      "title": "Nghị định 12/2022/NĐ-CP — xử phạt vi phạm hành chính lĩnh vực lao động, BHXH",
-      "actNumber": "12/2022/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2022-01-17",
-      "effectiveDate": "2022-01-17",
-      "endDate": null,
+      ],
+      "instrumentType": "Law",
       "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "amends": [],
+      "amendmentReferences": [],
+      "lastCheckedAt": "2026-12-20"
+    },
+    {
+      "id": "labor-consolidated-18-2026",
+      "title": "Văn bản hợp nhất 18/VBHN-VPQH — Bộ luật Lao động",
+      "actNumber": "18/VBHN-VPQH",
+      "instrumentType": "Consolidated text",
+      "authority": "Văn phòng Quốc hội",
+      "issuedDate": "2026-02-12",
+      "effectiveDate": null,
+      "endDate": null,
+      "currentStatus": "reference",
       "withinFiveYearWindow": true,
       "topics": [
         "labour",
         "employment",
-        "social insurance",
-        "administrative penalties",
-        "payroll"
-      ],
-      "statusNote": "Văn bản xử phạt hành chính trong lĩnh vực lao động và BHXH; cần đọc cùng văn bản sửa đổi/bổ sung còn hiệu lực.",
-      "facts": [
-        "Ban hành và có hiệu lực ngày 17/01/2022.",
-        "Phạm vi gồm vi phạm hành chính về lao động, bảo hiểm xã hội và người lao động Việt Nam đi làm việc ở nước ngoài."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?docid=205182&lang=vi&pageid=27160"
-        }
-      ]
-    },
-    {
-      "id": "decree-38-2022",
-      "title": "Nghị định 38/2022/NĐ-CP — mức lương tối thiểu",
-      "actNumber": "38/2022/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2022-06-12",
-      "effectiveDate": "2022-07-01",
-      "endDate": "2024-06-30",
-      "currentStatus": "superseded",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "minimum wage",
         "salary",
+        "contracts",
+        "overtime",
+        "leave",
         "payroll"
       ],
-      "statusNote": "Đã được thay thế từ 01/07/2024 bởi Nghị định 74/2024/NĐ-CP.",
+      "statusNote": "Văn bản hợp nhất để tra cứu Bộ luật Lao động và các luật sửa đổi được liệt kê; Luật 52/2026/QH16 ban hành sau đó, có hiệu lực 01/03/2027, cần được đối chiếu riêng.",
       "facts": [
-        "Quy định mức lương tối thiểu tháng và giờ đối với người lao động làm việc theo hợp đồng lao động.",
-        "Có hiệu lực từ 01/07/2022; áp dụng đến hết 30/06/2024."
+        "Ban hành ngày 12/02/2026.",
+        "Hợp nhất Bộ luật Lao động 45/2019/QH14 và các luật sửa đổi được liệt kê trong phần mở đầu."
       ],
       "amends": [],
       "amendmentReferences": [],
@@ -642,391 +346,64 @@
       "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=205950&pageid=27160"
+          "label": "Chính phủ: Văn bản hợp nhất 18/VBHN-VPQH",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
         },
         {
-          "label": "Thư Viện Pháp Luật: Nghị định 38/2022/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-38-2022-ND-CP-muc-luong-toi-thieu-nguoi-lao-dong-lam-viec-theo-hop-dong-515984.aspx"
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 18/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 125/VBHN-VPQH (27/08/2025)",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx"
         }
       ]
     },
     {
-      "id": "decree-13-2023",
-      "title": "Nghị định 13/2023/NĐ-CP — bảo vệ dữ liệu cá nhân",
-      "actNumber": "13/2023/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2023-04-17",
-      "effectiveDate": "2023-07-01",
-      "endDate": "2025-12-31",
-      "currentStatus": "superseded",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "personal data",
-        "employee data",
-        "HR privacy",
-        "data protection"
-      ],
-      "statusNote": "Đã được thay thế từ 01/01/2026 bởi Nghị định 356/2025/NĐ-CP.",
-      "facts": [
-        "Ban hành ngày 17/04/2023, có hiệu lực từ 01/07/2023.",
-        "Là văn bản trước đây về bảo vệ dữ liệu cá nhân; không dùng làm căn cứ hiện hành sau 31/12/2025."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?docid=207759&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: bản PDF văn bản",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/HT/nd-bao-ve-du-lieu-ca-nhan.pdf"
-        }
-      ]
-    },
-    {
-      "id": "decree-70-2023",
-      "title": "Nghị định 70/2023/NĐ-CP — sửa đổi quy định về lao động nước ngoài",
-      "actNumber": "70/2023/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2023-09-18",
-      "effectiveDate": "2023-09-18",
-      "endDate": "2025-08-06",
-      "currentStatus": "superseded",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "foreign workers",
-        "work permit",
-        "expatriate payroll",
-        "HR"
-      ],
-      "statusNote": "Sửa đổi Nghị định 152/2020/NĐ-CP; các quy định sau đó được thay thế bởi khung Nghị định 219/2025 và Nghị định 393/2026.",
-      "facts": [
-        "Ban hành và có hiệu lực ngày 18/09/2023.",
-        "Liên quan hồ sơ, điều kiện và thủ tục cấp giấy phép lao động cho người nước ngoài."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=208673&orggroupid=2&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Nghị định 70/2023/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-70-2023-ND-CP-sua-doi-Nghi-dinh-152-2020-ND-CP-lao-dong-nuoc-ngoai-579513.aspx"
-        }
-      ]
-    },
-    {
-      "id": "decree-74-2024",
-      "title": "Nghị định 74/2024/NĐ-CP — mức lương tối thiểu",
-      "actNumber": "74/2024/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2024-06-30",
-      "effectiveDate": "2024-07-01",
-      "endDate": "2025-12-31",
-      "currentStatus": "superseded",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "minimum wage",
-        "salary",
-        "payroll"
-      ],
-      "statusNote": "Được thay thế từ 01/01/2026 bởi Nghị định 293/2025/NĐ-CP.",
-      "facts": [
-        "Quy định lương tối thiểu tháng và giờ cho người lao động làm việc theo hợp đồng lao động.",
-        "Có hiệu lực từ 01/07/2024."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=210536&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Nghị định 74/2024/NĐ-CP",
-          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-74-2024-ND-CP-muc-luong-toi-thieu-lao-dong-lam-viec-theo-hop-dong-603278.aspx"
-        }
-      ]
-    },
-    {
-      "id": "law-41-2024",
-      "title": "Luật Bảo hiểm xã hội 2024",
-      "actNumber": "41/2024/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2024-06-29",
-      "effectiveDate": "2025-07-01",
+      "id": "si-consolidated-19-2026",
+      "title": "Văn bản hợp nhất 19/VBHN-VPQH — Luật Bảo hiểm xã hội",
+      "actNumber": "19/VBHN-VPQH",
+      "instrumentType": "Consolidated text",
+      "authority": "Văn phòng Quốc hội",
+      "issuedDate": "2026-02-12",
+      "effectiveDate": null,
       "endDate": null,
-      "currentStatus": "partially_amended",
+      "currentStatus": "reference",
       "withinFiveYearWindow": true,
       "topics": [
         "social insurance",
         "SI",
-        "payroll",
         "contributions",
-        "eligibility",
-        "benefits"
+        "benefits",
+        "payroll"
       ],
-      "statusNote": "Văn bản nền hiện hành, được hợp nhất tại 19/VBHN-VPQH năm 2026 và sửa đổi bởi các luật được liệt kê trong văn bản hợp nhất; Luật 53/2026/QH16 có hiệu lực từ 01/03/2027.",
+      "statusNote": "Bản hợp nhất Luật BHXH 41/2024/QH15 và các luật sửa đổi được ghi nhận trong phần mở đầu; Luật 53/2026/QH16 ban hành sau văn bản này và có hiệu lực từ 01/03/2027.",
       "facts": [
-        "Ban hành ngày 29/06/2024; có hiệu lực từ 01/07/2025.",
-        "Quy định đối tượng tham gia, căn cứ đóng, các chế độ BHXH bắt buộc và tự nguyện, quỹ BHXH và trách nhiệm thực hiện."
+        "Ban hành ngày 12/02/2026.",
+        "Phần mở đầu ghi nhận các luật sửa đổi 73/2025, 84/2025, 113/2025 và 142/2025."
       ],
       "amends": [],
-      "amendmentReferences": [
-        {
-          "actNumber": "73/2025/QH15",
-          "effectiveDate": "2026-01-01"
-        },
-        {
-          "actNumber": "84/2025/QH15",
-          "effectiveDate": "2025-07-01"
-        },
-        {
-          "actNumber": "113/2025/QH15",
-          "effectiveDate": "2026-07-01"
-        },
-        {
-          "actNumber": "142/2025/QH15",
-          "effectiveDate": "2026-03-01"
-        },
-        {
-          "actNumber": "53/2026/QH16",
-          "effectiveDate": "2027-03-01",
-          "status": "upcoming"
-        }
-      ],
+      "amendmentReferences": [],
       "fullTextImported": false,
       "lastCheckedAt": "2026-12-20",
       "officialSources": [
-        {
-          "label": "Chính phủ: Luật 41/2024/QH15",
-          "url": "https://vanban.chinhphu.vn/?docid=211199&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Luật BHXH 2024",
-          "url": "https://m.thuvienphapluat.vn/van-ban/bao-hiem/luat-bao-hiem-xa-hoi-2024-557190.aspx"
-        },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 19/VBHN-VPQH",
           "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Bài giới thiệu bản hợp nhất 19",
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/107260/van-ban-hop-nhat-luat-bao-hiem-xa-hoi-moi-nhat-2026"
         }
       ]
     },
     {
-      "id": "law-50-2024",
-      "title": "Luật Công đoàn 2024",
-      "actNumber": "50/2024/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2024-11-27",
-      "effectiveDate": "2025-07-01",
-      "endDate": null,
-      "currentStatus": "partially_amended",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "trade union",
-        "union fee",
-        "employer obligations",
-        "payroll"
-      ],
-      "statusNote": "Có hiệu lực từ 01/07/2025; được sửa đổi bởi Luật 97/2025/QH15.",
-      "facts": [
-        "Quy định về tổ chức, quyền và trách nhiệm của Công đoàn; trách nhiệm của cơ quan, doanh nghiệp và người sử dụng lao động."
-      ],
-      "amends": [],
-      "amendmentReferences": [
-        {
-          "actNumber": "97/2025/QH15",
-          "effectiveDate": "2025-07-01"
-        }
-      ],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật Công đoàn 2024",
-          "url": "https://vanban.chinhphu.vn/?docid=212478&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Luật Công đoàn 2024",
-          "url": "https://m.thuvienphapluat.vn/van-ban/doanh-nghiep/Luat-Cong-doan-sua-doi-445264.aspx"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
-        }
-      ]
-    },
-    {
-      "id": "law-56-2024",
-      "title": "Luật 56/2024/QH15 — sửa đổi các luật về tài chính và thuế",
-      "actNumber": "56/2024/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2024-11-29",
-      "effectiveDate": "2025-01-01",
-      "endDate": null,
-      "currentStatus": "partially_amended",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "PIT",
-        "tax",
-        "tax administration",
-        "accounting"
-      ],
-      "statusNote": "Luật sửa đổi nhiều luật, trong đó có quy định liên quan đến thuế; khi xử lý thu nhập tiền lương từ kỳ tính thuế 2026 cần đối chiếu Luật Thuế TNCN 109/2025/QH15 và văn bản hợp nhất 112/VBHN-VPQH.",
-      "facts": [
-        "Ban hành ngày 29/11/2024; phần lớn quy định có hiệu lực từ 01/01/2025.",
-        "Đây là luật sửa nhiều luật; không phải văn bản thuế TNCN chuyên ngành thay thế Luật 109/2025/QH15."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật 56/2024/QH15",
-          "url": "https://vanban.chinhphu.vn/default.aspx?docid=212484&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Bài giới thiệu Luật 56/2024/QH15",
-          "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-so-562024qh15-luat-sua-9-luat-ke-toan-chung-khoan-co-hieu-tu-dau-nam-2025-10025.html"
-        }
-      ]
-    },
-    {
-      "id": "law-73-2025",
-      "title": "Luật Nhà giáo 2025",
-      "actNumber": "73/2025/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2025-06-16",
-      "effectiveDate": "2026-01-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "social insurance",
-        "contributions",
-        "teachers",
-        "public sector"
-      ],
-      "statusNote": "Có quy định sửa đổi, bổ sung một số nội dung của Luật BHXH; xem cùng Văn bản hợp nhất 19/VBHN-VPQH.",
-      "facts": [
-        "Ban hành ngày 16/06/2025; có hiệu lực 01/01/2026.",
-        "Được liệt kê là văn bản sửa đổi Luật BHXH trong Văn bản hợp nhất 19/VBHN-VPQH."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật Nhà giáo",
-          "url": "https://vanban.chinhphu.vn/?docid=214559&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
-        }
-      ]
-    },
-    {
-      "id": "law-74-2025",
-      "title": "Luật Việc làm 2025",
-      "actNumber": "74/2025/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2025-06-16",
-      "effectiveDate": "2026-01-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "employment",
-        "unemployment insurance",
-        "UI",
-        "job services",
-        "payroll"
-      ],
-      "statusNote": "Có hiệu lực từ 01/01/2026. Đối chiếu thêm văn bản hướng dẫn thi hành và quy định liên quan BHXH/BHTN.",
-      "facts": [
-        "Ban hành ngày 16/06/2025; có hiệu lực 01/01/2026.",
-        "Quy định chính sách việc làm, thông tin thị trường lao động, dịch vụ việc làm và bảo hiểm thất nghiệp."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật Việc làm 2025",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214560&pageid=27160&typegroupid=3"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Law 74/2025/QH15 — Employment",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Law-74-2025-QH15-Employment-673744.aspx?tab=1"
-        }
-      ]
-    },
-    {
-      "id": "law-84-2025",
-      "title": "Luật Thanh tra 2025",
-      "actNumber": "84/2025/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2025-06-25",
-      "effectiveDate": "2025-07-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "social insurance",
-        "SI",
-        "inspection",
-        "compliance"
-      ],
-      "statusNote": "Được liệt kê là luật sửa đổi Luật BHXH tại Văn bản hợp nhất 19/VBHN-VPQH; nội dung chính thuộc lĩnh vực thanh tra.",
-      "facts": [
-        "Ban hành ngày 25/06/2025; có hiệu lực 01/07/2025.",
-        "Có nội dung sửa đổi được ghi nhận trong Văn bản hợp nhất 19/VBHN-VPQH."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật Thanh tra 2025",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214594&pageid=27160&typegroupid=3"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
-        }
-      ]
-    },
-    {
-      "id": "law-91-2025",
-      "title": "Luật Bảo vệ dữ liệu cá nhân 2025",
-      "actNumber": "91/2025/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2025-06-26",
+      "id": "decree-356-2025",
+      "title": "Nghị định 356/2025/NĐ-CP — hướng dẫn Luật Bảo vệ dữ liệu cá nhân",
+      "actNumber": "356/2025/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2025-12-31",
       "effectiveDate": "2026-01-01",
       "endDate": null,
       "currentStatus": "in_force",
@@ -1037,10 +414,11 @@
         "HR privacy",
         "data protection"
       ],
-      "statusNote": "Có hiệu lực từ 01/01/2026; đọc cùng Nghị định 356/2025/NĐ-CP.",
+      "statusNote": "Có hiệu lực từ 01/01/2026; thay thế Nghị định 13/2023/NĐ-CP.",
       "facts": [
-        "Ban hành ngày 26/06/2025; có hiệu lực 01/01/2026.",
-        "Liên quan dữ liệu cá nhân trong hồ sơ nhân sự, tuyển dụng, chấm công, lương và phúc lợi."
+        "Ban hành ngày 31/12/2025; có hiệu lực 01/01/2026.",
+        "Là nghị định hướng dẫn thi hành Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15.",
+        "Nghị định 13/2023/NĐ-CP hết hiệu lực từ ngày Nghị định 356 có hiệu lực."
       ],
       "amends": [],
       "amendmentReferences": [],
@@ -1048,36 +426,36 @@
       "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Chính phủ: Luật 91/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?docid=214590&pageid=27160"
+          "label": "Chính phủ: Nghị định 356/2025/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=216387&pageid=27160&typegroupid=4"
         },
         {
-          "label": "Thư Viện Pháp Luật: Law 91/2025/QH15 — Personal Data Protection",
-          "url": "https://m.thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx"
+          "label": "Thư Viện Pháp Luật: PDF Nghị định 356/2025/NĐ-CP",
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/DTML/Nghi-dinh-356-2025-N%C4%90-CP.pdf"
         }
       ]
     },
     {
-      "id": "law-97-2025",
-      "title": "Luật 97/2025/QH15 — sửa đổi Luật Công đoàn",
-      "actNumber": "97/2025/QH15",
+      "id": "law-142-2025",
+      "title": "Luật Phục hồi, phá sản 2025",
+      "actNumber": "142/2025/QH15",
       "instrumentType": "Law",
       "authority": "Quốc hội",
-      "issuedDate": "2025-06-27",
-      "effectiveDate": "2025-07-01",
+      "issuedDate": "2025-12-11",
+      "effectiveDate": "2026-03-01",
       "endDate": null,
       "currentStatus": "in_force",
       "withinFiveYearWindow": true,
       "topics": [
-        "trade union",
-        "union fee",
-        "employer obligations",
-        "payroll"
+        "social insurance",
+        "SI",
+        "insolvency",
+        "employer liabilities"
       ],
-      "statusNote": "Sửa đổi một số điều của Luật Công đoàn; đọc cùng Văn bản hợp nhất 90/VBHN-VPQH.",
+      "statusNote": "Được liệt kê là văn bản sửa đổi Luật BHXH tại Văn bản hợp nhất 19/VBHN-VPQH; nội dung chính thuộc phục hồi và phá sản.",
       "facts": [
-        "Ban hành ngày 27/06/2025; có hiệu lực 01/07/2025.",
-        "Văn bản hợp nhất 90/VBHN-VPQH năm 2025 ghi nhận nội dung hợp nhất Luật Công đoàn."
+        "Ban hành ngày 11/12/2025; có hiệu lực 01/03/2026.",
+        "Có sửa đổi được ghi nhận trong Văn bản hợp nhất 19/VBHN-VPQH."
       ],
       "amends": [],
       "amendmentReferences": [],
@@ -1085,16 +463,8 @@
       "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Chính phủ: Luật 97/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214586&pageid=27160&typegroupid=3"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: PDF Luật 97/2025/QH15",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/NTMH/02072025/luat-so-97.pdf"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
         }
       ]
     },
@@ -1230,41 +600,41 @@
       ]
     },
     {
-      "id": "law-142-2025",
-      "title": "Luật Phục hồi, phá sản 2025",
-      "actNumber": "142/2025/QH15",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2025-12-11",
-      "effectiveDate": "2026-03-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
+      "id": "decree-293-2025",
+      "title": "Nghị định 293/2025/NĐ-CP — mức lương tối thiểu 2026",
+      "actNumber": "293/2025/NĐ-CP",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2025-11-10",
+      "effectiveDate": "2026-01-01",
+      "endDate": "2026-12-31",
       "topics": [
-        "social insurance",
-        "SI",
-        "insolvency",
-        "employer liabilities"
+        "minimum wage",
+        "salary",
+        "payroll",
+        "2026"
       ],
-      "statusNote": "Được liệt kê là văn bản sửa đổi Luật BHXH tại Văn bản hợp nhất 19/VBHN-VPQH; nội dung chính thuộc phục hồi và phá sản.",
+      "statusNote": "Áp dụng trong năm 2026; được thay thế từ 01/01/2027 bởi Nghị định 399/2026/NĐ-CP.",
       "facts": [
-        "Ban hành ngày 11/12/2025; có hiệu lực 01/03/2026.",
-        "Có sửa đổi được ghi nhận trong Văn bản hợp nhất 19/VBHN-VPQH."
+        "Vùng I: 5.310.000 đồng/tháng; Vùng II: 4.730.000 đồng/tháng; Vùng III: 4.140.000 đồng/tháng; Vùng IV: 3.700.000 đồng/tháng.",
+        "Có hiệu lực từ 01/01/2026 đến hết 31/12/2026."
       ],
-      "amends": [],
-      "amendmentReferences": [],
       "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
       "officialSources": [
         {
-          "label": "Chính phủ: Luật 142/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216505&pageid=27160"
+          "label": "Chính phủ: Nghị định 293/2025/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=215832&pageid=27160"
         },
         {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "label": "Thư Viện Pháp Luật: Tình trạng Nghị định 293/2025/NĐ-CP",
+          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/nghi-dinh-2932025ndcp-ve-luong-toi-thieu-vung-con-hieu-luc-khong-khi-nao-het-hieu-luc-235567.html"
         }
-      ]
+      ],
+      "instrumentType": "Decree",
+      "currentStatus": "superseded_from_2027",
+      "withinFiveYearWindow": true,
+      "amends": [],
+      "amendmentReferences": [],
+      "lastCheckedAt": "2026-12-20"
     },
     {
       "id": "resolution-110-2025",
@@ -1302,81 +672,6 @@
         {
           "label": "Thư Viện Pháp Luật: Nghị quyết 110/2025/UBTVQH15",
           "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-quyet-110-2025-UBTVQH15-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-665865.aspx?anchor=dieu_2"
-        }
-      ]
-    },
-    {
-      "id": "decree-158-2025",
-      "title": "Nghị định 158/2025/NĐ-CP — bảo hiểm xã hội bắt buộc",
-      "actNumber": "158/2025/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2025-06-25",
-      "effectiveDate": "2025-07-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "social insurance",
-        "SI",
-        "contribution",
-        "eligibility",
-        "payroll"
-      ],
-      "statusNote": "Văn bản hướng dẫn Luật BHXH 41/2024/QH15; cần đọc cùng các sửa đổi phát sinh sau đó.",
-      "facts": [
-        "Ban hành ngày 25/06/2025; có hiệu lực 01/07/2025.",
-        "Quy định chi tiết một số nội dung về BHXH bắt buộc."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Nghị định 158/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214189&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
-        }
-      ]
-    },
-    {
-      "id": "decree-219-2025",
-      "title": "Nghị định 219/2025/NĐ-CP — người lao động nước ngoài",
-      "actNumber": "219/2025/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2025-08-07",
-      "effectiveDate": "2025-08-07",
-      "endDate": "2026-12-04",
-      "currentStatus": "superseded",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "foreign workers",
-        "work permit",
-        "expatriates",
-        "HR"
-      ],
-      "statusNote": "Hết hiệu lực từ 05/12/2026 và được thay thế bởi Nghị định 393/2026/NĐ-CP.",
-      "facts": [
-        "Ban hành ngày 07/08/2025.",
-        "Điều 36 Nghị định 393/2026/NĐ-CP quy định Nghị định 219 hết hiệu lực kể từ 05/12/2026."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Thư Viện Pháp Luật: Nghị định 219/2025/NĐ-CP",
-          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-219-2025-ND-CP-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-668418.aspx"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP — điều khoản thay thế",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
         }
       ]
     },
@@ -1419,322 +714,6 @@
       ]
     },
     {
-      "id": "decree-356-2025",
-      "title": "Nghị định 356/2025/NĐ-CP — hướng dẫn Luật Bảo vệ dữ liệu cá nhân",
-      "actNumber": "356/2025/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2025-12-31",
-      "effectiveDate": "2026-01-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "personal data",
-        "employee data",
-        "HR privacy",
-        "data protection"
-      ],
-      "statusNote": "Có hiệu lực từ 01/01/2026; thay thế Nghị định 13/2023/NĐ-CP.",
-      "facts": [
-        "Ban hành ngày 31/12/2025; có hiệu lực 01/01/2026.",
-        "Là nghị định hướng dẫn thi hành Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15.",
-        "Nghị định 13/2023/NĐ-CP hết hiệu lực từ ngày Nghị định 356 có hiệu lực."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Nghị định 356/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=216387&pageid=27160&typegroupid=4"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: PDF Nghị định 356/2025/NĐ-CP",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/DTML/Nghi-dinh-356-2025-N%C4%90-CP.pdf"
-        }
-      ]
-    },
-    {
-      "id": "decree-253-2026",
-      "title": "Nghị định 253/2026/NĐ-CP — hướng dẫn thuế TNCN",
-      "actNumber": "253/2026/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2026-06-30",
-      "effectiveDate": "2026-07-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "PIT",
-        "personal income tax",
-        "salary",
-        "withholding",
-        "payroll"
-      ],
-      "statusNote": "Hướng dẫn Luật Thuế TNCN 109/2025/QH15; cần đọc cùng Luật 09/2026/QH16 và Thông tư 87/2026/TT-BTC.",
-      "facts": [
-        "Ban hành ngày 30/06/2026; có hiệu lực 01/07/2026.",
-        "Quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Nghị định 253/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: PDF Nghị định 253/2026/NĐ-CP",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/TTTT/260702/2026.06.30_N%C4%90%20253_2026_ND-CP_Thue%20TNCN.pdf"
-        }
-      ]
-    },
-    {
-      "id": "decree-393-2026",
-      "title": "Nghị định 393/2026/NĐ-CP — người lao động nước ngoài",
-      "actNumber": "393/2026/NĐ-CP",
-      "instrumentType": "Decree",
-      "authority": "Government of Viet Nam",
-      "issuedDate": "2026-10-20",
-      "effectiveDate": "2026-12-05",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "foreign workers",
-        "work permit",
-        "expatriate payroll",
-        "HR"
-      ],
-      "statusNote": "Văn bản hiện hành từ 05/12/2026; thay thế Nghị định 219/2025/NĐ-CP.",
-      "facts": [
-        "Ban hành ngày 20/10/2026; có hiệu lực 05/12/2026.",
-        "Quy định về điều kiện, trình tự và thủ tục cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và xác nhận không thuộc diện cấp giấy phép lao động."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Nghị định 393/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=220059&pageid=27160"
-        },
-        {
-          "label": "Chính phủ: Công báo điện tử",
-          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-393-2026-nd-cp-470855/69924.htm"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
-        }
-      ]
-    },
-    {
-      "id": "circular-87-2026",
-      "title": "Thông tư 87/2026/TT-BTC — hướng dẫn thuế TNCN",
-      "actNumber": "87/2026/TT-BTC",
-      "instrumentType": "Circular",
-      "authority": "Bộ Tài chính",
-      "issuedDate": "2026-06-30",
-      "effectiveDate": "2026-07-01",
-      "endDate": null,
-      "currentStatus": "in_force",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "PIT",
-        "personal income tax",
-        "salary",
-        "withholding",
-        "payroll"
-      ],
-      "statusNote": "Hướng dẫn thi hành Luật Thuế TNCN 109/2025/QH15 và Nghị định 253/2026/NĐ-CP.",
-      "facts": [
-        "Ban hành ngày 30/06/2026; có hiệu lực 01/07/2026.",
-        "Cần đọc cùng Luật Thuế TNCN và Nghị định hướng dẫn tương ứng."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Thông tư 87/2026/TT-BTC",
-          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: PDF Thông tư 87/2026/TT-BTC",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/2026-NVPD/thong-tu-87-2026.pdf"
-        }
-      ]
-    },
-    {
-      "id": "law-52-2026",
-      "title": "Luật 52/2026/QH16 — sửa đổi Bộ luật Lao động và Luật Việc làm",
-      "actNumber": "52/2026/QH16",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2026-11-21",
-      "effectiveDate": "2027-03-01",
-      "endDate": null,
-      "currentStatus": "upcoming",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "labour",
-        "employment",
-        "foreign workers",
-        "subcontracting",
-        "salary",
-        "HR"
-      ],
-      "statusNote": "Chưa có hiệu lực tại ngày 20/12/2026; hiệu lực từ 01/03/2027. Không áp dụng sớm cho kỳ lương trước ngày hiệu lực.",
-      "facts": [
-        "Ban hành ngày 21/11/2026; có hiệu lực 01/03/2027.",
-        "Sửa đổi, bổ sung một số điều của Bộ luật Lao động và Luật Việc làm; cần đối chiếu nội dung từng điều của bản ký chính thức trước khi thay đổi quy trình."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật 52/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Luật 52/2026/QH16",
-          "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-sua-doi-bo-luat-lao-dong-2026-va-diem-moi-luat-so-522026qh16-51343.html"
-        }
-      ]
-    },
-    {
-      "id": "law-53-2026",
-      "title": "Luật 53/2026/QH16 — sửa đổi Luật Bảo hiểm xã hội",
-      "actNumber": "53/2026/QH16",
-      "instrumentType": "Law",
-      "authority": "Quốc hội",
-      "issuedDate": "2026-11-21",
-      "effectiveDate": "2027-03-01",
-      "endDate": null,
-      "currentStatus": "upcoming",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "social insurance",
-        "SI",
-        "eligibility",
-        "contributions",
-        "benefits",
-        "payroll"
-      ],
-      "statusNote": "Chưa có hiệu lực tại ngày 20/12/2026; hiệu lực từ 01/03/2027. Không áp dụng trước ngày này.",
-      "facts": [
-        "Ban hành ngày 21/11/2026; có hiệu lực 01/03/2027.",
-        "Sửa đổi Luật BHXH 41/2024/QH15 đã được sửa đổi bởi các luật 73/2025, 84/2025, 113/2025 và 142/2025.",
-        "Cần dùng cùng Văn bản hợp nhất 19/VBHN-VPQH và kiểm tra điều khoản chuyển tiếp."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Luật 53/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Luật 53/2026/QH16",
-          "url": "https://m.thuvienphapluat.vn/van-ban/Bao-hiem/Luat-Bao-hiem-xa-hoi-sua-doi-2026-so-53-2026-QH16-688192.aspx"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Bản PDF Luật 53/2026/QH16",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf"
-        }
-      ]
-    },
-    {
-      "id": "labor-consolidated-18-2026",
-      "title": "Văn bản hợp nhất 18/VBHN-VPQH — Bộ luật Lao động",
-      "actNumber": "18/VBHN-VPQH",
-      "instrumentType": "Consolidated text",
-      "authority": "Văn phòng Quốc hội",
-      "issuedDate": "2026-02-12",
-      "effectiveDate": null,
-      "endDate": null,
-      "currentStatus": "reference",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "labour",
-        "employment",
-        "salary",
-        "contracts",
-        "overtime",
-        "leave",
-        "payroll"
-      ],
-      "statusNote": "Văn bản hợp nhất để tra cứu Bộ luật Lao động và các luật sửa đổi được liệt kê; Luật 52/2026/QH16 ban hành sau đó, có hiệu lực 01/03/2027, cần được đối chiếu riêng.",
-      "facts": [
-        "Ban hành ngày 12/02/2026.",
-        "Hợp nhất Bộ luật Lao động 45/2019/QH14 và các luật sửa đổi được liệt kê trong phần mở đầu."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Chính phủ: Văn bản hợp nhất 18/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 18/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
-        }
-      ]
-    },
-    {
-      "id": "si-consolidated-19-2026",
-      "title": "Văn bản hợp nhất 19/VBHN-VPQH — Luật Bảo hiểm xã hội",
-      "actNumber": "19/VBHN-VPQH",
-      "instrumentType": "Consolidated text",
-      "authority": "Văn phòng Quốc hội",
-      "issuedDate": "2026-02-12",
-      "effectiveDate": null,
-      "endDate": null,
-      "currentStatus": "reference",
-      "withinFiveYearWindow": true,
-      "topics": [
-        "social insurance",
-        "SI",
-        "contributions",
-        "benefits",
-        "payroll"
-      ],
-      "statusNote": "Bản hợp nhất Luật BHXH 41/2024/QH15 và các luật sửa đổi được ghi nhận trong phần mở đầu; Luật 53/2026/QH16 ban hành sau văn bản này và có hiệu lực từ 01/03/2027.",
-      "facts": [
-        "Ban hành ngày 12/02/2026.",
-        "Phần mở đầu ghi nhận các luật sửa đổi 73/2025, 84/2025, 113/2025 và 142/2025."
-      ],
-      "amends": [],
-      "amendmentReferences": [],
-      "fullTextImported": false,
-      "lastCheckedAt": "2026-12-20",
-      "officialSources": [
-        {
-          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
-        },
-        {
-          "label": "Thư Viện Pháp Luật: Bài giới thiệu bản hợp nhất 19",
-          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/107260/van-ban-hop-nhat-luat-bao-hiem-xa-hoi-moi-nhat-2026"
-        }
-      ]
-    },
-    {
       "id": "union-consolidated-90-2025",
       "title": "Văn bản hợp nhất 90/VBHN-VPQH — Luật Công đoàn",
       "actNumber": "90/VBHN-VPQH",
@@ -1762,6 +741,636 @@
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
           "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-219-2025",
+      "title": "Nghị định 219/2025/NĐ-CP — người lao động nước ngoài",
+      "actNumber": "219/2025/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2025-08-07",
+      "effectiveDate": "2025-08-07",
+      "endDate": "2026-12-04",
+      "currentStatus": "superseded",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "foreign workers",
+        "work permit",
+        "expatriates",
+        "HR"
+      ],
+      "statusNote": "Hết hiệu lực từ 05/12/2026 và được thay thế bởi Nghị định 393/2026/NĐ-CP.",
+      "facts": [
+        "Ban hành ngày 07/08/2025.",
+        "Điều 36 Nghị định 393/2026/NĐ-CP quy định Nghị định 219 hết hiệu lực kể từ 05/12/2026."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 219/2025/NĐ-CP",
+          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-219-2025-ND-CP-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-668418.aspx"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP — điều khoản thay thế",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-97-2025",
+      "title": "Luật 97/2025/QH15 — sửa đổi Luật Công đoàn",
+      "actNumber": "97/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-27",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "trade union",
+        "union fee",
+        "employer obligations",
+        "payroll"
+      ],
+      "statusNote": "Sửa đổi một số điều của Luật Công đoàn; đọc cùng Văn bản hợp nhất 90/VBHN-VPQH.",
+      "facts": [
+        "Ban hành ngày 27/06/2025; có hiệu lực 01/07/2025.",
+        "Văn bản hợp nhất 90/VBHN-VPQH năm 2025 ghi nhận nội dung hợp nhất Luật Công đoàn."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật 97/2025/QH15",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214586&pageid=27160&typegroupid=3"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: PDF Luật 97/2025/QH15",
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/NTMH/02072025/luat-so-97.pdf"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-91-2025",
+      "title": "Luật Bảo vệ dữ liệu cá nhân 2025",
+      "actNumber": "91/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-26",
+      "effectiveDate": "2026-01-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "personal data",
+        "employee data",
+        "HR privacy",
+        "data protection"
+      ],
+      "statusNote": "Có hiệu lực từ 01/01/2026; đọc cùng Nghị định 356/2025/NĐ-CP.",
+      "facts": [
+        "Ban hành ngày 26/06/2025; có hiệu lực 01/01/2026.",
+        "Liên quan dữ liệu cá nhân trong hồ sơ nhân sự, tuyển dụng, chấm công, lương và phúc lợi."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật 91/2025/QH15",
+          "url": "https://vanban.chinhphu.vn/?docid=214590&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Law 91/2025/QH15 — Personal Data Protection",
+          "url": "https://m.thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-84-2025",
+      "title": "Luật Thanh tra 2025",
+      "actNumber": "84/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-25",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "social insurance",
+        "SI",
+        "inspection",
+        "compliance"
+      ],
+      "statusNote": "Được liệt kê là luật sửa đổi Luật BHXH tại Văn bản hợp nhất 19/VBHN-VPQH; nội dung chính thuộc lĩnh vực thanh tra.",
+      "facts": [
+        "Ban hành ngày 25/06/2025; có hiệu lực 01/07/2025.",
+        "Có nội dung sửa đổi được ghi nhận trong Văn bản hợp nhất 19/VBHN-VPQH."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật Thanh tra 2025",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214594&pageid=27160&typegroupid=3"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-158-2025",
+      "title": "Nghị định 158/2025/NĐ-CP — bảo hiểm xã hội bắt buộc",
+      "actNumber": "158/2025/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2025-06-25",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "social insurance",
+        "SI",
+        "contribution",
+        "eligibility",
+        "payroll"
+      ],
+      "statusNote": "Văn bản hướng dẫn Luật BHXH 41/2024/QH15; cần đọc cùng các sửa đổi phát sinh sau đó.",
+      "facts": [
+        "Ban hành ngày 25/06/2025; có hiệu lực 01/07/2025.",
+        "Quy định chi tiết một số nội dung về BHXH bắt buộc."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Nghị định 158/2025/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214189&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-73-2025",
+      "title": "Luật Nhà giáo 2025",
+      "actNumber": "73/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-16",
+      "effectiveDate": "2026-01-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "social insurance",
+        "contributions",
+        "teachers",
+        "public sector"
+      ],
+      "statusNote": "Có quy định sửa đổi, bổ sung một số nội dung của Luật BHXH; xem cùng Văn bản hợp nhất 19/VBHN-VPQH.",
+      "facts": [
+        "Ban hành ngày 16/06/2025; có hiệu lực 01/01/2026.",
+        "Được liệt kê là văn bản sửa đổi Luật BHXH trong Văn bản hợp nhất 19/VBHN-VPQH."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật Nhà giáo",
+          "url": "https://vanban.chinhphu.vn/?docid=214559&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-74-2025",
+      "title": "Luật Việc làm 2025",
+      "actNumber": "74/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-16",
+      "effectiveDate": "2026-01-01",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "employment",
+        "unemployment insurance",
+        "UI",
+        "job services",
+        "payroll"
+      ],
+      "statusNote": "Có hiệu lực từ 01/01/2026. Đối chiếu thêm văn bản hướng dẫn thi hành và quy định liên quan BHXH/BHTN.",
+      "facts": [
+        "Ban hành ngày 16/06/2025; có hiệu lực 01/01/2026.",
+        "Quy định chính sách việc làm, thông tin thị trường lao động, dịch vụ việc làm và bảo hiểm thất nghiệp."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật Việc làm 2025",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214560&pageid=27160&typegroupid=3"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Law 74/2025/QH15 — Employment",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Law-74-2025-QH15-Employment-673744.aspx?tab=1"
+        }
+      ]
+    },
+    {
+      "id": "law-71-2025",
+      "title": "Luật Công nghiệp công nghệ số 2025",
+      "actNumber": "71/2025/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2025-06-14",
+      "effectiveDate": "2026-01-01",
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "labour",
+        "digital technology",
+        "employment",
+        "labour code amendment"
+      ],
+      "statusNote": "Được ghi nhận trong phần mở đầu của Văn bản hợp nhất 18/VBHN-VPQH là luật sửa đổi, bổ sung một số nội dung Bộ luật Lao động; nội dung chính của luật thuộc công nghiệp công nghệ số.",
+      "facts": [
+        "Ban hành ngày 14/06/2025; có hiệu lực 01/01/2026.",
+        "Văn bản hợp nhất 18/VBHN-VPQH năm 2026 ghi nhận Luật 71/2025/QH15 là một luật sửa đổi Bộ luật Lao động."
+      ],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật 71/2025/QH15",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214609&pageid=27160&typegroupid=3"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: bản PDF hợp nhất Bộ luật Lao động",
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/nam-2025/luat-so-125.pdf"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 125/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-56-2024",
+      "title": "Luật 56/2024/QH15 — sửa đổi các luật về tài chính và thuế",
+      "actNumber": "56/2024/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2024-11-29",
+      "effectiveDate": "2025-01-01",
+      "endDate": null,
+      "currentStatus": "partially_amended",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "PIT",
+        "tax",
+        "tax administration",
+        "accounting"
+      ],
+      "statusNote": "Luật sửa đổi nhiều luật, trong đó có quy định liên quan đến thuế; khi xử lý thu nhập tiền lương từ kỳ tính thuế 2026 cần đối chiếu Luật Thuế TNCN 109/2025/QH15 và văn bản hợp nhất 112/VBHN-VPQH.",
+      "facts": [
+        "Ban hành ngày 29/11/2024; phần lớn quy định có hiệu lực từ 01/01/2025.",
+        "Đây là luật sửa nhiều luật; không phải văn bản thuế TNCN chuyên ngành thay thế Luật 109/2025/QH15."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật 56/2024/QH15",
+          "url": "https://vanban.chinhphu.vn/default.aspx?docid=212484&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Bài giới thiệu Luật 56/2024/QH15",
+          "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-so-562024qh15-luat-sua-9-luat-ke-toan-chung-khoan-co-hieu-tu-dau-nam-2025-10025.html"
+        }
+      ]
+    },
+    {
+      "id": "law-50-2024",
+      "title": "Luật Công đoàn 2024",
+      "actNumber": "50/2024/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2024-11-27",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "currentStatus": "partially_amended",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "trade union",
+        "union fee",
+        "employer obligations",
+        "payroll"
+      ],
+      "statusNote": "Có hiệu lực từ 01/07/2025; được sửa đổi bởi Luật 97/2025/QH15.",
+      "facts": [
+        "Quy định về tổ chức, quyền và trách nhiệm của Công đoàn; trách nhiệm của cơ quan, doanh nghiệp và người sử dụng lao động."
+      ],
+      "amends": [],
+      "amendmentReferences": [
+        {
+          "actNumber": "97/2025/QH15",
+          "effectiveDate": "2025-07-01"
+        }
+      ],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật Công đoàn 2024",
+          "url": "https://vanban.chinhphu.vn/?docid=212478&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Luật Công đoàn 2024",
+          "url": "https://m.thuvienphapluat.vn/van-ban/doanh-nghiep/Luat-Cong-doan-sua-doi-445264.aspx"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-74-2024",
+      "title": "Nghị định 74/2024/NĐ-CP — mức lương tối thiểu",
+      "actNumber": "74/2024/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2024-06-30",
+      "effectiveDate": "2024-07-01",
+      "endDate": "2025-12-31",
+      "currentStatus": "superseded",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "minimum wage",
+        "salary",
+        "payroll"
+      ],
+      "statusNote": "Được thay thế từ 01/01/2026 bởi Nghị định 293/2025/NĐ-CP.",
+      "facts": [
+        "Quy định lương tối thiểu tháng và giờ cho người lao động làm việc theo hợp đồng lao động.",
+        "Có hiệu lực từ 01/07/2024."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: toàn văn",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=210536&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 74/2024/NĐ-CP",
+          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-74-2024-ND-CP-muc-luong-toi-thieu-lao-dong-lam-viec-theo-hop-dong-603278.aspx"
+        }
+      ]
+    },
+    {
+      "id": "law-41-2024",
+      "title": "Luật Bảo hiểm xã hội 2024",
+      "actNumber": "41/2024/QH15",
+      "instrumentType": "Law",
+      "authority": "Quốc hội",
+      "issuedDate": "2024-06-29",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "currentStatus": "partially_amended",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "social insurance",
+        "SI",
+        "payroll",
+        "contributions",
+        "eligibility",
+        "benefits"
+      ],
+      "statusNote": "Văn bản nền hiện hành, được hợp nhất tại 19/VBHN-VPQH năm 2026 và sửa đổi bởi các luật được liệt kê trong văn bản hợp nhất; Luật 53/2026/QH16 có hiệu lực từ 01/03/2027.",
+      "facts": [
+        "Ban hành ngày 29/06/2024; có hiệu lực từ 01/07/2025.",
+        "Quy định đối tượng tham gia, căn cứ đóng, các chế độ BHXH bắt buộc và tự nguyện, quỹ BHXH và trách nhiệm thực hiện."
+      ],
+      "amends": [],
+      "amendmentReferences": [
+        {
+          "actNumber": "73/2025/QH15",
+          "effectiveDate": "2026-01-01"
+        },
+        {
+          "actNumber": "84/2025/QH15",
+          "effectiveDate": "2025-07-01"
+        },
+        {
+          "actNumber": "113/2025/QH15",
+          "effectiveDate": "2026-07-01"
+        },
+        {
+          "actNumber": "142/2025/QH15",
+          "effectiveDate": "2026-03-01"
+        },
+        {
+          "actNumber": "53/2026/QH16",
+          "effectiveDate": "2027-03-01",
+          "status": "upcoming"
+        }
+      ],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: Luật 41/2024/QH15",
+          "url": "https://vanban.chinhphu.vn/?docid=211199&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Luật BHXH 2024",
+          "url": "https://m.thuvienphapluat.vn/van-ban/bao-hiem/luat-bao-hiem-xa-hoi-2024-557190.aspx"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 19/VBHN-VPQH",
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-70-2023",
+      "title": "Nghị định 70/2023/NĐ-CP — sửa đổi quy định về lao động nước ngoài",
+      "actNumber": "70/2023/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2023-09-18",
+      "effectiveDate": "2023-09-18",
+      "endDate": "2025-08-06",
+      "currentStatus": "superseded",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "foreign workers",
+        "work permit",
+        "expatriate payroll",
+        "HR"
+      ],
+      "statusNote": "Sửa đổi Nghị định 152/2020/NĐ-CP; các quy định sau đó được thay thế bởi khung Nghị định 219/2025 và Nghị định 393/2026.",
+      "facts": [
+        "Ban hành và có hiệu lực ngày 18/09/2023.",
+        "Liên quan hồ sơ, điều kiện và thủ tục cấp giấy phép lao động cho người nước ngoài."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: toàn văn",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=208673&orggroupid=2&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 70/2023/NĐ-CP",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-70-2023-ND-CP-sua-doi-Nghi-dinh-152-2020-ND-CP-lao-dong-nuoc-ngoai-579513.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-13-2023",
+      "title": "Nghị định 13/2023/NĐ-CP — bảo vệ dữ liệu cá nhân",
+      "actNumber": "13/2023/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2023-04-17",
+      "effectiveDate": "2023-07-01",
+      "endDate": "2025-12-31",
+      "currentStatus": "superseded",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "personal data",
+        "employee data",
+        "HR privacy",
+        "data protection"
+      ],
+      "statusNote": "Đã được thay thế từ 01/01/2026 bởi Nghị định 356/2025/NĐ-CP.",
+      "facts": [
+        "Ban hành ngày 17/04/2023, có hiệu lực từ 01/07/2023.",
+        "Là văn bản trước đây về bảo vệ dữ liệu cá nhân; không dùng làm căn cứ hiện hành sau 31/12/2025."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: toàn văn",
+          "url": "https://vanban.chinhphu.vn/?docid=207759&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: bản PDF văn bản",
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/HT/nd-bao-ve-du-lieu-ca-nhan.pdf"
+        }
+      ]
+    },
+    {
+      "id": "decree-38-2022",
+      "title": "Nghị định 38/2022/NĐ-CP — mức lương tối thiểu",
+      "actNumber": "38/2022/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2022-06-12",
+      "effectiveDate": "2022-07-01",
+      "endDate": "2024-06-30",
+      "currentStatus": "superseded",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "minimum wage",
+        "salary",
+        "payroll"
+      ],
+      "statusNote": "Đã được thay thế từ 01/07/2024 bởi Nghị định 74/2024/NĐ-CP.",
+      "facts": [
+        "Quy định mức lương tối thiểu tháng và giờ đối với người lao động làm việc theo hợp đồng lao động.",
+        "Có hiệu lực từ 01/07/2022; áp dụng đến hết 30/06/2024."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: toàn văn",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=205950&pageid=27160"
+        },
+        {
+          "label": "Thư Viện Pháp Luật: Nghị định 38/2022/NĐ-CP",
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-38-2022-ND-CP-muc-luong-toi-thieu-nguoi-lao-dong-lam-viec-theo-hop-dong-515984.aspx"
+        }
+      ]
+    },
+    {
+      "id": "decree-12-2022",
+      "title": "Nghị định 12/2022/NĐ-CP — xử phạt vi phạm hành chính lĩnh vực lao động, BHXH",
+      "actNumber": "12/2022/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government of Viet Nam",
+      "issuedDate": "2022-01-17",
+      "effectiveDate": "2022-01-17",
+      "endDate": null,
+      "currentStatus": "in_force",
+      "withinFiveYearWindow": true,
+      "topics": [
+        "labour",
+        "employment",
+        "social insurance",
+        "administrative penalties",
+        "payroll"
+      ],
+      "statusNote": "Văn bản xử phạt hành chính trong lĩnh vực lao động và BHXH; cần đọc cùng văn bản sửa đổi/bổ sung còn hiệu lực.",
+      "facts": [
+        "Ban hành và có hiệu lực ngày 17/01/2022.",
+        "Phạm vi gồm vi phạm hành chính về lao động, bảo hiểm xã hội và người lao động Việt Nam đi làm việc ở nước ngoài."
+      ],
+      "amends": [],
+      "amendmentReferences": [],
+      "fullTextImported": false,
+      "lastCheckedAt": "2026-12-20",
+      "officialSources": [
+        {
+          "label": "Chính phủ: toàn văn",
+          "url": "https://vanban.chinhphu.vn/?docid=205182&lang=vi&pageid=27160"
         }
       ]
     },
@@ -1802,6 +1411,37 @@
         {
           "label": "Thư Viện Pháp Luật: Bộ luật Lao động 2019 và bản hợp nhất",
           "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-law-code",
+      "title": "Vietnam Law Code",
+      "actNumber": "Official codification portal",
+      "authority": "Ministry of Justice",
+      "issuedDate": null,
+      "effectiveDate": null,
+      "endDate": null,
+      "topics": [
+        "legal research",
+        "labour",
+        "payroll",
+        "PIT",
+        "social insurance"
+      ],
+      "statusNote": "Use as a discovery and cross-reference portal; open each underlying instrument and check status.",
+      "facts": [
+        "The Ministry of Justice announced the Vietnam Law Code as a free reference portal for valid legal documents."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Vietnam Law Code",
+          "url": "https://phapdien.moj.gov.vn/"
+        },
+        {
+          "label": "MOJ legal database",
+          "url": "https://vbpl.moj.gov.vn/"
         }
       ]
     }
