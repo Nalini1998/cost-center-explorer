@@ -1,10 +1,65 @@
 const $=id=>document.getElementById(id);
-let records=[];const today=new Date().toISOString().slice(0,10);$("asof").value=today;
-function statusFor(r,d){if(["Consolidated text","Reference portal"].includes(r.instrumentType))return["REFERENCE","reference"];if(r.effectiveDate&&r.effectiveDate>d)return["UPCOMING","upcoming"];if(r.endDate&&r.endDate<d)return["SUPERSEDED","superseded"];if(!r.effectiveDate)return["STATUS NOT INDEXED","reference"];return["IN FORCE",""];}
-function el(tag,txt,parent){const n=document.createElement(tag);n.textContent=txt;parent.appendChild(n);return n;}
-function renderSources(){const q=$("search").value.trim().toLowerCase(),d=$("asof").value||today;const found=records.filter(r=>[r.title,r.englishTitle,r.actNumber,r.statusNote,...(r.topics||[])].join(" ").toLowerCase().includes(q));$("sourceCount").textContent=found.length+" of "+records.length;$("sources").replaceChildren();for(const r of found){const card=document.createElement("article");card.className="source-card";const [label,cls]=statusFor(r,d);const st=el("span",label,card);st.className="status "+cls;el("h3",r.title,card);el("div",r.actNumber+" · Issued "+(r.issuedDate||"not indexed")+" · Effective "+(r.effectiveDate||"not specified"),card).className="meta";el("div",r.statusNote||"",card).className="meta";for(const s of (r.officialSources||[]).slice(0,3)){const a=el("a",s.label+" ↗",card);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";}const details=document.createElement("details"),summary=el("summary","Evidence and amendment notes",details),ul=document.createElement("ul");for(const f of (r.facts||[]))el("li",f,ul);details.appendChild(ul);if(r.amendmentReferences?.length)el("p","Amendment chain: "+r.amendmentReferences.map(x=>x.actNumber+" ("+(x.status||x.effectiveDate||"date not indexed")+")").join("; "),details);if(r.fullTextImported===false)el("p","Full text not imported. Article-level answers need manual verification.",details);card.appendChild(details);$("sources").appendChild(card);}}
-function bubble(text,kind){const n=el("div",text,$("chat"));n.className="bubble "+kind;$("chat").scrollTop=$("chat").scrollHeight;return n;}
-function citations(parent,sources){if(!sources?.length)return;const box=document.createElement("div");box.className="citations";for(const s of sources){el("span","["+s.citation+"] "+s.actNumber+" ",box);for(const l of (s.officialSources||[]).slice(0,2)){const a=el("a",l.label+" ↗",box);a.href=l.url;a.target="_blank";a.rel="noopener noreferrer";}box.appendChild(document.createElement("br"));}parent.appendChild(box);}
-$("search").addEventListener("input",renderSources);$("asof").addEventListener("change",renderSources);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{$("question").value=b.dataset.q;}));
-fetch("/data/sources.json").then(r=>{if(!r.ok)throw Error("Source register could not be loaded.");return r.json();}).then(j=>{records=j.sources||[];renderSources();}).catch(e=>{$("sources").textContent=e.message;$("sourceCount").textContent="Unavailable";});
-$("askForm").addEventListener("submit",async e=>{e.preventDefault();const q=$("question").value.trim();if(!q)return;bubble(q,"user");$("question").value="";$("send").disabled=true;const p=bubble("Checking the source register…","assistant");try{const r=await fetch("/api/copilot",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,asOfDate:$("asof").value})});const j=await r.json();if(!r.ok)throw Error(j.error||"Request failed.");p.textContent=j.answer||"No answer returned.";if(j.aiAvailable===false)p.textContent+="\n\nAI response unavailable — this is not an AI legal opinion.";citations(p,j.sources);if(j.checklist?.length){const box=document.createElement("div");box.className="citations";el("strong","Draft HR/Payroll checklist",box);const ol=document.createElement("ol");for(const item of j.checklist)el("li",item,ol);box.appendChild(ol);p.appendChild(box);}}catch(err){p.className="bubble error";p.textContent=err.message;}finally{$("send").disabled=false;}});
+let records=[];
+const defaultFrom="2021-12-20",defaultTo="2026-12-20";
+const normalize=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function statusFor(r,asOf){
+ const s=r.currentStatus;
+ if(s==="upcoming"||(r.effectiveDate&&r.effectiveDate>asOf))return["Sắp có hiệu lực","upcoming"];
+ if(s==="superseded"||(r.endDate&&r.endDate<asOf))return["Hết hiệu lực","superseded"];
+ if(s==="superseded_from_2027"&&asOf>="2027-01-01")return["Đã được thay thế","superseded"];
+ if(s==="partially_amended")return["Đã sửa đổi / cần đối chiếu","reference"];
+ if(s==="reference")return["Văn bản hợp nhất / tham chiếu","reference"];
+ if(s==="status_not_verified")return["Chưa xác minh tình trạng","reference"];
+ return["Còn hiệu lực theo dữ liệu đã rà soát",""];
+}
+function add(tag,value,parent){const e=document.createElement(tag);e.textContent=value;parent.appendChild(e);return e;}
+function render(){
+ const q=normalize($("search").value),kind=$("docType").value,from=$("fromDate").value||defaultFrom,to=$("toDate").value||defaultTo,foundation=$("showFoundation").checked,asOf=to;
+ const filtered=records.filter(r=>{
+  if(!foundation&&r.withinFiveYearWindow===false)return false;
+  if(kind&&r.instrumentType!==kind)return false;
+  if(r.withinFiveYearWindow!==false&&r.issuedDate&&(r.issuedDate<from||r.issuedDate>to))return false;
+  if(r.withinFiveYearWindow===false&&!foundation)return false;
+  const text=normalize([r.title,r.actNumber,r.statusNote,...(r.topics||[]),...(r.facts||[])].join(" "));
+  return !q||text.includes(q);
+ }).sort((a,b)=>(b.issuedDate||"").localeCompare(a.issuedDate||""));
+ $("sourceCount").textContent=filtered.length+" văn bản";
+ $("sources").replaceChildren();
+ for(const r of filtered){
+  const card=document.createElement("article");card.className="source-card";
+  const label=statusFor(r,asOf);const badge=add("span",label[0],card);badge.className="status "+label[1];
+  add("h3",r.title,card);
+  add("div",(r.actNumber||"")+" · "+(r.issuedDate||"Chưa rõ ngày ban hành")+(r.effectiveDate?" · Hiệu lực "+r.effectiveDate:""),card).className="meta";
+  add("div",r.statusNote||"",card).className="meta";
+  for(const s of (r.officialSources||[])){const a=add("a",s.label,card);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";}
+  if((r.facts||[]).length||r.amendmentReferences?.length||r.fullTextImported===false){
+   const d=document.createElement("details"),summary=add("summary","Chi tiết",d);const ul=document.createElement("ul");
+   for(const f of (r.facts||[]))add("li",f,ul);d.appendChild(ul);
+   if(r.amendmentReferences?.length)add("p","Liên quan: "+r.amendmentReferences.map(x=>x.actNumber+(x.effectiveDate?" ("+x.effectiveDate+")":"")).join("; "),d);
+   if(r.fullTextImported===false)add("p","Chưa nạp toàn văn trong thư viện; mở nguồn gốc để kiểm tra điều khoản.",d);
+   card.appendChild(d);
+  }
+  $("sources").appendChild(card);
+ }
+}
+function bubble(value,kind){const el=add("div",value,$("chat"));el.className="bubble "+kind;$("chat").scrollTop=$("chat").scrollHeight;return el;}
+function renderCitations(parent,list){
+ if(!list?.length)return;const box=document.createElement("div");box.className="citations";
+ for(const s of list){add("div","["+s.citation+"] "+(s.actNumber||s.title),box);for(const link of (s.officialSources||[])){const a=add("a",link.label,box);a.href=link.url;a.target="_blank";a.rel="noopener noreferrer";}}
+ parent.appendChild(box);
+}
+["search","docType","fromDate","toDate","showFoundation"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
+fetch("/data/sources.json").then(r=>{if(!r.ok)throw Error("Không tải được thư viện văn bản.");return r.json();}).then(j=>{records=j.sources||[];render();}).catch(e=>{$("sources").textContent=e.message;$("sourceCount").textContent="";});
+$("askForm").addEventListener("submit",async e=>{
+ e.preventDefault();const question=$("question").value.trim();if(!question)return;
+ bubble(question,"user");$("question").value="";$("send").disabled=true;
+ const pending=bubble("Đang tra cứu văn bản...","assistant");
+ try{
+  const response=await fetch("/api/copilot",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question,asOfDate:$("toDate").value||defaultTo})});
+  const result=await response.json();if(!response.ok)throw Error(result.error||"Không thể tra cứu.");
+  pending.textContent=result.answer||"Không có câu trả lời.";
+  renderCitations(pending,result.sources);
+  if(result.checklist?.length){const list=document.createElement("ul");for(const item of result.checklist)add("li",item,list);pending.appendChild(list);}
+ }catch(err){pending.className="bubble error";pending.textContent=err.message;}
+ finally{$("send").disabled=false;}
+});
