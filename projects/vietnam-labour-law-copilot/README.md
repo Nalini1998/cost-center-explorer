@@ -15,7 +15,7 @@ A source-first Vietnam HR/Payroll toolkit by Võ Thị Minh Thương.
 - `/si-calculator.html` — standard SI/HI/UI estimate for Vietnamese employees.
 
 ## Legal scope
-The source index covers Labour Code 45/2019/QH14 and 18/VBHN-VPQH; Law 52/2026/QH16 (effective 1 March 2027); Social Insurance Law 41/2024/QH15 and Law 53/2026/QH16 (effective 1 March 2027); Decree 399/2026/NĐ-CP (regional minimum wages effective 1 January 2027); PIT Law 109/2025/QH15, Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.
+The index contains 35 HR/payroll-related instruments issued between 20 December 2021 and 20 December 2026: 16 Laws, 13 Decrees, 1 Circular, 1 Resolution and 4 consolidated texts. It keeps the 2019 Labour Code as a separate foundational reference outside the five-year window and the Ministry of Justice codification portal as a discovery reference. Government and Thu Vien Phap Luat links are included where verified.
 
 Source records contain metadata and selected facts, not a complete legal corpus or complete article-level amendment history. The assistant must flag missing full text and may not invent article-level answers.
 
@@ -26,8 +26,7 @@ Use synthetic/demo data only. Do not submit employee personal information or emp
 
 ## Calculator assumptions
 - PIT: 2026 resident employment income; monthly progressive rates under Law 109/2025/QH15; taxpayer deduction VND 15.5m; dependant deduction VND 6.2m; employee insurance 10.5% of the base entered. Non-resident tax, tax treaty, ceilings, irregular income, exempt benefits and annual reconciliation are excluded.
-- SI: standard Vietnamese employee rates: employee 10.5%; employer 21.5%. Eligibility, wage ceilings, reduced rates and foreign-worker cases are not determined. The user must enter a verified contribution base.
-- Team expense: calculations stay in the browser and export locally as CSV; no server storage.
+- Social Insurance: standard Vietnamese employee rates: employee 10.5%; employer 21.5%. Eligibility, wage ceilings, reduced rates and foreign-worker cases are not determined. The user must enter a verified contribution base.
 
 AI model: `anthropic/claude-sonnet-5.5` (verified in the live Vercel AI Gateway catalog). Use Vercel OIDC or a local `AI_GATEWAY_API_KEY`; never commit credentials.
 
