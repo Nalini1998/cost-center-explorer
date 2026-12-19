@@ -1,10 +1,12 @@
 const db=require("../data/sources.json");
 function norm(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();}
 function status(s,d){
- if(s.currentStatus==="upcoming" || s.currentStatus==="superseded" || s.currentStatus==="partially_amended" || s.currentStatus==="reference")return s.currentStatus.toUpperCase();
- if(["Consolidated text","Reference portal"].includes(s.instrumentType))return "REFERENCE";
  if(s.effectiveDate&&s.effectiveDate>d)return "UPCOMING";
  if(s.endDate&&s.endDate<d)return "SUPERSEDED";
+ if(["Consolidated text","Reference portal"].includes(s.instrumentType)||s.currentStatus==="reference")return "REFERENCE";
+ if(s.currentStatus==="partially_amended")return "PARTIALLY AMENDED";
+ if(s.currentStatus==="status_not_verified")return "STATUS NOT VERIFIED";
+ if(s.currentStatus==="superseded"&&!s.endDate)return "SUPERSEDED";
  return s.effectiveDate?"IN FORCE":"STATUS NOT INDEXED";
 }
 function retrieve(q,d){
