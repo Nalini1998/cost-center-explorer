@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);let lastPack=null;
 const money=n=>new Intl.NumberFormat("vi-VN",{style:"currency",currency:"VND",maximumFractionDigits:0}).format(n||0);
 function add(tag,value,parent){const e=document.createElement(tag);e.textContent=value;parent.appendChild(e);return e;}
 $("run").addEventListener("click",async()=>{
- const body={asOfDate:$("date").value,region:$("region").value,illustrativeMonthlyWage:$("wage").value?Number($("wage").value):null};
+ const body={asOfDate:$("date").value,region:$("region").value,illustrativeMonthlyWage:$("wage").value?parseMoneyInput($("wage")):null};
  $("run").disabled=true;$("run").textContent="Building review…";
  try{
   const response=await fetch("/api/payroll-impact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
