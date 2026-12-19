@@ -1,4 +1,4 @@
-# Payroll Change Impact Agent — MVP Blueprint
+# Payroll Change Impact Agent — deployed prototype
 
 ## Product idea
 
@@ -59,6 +59,10 @@ This is more useful than a generic HR chatbot because it connects the legal rule
 | Calculation testing | Run normal, boundary and exception cases | Payroll / C&B | Signed UAT cases |
 | Finance review | Reconcile employer cost and employee net impact | Finance | Cost impact reconciliation |
 | Go-live | Confirm approval before production change | Payroll Lead | Approval record and go-live checklist |
+
+## Current prototype status
+
+The first deployed prototype is available at [Payroll Change Impact Agent](https://vietnam-labour-law-copilot.vercel.app/payroll-impact.html). It implements the 2026-to-2027 regional minimum-wage comparison, user-selected region, optional synthetic salary illustration, checklist, source links, optional AI draft note and downloadable review-pack JSON. Approval choice is recorded only in the locally downloaded JSON; there is no server-side approval log and no payroll write-back. This is not yet a full legal change-diff engine or a population-level payroll impact calculator.
 
 ## MVP scope
 
