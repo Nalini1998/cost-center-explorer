@@ -1,13 +1,46 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Source-grounded Vietnam labour law research for HR and payroll."><title>Vietnam Labour Law Copilot</title><link rel="stylesheet" href="styles.css"></head>
-<body><div class="shell"><header class="topbar"><a class="brand" href="/">Vietnam Labour Law Copilot</a><nav><a href="/payroll-impact.html">Payroll Impact Agent</a><a href="/pit-calculator.html">PIT Calculator</a><a href="/si-calculator.html">SI Calculator</a><a href="/team-expense.html">Team Budget</a></nav></header>
-<main><section class="hero"><p class="eyebrow">VIETNAM · HR & PAYROLL</p><h1>Find the rule.<br><em>Check the date.</em><br>Understand the impact.</h1><p>A source-first research workspace for labour law, social insurance and personal income tax, with official references and clear uncertainty flags.</p></section>
-<div class="grid"><section class="panel"><div class="section-head"><div><p class="eyebrow">SOURCE REGISTER</p><h2>Legal sources</h2></div><div class="count" id="sourceCount">Loading…</div></div>
-<label for="asof">Applicable date</label><input id="asof" type="date"><label for="search">Search by topic or document number</label><input id="search" type="search" placeholder="e.g. 53/2026, minimum wage, PIT"><div id="sources" class="source-list" aria-live="polite"></div></section>
-<section class="panel"><p class="eyebrow">RESEARCH ASSISTANT</p><h2>Ask the Copilot</h2><p class="subtle">The AI uses only the indexed records shown here. Full statutory text is not yet imported.</p>
-<div class="suggestions"><button data-q="What minimum wage rules apply from 1 January 2027?">2027 minimum wage</button><button data-q="What changed under Law 53/2026/QH16 for social insurance?">2027 social insurance amendment</button><button data-q="How should payroll apply the 2026 PIT bands?">2026 PIT</button></div>
-<div id="chat" class="chat"><p class="placeholder">Ask about an instrument, effective date, amendment or payroll impact. Do not include personal or confidential company information.</p></div>
-<form id="askForm"><label for="question">Your question</label><textarea id="question" rows="3" maxlength="2000" placeholder="Ask a Vietnam HR/payroll law question…"></textarea><div class="form-row"><span class="subtle">No payroll write-back. Human review required.</span><button class="primary" id="send">Ask Copilot</button></div></form><div class="notice">Research support only. Check the signed instrument and current implementing guidance before changing a payroll rule.</div></section></div>
-<section class="tool-links"><h2>Payroll tools</h2><a href="/payroll-impact.html">Payroll Change Impact Agent ↗</a><a href="/pit-calculator.html">PIT Calculator ↗</a><a href="/si-calculator.html">Social Insurance Calculator ↗</a><a href="/team-expense.html">Team Building Expense ↗</a></section></main>
-<footer>© 2026 Võ Thị Minh Thương. All rights reserved.</footer></div><script src="app.js"></script></body></html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vietnam Labour Law</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<header class="page-head"><h1>Vietnam Labour Law</h1></header>
+<nav class="tabs" aria-label="Payroll tools">
+<a class="active" href="/">Legal Library</a>
+<a href="/payroll-impact.html">Payroll Impact Agent</a>
+<a href="/pit-calculator.html">PIT Calculator</a>
+<a href="/si-calculator.html">Social Insurance Calculator</a>
+</nav>
+<main class="layout">
+<section class="panel library">
+<h2>Văn bản pháp luật</h2>
+<div class="filters">
+<input id="search" type="search" placeholder="Tìm số hiệu hoặc nội dung">
+<select id="docType">
+<option value="">Tất cả loại văn bản</option>
+<option value="Law">Luật</option><option value="Decree">Nghị định</option>
+<option value="Circular">Thông tư</option><option value="Resolution">Nghị quyết</option>
+<option value="Consolidated text">Văn bản hợp nhất</option><option value="Foundational law">Văn bản nền</option>
+</select>
+<label> Từ ngày <input id="fromDate" type="date" value="2021-12-20"></label>
+<label> Đến ngày <input id="toDate" type="date" value="2026-12-20"></label>
+<label class="check"><input id="showFoundation" type="checkbox"> Hiện văn bản nền</label>
+</div>
+<div id="sourceCount" class="count"></div>
+<div id="sources" class="source-list" aria-live="polite">Đang tải văn bản...</div>
+</section>
+<section class="panel copilot">
+<h2>Copilot</h2>
+<div id="chat" class="chat" aria-live="polite"></div>
+<form id="askForm">
+<textarea id="question" rows="3" maxlength="2000" placeholder="Nhập câu hỏi về luật lao động, BHXH, PIT..."></textarea>
+<button id="send" class="primary" type="submit">Gửi câu hỏi</button>
+</form>
+</section>
+</main>
+<footer>© 2026 Võ Thị Minh Thương</footer>
+</div>
+<script src="app.js"></script>
+</body></html>
