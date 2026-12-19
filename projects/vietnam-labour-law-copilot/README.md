@@ -7,14 +7,12 @@ A source-first Vietnam HR/Payroll toolkit by Võ Thị Minh Thương.
 - [Payroll Change Impact Agent](https://vietnam-labour-law-copilot.vercel.app/payroll-impact.html)
 - [2026 PIT Calculator](https://vietnam-labour-law-copilot.vercel.app/pit-calculator.html)
 - [Social Insurance Calculator](https://vietnam-labour-law-copilot.vercel.app/si-calculator.html)
-- [Team Building Expense Planner](https://vietnam-labour-law-copilot.vercel.app/team-expense.html)
 
 ## Pages
 - `/` — Legal source register, as-of-date status, amendment chain, AI research and verification checklist.
 - `/payroll-impact.html` — Payroll Change Impact Agent for the 2027 regional minimum-wage change.
 - `/pit-calculator.html` — 2026 resident employee PIT estimate.
 - `/si-calculator.html` — standard SI/HI/UI estimate for Vietnamese employees.
-- `/team-expense.html` — team budget planner with local CSV export.
 
 ## Legal scope
 The source index covers Labour Code 45/2019/QH14 and 18/VBHN-VPQH; Law 52/2026/QH16 (effective 1 March 2027); Social Insurance Law 41/2024/QH15 and Law 53/2026/QH16 (effective 1 March 2027); Decree 399/2026/NĐ-CP (regional minimum wages effective 1 January 2027); PIT Law 109/2025/QH15, Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.
