@@ -4,9 +4,9 @@ const defaultFrom="2021-12-20",defaultTo="2026-12-20";
 const normalize=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function statusFor(r,asOf){
  const s=r.currentStatus;
- if(s==="upcoming"||(r.effectiveDate&&r.effectiveDate>asOf))return["Sắp có hiệu lực","upcoming"];
+ if(r.effectiveDate&&r.effectiveDate>asOf)return["Sắp có hiệu lực","upcoming"];
  if(s==="superseded"||(r.endDate&&r.endDate<asOf))return["Hết hiệu lực","superseded"];
- if(s==="superseded_from_2027"&&asOf>="2027-01-01")return["Đã được thay thế","superseded"];
+ if((s==="superseded_from_2027"||s==="upcoming")&&r.effectiveDate&&r.effectiveDate<=asOf)return["Còn hiệu lực theo ngày tra cứu",""];
  if(s==="partially_amended")return["Đã sửa đổi / cần đối chiếu","reference"];
  if(s==="reference")return["Văn bản hợp nhất / tham chiếu","reference"];
  if(s==="status_not_verified")return["Chưa xác minh tình trạng","reference"];
