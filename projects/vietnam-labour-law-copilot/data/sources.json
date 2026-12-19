@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20",
+  "version": "2026-12-20.2",
   "sources": [
     {
       "id": "labour-code-45-2019",
@@ -17,20 +17,47 @@
         "overtime",
         "leave"
       ],
-      "statusNote": "MOJ legal database indicates partial invalidation; check amendment history and consolidated wording.",
+      "statusNote": "Partially amended. Consolidated Text 18/VBHN-VPQH (12 February 2026) includes Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15. Law 52/2026/QH16 is a further amendment effective 1 March 2027; it is not yet effective as of 20 December 2026.",
       "facts": [
-        "Government Portal lists the Code as issued 20 November 2019 and effective 1 January 2021.",
-        "The Code governs labour standards and employee/employer rights and obligations."
+        "Issued 20 November 2019; effective 1 January 2021.",
+        "Consolidated Text 18/VBHN-VPQH dated 12 February 2026 records amendments by Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15.",
+        "Law 52/2026/QH16 further amends selected provisions and takes effect 1 March 2027; not effective on 20 December 2026."
       ],
       "fullTextImported": false,
       "officialSources": [
         {
-          "label": "Government Portal",
+          "label": "Government Portal — Labour Code",
           "url": "https://chinhphu.vn/?classid=1&docid=198540&pageid=27160&typegroupid=3"
         },
         {
-          "label": "MOJ legal database",
-          "url": "https://vbpl.moj.gov.vn/bocongthuong/Pages/vbpq-vanbanlienquan.aspx?ItemID=139264"
+          "label": "Consolidated Text 18/VBHN-VPQH",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
+        },
+        {
+          "label": "Law 52/2026/QH16",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
+        }
+      ],
+      "amendmentReferences": [
+        {
+          "actNumber": "71/2025/QH15",
+          "effectiveDate": "2026-01-01",
+          "status": "effective"
+        },
+        {
+          "actNumber": "124/2025/QH15",
+          "effectiveDate": "2026-01-01",
+          "status": "effective"
+        },
+        {
+          "actNumber": "113/2025/QH15",
+          "effectiveDate": "2026-07-01",
+          "status": "effective"
+        },
+        {
+          "actNumber": "52/2026/QH16",
+          "effectiveDate": "2027-03-01",
+          "status": "upcoming"
         }
       ]
     },
@@ -49,7 +76,7 @@
         "contributions",
         "benefits"
       ],
-      "statusNote": "VSS English legal portal lists this instrument as valid; check implementing decrees and circulars.",
+      "statusNote": "Amended by Laws 73/2025/QH15, 84/2025/QH15, 113/2025/QH15, 142/2025/QH15 and Law 53/2026/QH16. Law 53/2026/QH16 takes effect 1 March 2027 and is upcoming as of 20 December 2026.",
       "facts": [
         "Government Portal lists the Law as issued 29 June 2024 and effective 1 July 2025.",
         "The Law replaces the 2014 Social Insurance Law from its effective date."
@@ -57,12 +84,39 @@
       "fullTextImported": false,
       "officialSources": [
         {
-          "label": "Government Portal",
+          "label": "Government Portal — Law 41/2024/QH15",
           "url": "https://chinhphu.vn/?docid=211199&pageid=27160"
         },
         {
           "label": "Vietnam Social Security",
           "url": "https://vss.gov.vn/english/legal/Pages/default.aspx?ItemID=3571"
+        },
+        {
+          "label": "Law 53/2026/QH16",
+          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
+        }
+      ],
+      "amendmentReferences": [
+        {
+          "actNumber": "73/2025/QH15",
+          "status": "referenced in Law 53/2026 preamble"
+        },
+        {
+          "actNumber": "84/2025/QH15",
+          "status": "referenced in Law 53/2026 preamble"
+        },
+        {
+          "actNumber": "113/2025/QH15",
+          "status": "referenced in Law 53/2026 preamble"
+        },
+        {
+          "actNumber": "142/2025/QH15",
+          "status": "referenced in Law 53/2026 preamble"
+        },
+        {
+          "actNumber": "53/2026/QH16",
+          "effectiveDate": "2027-03-01",
+          "status": "upcoming"
         }
       ]
     },
@@ -82,20 +136,26 @@
         "dependants",
         "payroll"
       ],
-      "statusNote": "Salary/wage provisions for resident individuals apply from the 2026 tax period. Amended by Law 09/2026/QH16; use consolidated text.",
+      "statusNote": "Salary/wage income of resident individuals applies from the 2026 tax period. Read together with Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.",
       "facts": [
-        "Government News identifies Law 109/2025/QH15 as the Law on Personal Income Tax, promulgated 10 December 2025 and effective 1 July 2026.",
-        "Salary and wage provisions for resident individuals apply from the 2026 tax period."
+        "Issued 10 December 2025; effective 1 July 2026.",
+        "Salary/wage income provisions for resident individuals apply from the 2026 tax period.",
+        "Monthly progressive bands are 5%, 10%, 20%, 30% and 35% at taxable-income portions up to VND 10m, over 10m–30m, over 30m–60m, over 60m–100m and over 100m.",
+        "Monthly personal and dependant deductions are VND 15.5m and VND 6.2m. Verify eligibility and exact scope in the full Law and implementing guidance."
       ],
       "fullTextImported": false,
       "officialSources": [
         {
-          "label": "Government News",
-          "url": "https://en.baochinhphu.vn/viet-nams-law-on-personal-income-tax-111261126151213405.htm"
+          "label": "Government Portal — Law 109/2025/QH15",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216495&orggroupid=1&pageid=27160"
         },
         {
-          "label": "Consolidated PIT text 112/VBHN-VPQH",
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/112-vbhn-vpqh.pdf"
+          "label": "Consolidated PIT Text 112/VBHN-VPQH",
+          "url": "https://vanban.chinhphu.vn/?docid=218215&pageid=27160"
+        },
+        {
+          "label": "Government News — PIT bands",
+          "url": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-bieu-thue-thu-nhap-ca-nhan-luy-tien-tung-phan-119260327091407544.htm"
         }
       ]
     },
@@ -140,8 +200,8 @@
       ],
       "statusNote": "Applies through 31 December 2026 in this index; replaced by Decree 399/2026/NĐ-CP from 1 January 2027.",
       "facts": [
-        "Government Portal lists the Decree as issued on 10 November 2025 and effective 1 January 2026.",
-        "Government News reports Region I minimum wage of VND 5,310,000 per month and VND 25,500 per hour."
+        "Issued 10 November 2025; effective 1 January 2026 and replaced from 1 January 2027.",
+        "2026 monthly/hourly minimum wages: Region I VND 5,310,000 / 25,500; Region II VND 4,730,000 / 22,700; Region III VND 4,140,000 / 20,000; Region IV VND 3,700,000 / 17,800."
       ],
       "fullTextImported": false,
       "officialSources": [
@@ -217,6 +277,278 @@
           "url": "https://vbpl.moj.gov.vn/"
         }
       ]
+    },
+    {
+      "id": "labour-code-consolidated-18-2026",
+      "title": "Consolidated Labour Code",
+      "actNumber": "18/VBHN-VPQH",
+      "instrumentType": "Consolidated text",
+      "authority": "Office of the National Assembly",
+      "issuedDate": "2026-02-12",
+      "effectiveDate": null,
+      "endDate": null,
+      "topics": [
+        "labour",
+        "consolidated text",
+        "amendments",
+        "employment",
+        "contracts",
+        "payroll"
+      ],
+      "statusNote": "Consolidates Labour Code 45/2019/QH14 with Laws 71/2025/QH15, 113/2025/QH15 and 124/2025/QH15. Does not include later Law 52/2026/QH16.",
+      "facts": [
+        "Issued 12 February 2026 by the Office of the National Assembly.",
+        "The preamble identifies the three amending laws included in the consolidation.",
+        "Law 52/2026/QH16 was promulgated later and is not reflected in this consolidated text."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — 18/VBHN-VPQH",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
+        }
+      ]
+    },
+    {
+      "id": "labour-amendment-52-2026",
+      "title": "Law 52/2026/QH16 — Labour Code and other laws amendment",
+      "actNumber": "52/2026/QH16",
+      "instrumentType": "Law",
+      "authority": "National Assembly",
+      "issuedDate": "2026-11-21",
+      "effectiveDate": "2027-03-01",
+      "endDate": null,
+      "topics": [
+        "labour",
+        "employment",
+        "labour code",
+        "amendment",
+        "2027"
+      ],
+      "statusNote": "Upcoming as of 20 December 2026. Do not apply before 1 March 2027. Review the signed Law for provision-level detail.",
+      "amends": [
+        "45/2019/QH14"
+      ],
+      "facts": [
+        "Issued 21 November 2026; effective 1 March 2027.",
+        "The signed Law amends selected Labour Code provisions and other laws. The full provision-by-provision comparison is not indexed here.",
+        "Do not infer the complete contract or payroll impact from the Act title alone."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Law 52/2026/QH16",
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
+        },
+        {
+          "label": "Signed Law PDF",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso52suadoibosungmotsodieucuablld_luat.signed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "social-insurance-amendment-53-2026",
+      "title": "Law 53/2026/QH16 — Social Insurance Law amendment",
+      "actNumber": "53/2026/QH16",
+      "instrumentType": "Law",
+      "authority": "National Assembly",
+      "issuedDate": "2026-11-21",
+      "effectiveDate": "2027-03-01",
+      "endDate": null,
+      "topics": [
+        "social insurance",
+        "SI",
+        "eligibility",
+        "employer obligations",
+        "benefits",
+        "2027"
+      ],
+      "statusNote": "Upcoming as of 20 December 2026. Do not apply before 1 March 2027. Selected official summaries are indexed; verify the signed law and implementing instruments.",
+      "amends": [
+        "41/2024/QH15"
+      ],
+      "facts": [
+        "Issued 21 November 2026; effective 1 March 2027.",
+        "Government summaries describe changes to compulsory-SI participant categories and selected employer/employee responsibilities.",
+        "The Law clarifies certain continued-compulsory-contribution cases, one-time voluntary contributions for missing periods, employer SI responsibility during employee sick leave, and calculation of certain retirement lump-sum benefits.",
+        "Summary only; not a complete article-level comparison."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Law 53/2026/QH16",
+          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
+        },
+        {
+          "label": "Signed Law PDF",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat53sdbsluatbaohiemxahoi_0001.signed.pdf"
+        },
+        {
+          "label": "Government News — SI law changes",
+          "url": "https://xaydungchinhsach.chinhphu.vn/dieu-chinh-nhieu-quy-dinh-ve-dong-bhxh-va-huong-luong-huu-119261216160104058.htm"
+        }
+      ]
+    },
+    {
+      "id": "social-insurance-decree-158-2025",
+      "title": "Decree 158/2025/NĐ-CP — compulsory social insurance",
+      "actNumber": "158/2025/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government",
+      "issuedDate": "2025-06-25",
+      "effectiveDate": "2025-07-01",
+      "endDate": null,
+      "topics": [
+        "social insurance",
+        "SI",
+        "compulsory SI",
+        "payroll",
+        "contributions",
+        "eligibility"
+      ],
+      "statusNote": "Implementing decree for compulsory SI under Law 41/2024/QH15. Full provision text and subsequent guidance are not imported.",
+      "facts": [
+        "Issued 25 June 2025; effective 1 July 2025.",
+        "Use with Law 41/2024/QH15 and later amendments or implementing guidance relevant to the case."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Decree 158/2025/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=214271&pageid=27160"
+        }
+      ]
+    },
+    {
+      "id": "pit-consolidated-112-2026",
+      "title": "Consolidated Personal Income Tax Law",
+      "actNumber": "112/VBHN-VPQH",
+      "instrumentType": "Consolidated text",
+      "authority": "Office of the National Assembly",
+      "issuedDate": "2026-05-20",
+      "effectiveDate": null,
+      "endDate": null,
+      "topics": [
+        "PIT",
+        "tax",
+        "consolidated text",
+        "amendments",
+        "payroll"
+      ],
+      "statusNote": "Official consolidated reference for Law 109/2025/QH15 and amendments including Law 09/2026/QH16. Use underlying effective dates and implementing guidance for a specific tax period.",
+      "facts": [
+        "Issued 20 May 2026 by the Office of the National Assembly.",
+        "Consolidates the 2025 PIT Law and amendment(s) including Law 09/2026/QH16.",
+        "Full text is not imported; only metadata and selected provisions are indexed."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — 112/VBHN-VPQH",
+          "url": "https://vanban.chinhphu.vn/?docid=218215&pageid=27160"
+        }
+      ]
+    },
+    {
+      "id": "pit-decree-253-2026",
+      "title": "Decree 253/2026/NĐ-CP — PIT implementation",
+      "actNumber": "253/2026/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government",
+      "issuedDate": "2026-06-30",
+      "effectiveDate": "2026-07-01",
+      "endDate": null,
+      "topics": [
+        "PIT",
+        "tax",
+        "salary",
+        "wages",
+        "withholding",
+        "payroll"
+      ],
+      "statusNote": "Implementing decree for the Personal Income Tax Law. Full text and subsequent amendments must be checked.",
+      "facts": [
+        "Issued 30 June 2026; effective 1 July 2026.",
+        "Provides implementation details for the 2025 Personal Income Tax Law."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Decree 253/2026/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4"
+        }
+      ]
+    },
+    {
+      "id": "pit-circular-87-2026",
+      "title": "Circular 87/2026/TT-BTC — detailed PIT guidance",
+      "actNumber": "87/2026/TT-BTC",
+      "instrumentType": "Circular",
+      "authority": "Ministry of Finance",
+      "issuedDate": "2026-06-30",
+      "effectiveDate": "2026-07-01",
+      "endDate": null,
+      "topics": [
+        "PIT",
+        "tax",
+        "salary",
+        "wages",
+        "payroll",
+        "withholding"
+      ],
+      "statusNote": "Guidance under the 2025 PIT Law and Decree 253/2026/NĐ-CP. Full text is not imported.",
+      "facts": [
+        "Issued 30 June 2026; effective 1 July 2026.",
+        "The Circular details provisions under the 2025 PIT Law and Decree 253/2026/NĐ-CP."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Circular 87/2026/TT-BTC",
+          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160&typegroupid=6"
+        }
+      ]
+    },
+    {
+      "id": "minimum-wage-399-2026",
+      "title": "Decree 399/2026/NĐ-CP — regional minimum wages from 2027",
+      "actNumber": "399/2026/NĐ-CP",
+      "instrumentType": "Decree",
+      "authority": "Government",
+      "issuedDate": "2026-11-02",
+      "effectiveDate": "2027-01-01",
+      "endDate": null,
+      "topics": [
+        "minimum wage",
+        "regional minimum wage",
+        "salary",
+        "payroll",
+        "2027"
+      ],
+      "statusNote": "Upcoming as of 20 December 2026. Replaces Decree 293/2025/NĐ-CP from 1 January 2027. Region is determined by the employer's actual operating location and the Decree appendix.",
+      "facts": [
+        "Issued 2 November 2026; effective 1 January 2027 and replaces Decree 293/2025/NĐ-CP.",
+        "2027 monthly/hourly minimum wages: Region I VND 5,700,000 / 27,400; Region II VND 5,080,000 / 24,400; Region III VND 4,450,000 / 21,400; Region IV VND 4,040,000 / 19,400.",
+        "Monthly increase versus 2026: Region I +VND 390,000; Region II +VND 350,000; Region III +VND 310,000; Region IV +VND 340,000.",
+        "The Decree contains the locality/region appendix; confirm actual employer operating location against that appendix."
+      ],
+      "fullTextImported": false,
+      "officialSources": [
+        {
+          "label": "Government Portal — Decree 399/2026/NĐ-CP",
+          "url": "https://vanban.chinhphu.vn/?docid=220166&pageid=27160&typegroupid=4"
+        },
+        {
+          "label": "Government News — regional wage figures",
+          "url": "https://baochinhphu.vn/muc-luong-toi-thieu-tu-ngay-1-1-2027-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-102261103113728634.htm"
+        },
+        {
+          "label": "Government News — locality appendix",
+          "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-01-01-2027-119261103153601628.htm"
+        }
+      ]
     }
-  ]
+  ],
+  "coverageNote": "Curated official metadata and selected verified facts for Vietnam HR/Payroll. Full statutory texts and complete article-level amendment history are not imported; provision-level conclusions require the signed text and its amendment chain.",
+  "amendmentPolicy": "Compute status against the selected as-of date. Never apply a future-effective amendment before its effective date."
 }
