@@ -14,7 +14,9 @@ module.exports=async(req,res)=>{
  const checklist=[
   "Confirm the employer's actual operating location against the official locality appendix to Decree 399/2026/NĐ-CP. Region selection is user-supplied, not inferred from a city name.",
   "Identify the relevant wage basis and compare the correct monthly/hourly statutory floor with contracts, wage scales and collective agreements.",
-  "Review contracts, wage scales, internal regulations and payroll parameters for possible changes. Determine employee-level impact separately using approved internal data outside this demo.",
+  "Review labour contracts, collective agreements, wage scales and internal regulations; preserve any more favourable lawful terms unless the parties validly agree otherwise.",
+  "Do not remove or reduce overtime, night-work, in-kind meal or other statutory pay benefits when implementing the new minimum wage. Confirm applicable premium rules in the full Decree.",
+  "Determine employee-level impact separately using approved internal data outside this demo.",
   "Check daily, weekly, hourly and output-based wage conversion rules in the full signed Decree; this prototype does not calculate conversions.",
   "Assess related SI, HI, UI, overtime and benefit calculations separately where their bases may be affected; this tool does not calculate those amounts.",
   "Run synthetic payroll tests, reconcile results and record source version, effective date, reviewer and HR/Finance/Legal approval before any live change."
