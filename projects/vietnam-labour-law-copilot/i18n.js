@@ -126,7 +126,30 @@ const EN_VI={
 "Vietnam Social Security — contribution rates ↗":"BHXH Việt Nam — tỷ lệ đóng ↗",
 "Consolidated PIT Law 112/VBHN-VPQH ↗":"Luật Thuế TNCN hợp nhất 112/VBHN-VPQH ↗",
 "Official tax-band summary ↗":"Tóm tắt biểu thuế chính thức ↗",
-"Payroll Change Impact Agent":"Công cụ đánh giá tác động thay đổi tiền lương"
+"Payroll Change Impact Agent":"Công cụ đánh giá tác động thay đổi tiền lương",
+"Calculator":"Công cụ tính",
+"Calculators":"Công cụ tính",
+"Legal documents":"Văn bản pháp luật",
+"Search by act number or content":"Tìm số hiệu hoặc nội dung",
+"All instrument types":"Tất cả loại văn bản",
+"Loading legal documents...":"Đang tải văn bản...",
+"Search":"Tìm kiếm",
+"Ask":"Gửi",
+"AI note not available. Deterministic comparison and checklist are shown; no AI conclusion was generated.":"Chưa có ghi chú AI. Hệ thống hiển thị phần so sánh và danh sách rà soát; chưa tạo kết luận AI.",
+"Confirm the employer's operating location against the official locality appendix to Decree 399/2026/NĐ-CP.":"Đối chiếu địa điểm hoạt động của doanh nghiệp với phụ lục địa bàn chính thức ban hành kèm Nghị định 399/2026/NĐ-CP.",
+"Compare the correct monthly/hourly wage basis with the statutory floor applicable to the worksite and effective date.":"So sánh mức lương tháng/giờ phù hợp với mức tối thiểu áp dụng tại địa điểm làm việc và ngày có hiệu lực.",
+"Review contracts, collective agreements, wage scales and payroll parameters for potentially affected terms.":"Rà soát hợp đồng, thỏa ước lao động tập thể, thang bảng lương và thông số bảng lương có thể bị ảnh hưởng.",
+"Check daily, weekly, hourly and output-based conversion rules in the full Decree; this MVP does not calculate conversions.":"Kiểm tra quy tắc quy đổi lương ngày, tuần, giờ và sản phẩm trong toàn văn Nghị định; phiên bản này chưa tính các trường hợp quy đổi.",
+"Record source version, effective date, reviewer and approval before changing policies or payroll settings.":"Ghi nhận phiên bản văn bản nguồn, ngày hiệu lực, người rà soát và phê duyệt trước khi thay đổi chính sách hoặc thông số bảng lương.",
+"Check worker category and compulsory-SI eligibility under Law 41/2024/QH15, Decree 158/2025/NĐ-CP and applicable amendments.":"Kiểm tra nhóm đối tượng và điều kiện tham gia BHXH bắt buộc theo Luật 41/2024/QH15, Nghị định 158/2025/NĐ-CP và các sửa đổi áp dụng.",
+"Treat Law 53/2026/QH16 as upcoming before 1 March 2027; verify its signed text and implementing guidance for affected cases.":"Xem Luật 53/2026/QH16 là văn bản chưa có hiệu lực trước ngày 01-03-2027; kiểm tra bản đã ký và hướng dẫn thi hành cho các trường hợp liên quan.",
+"Verify the contribution base, ceilings, rates, nationality and any reduced-rate eligibility before recalculation.":"Xác minh mức lương đóng, mức trần, tỷ lệ đóng, quốc tịch và điều kiện áp dụng mức đóng giảm trước khi tính lại.",
+"Prepare synthetic tests for joiners, leavers and leave/sickness cases where relevant.":"Chuẩn bị dữ liệu kiểm thử giả lập cho trường hợp vào làm, nghỉ việc và nghỉ phép/ốm đau khi có liên quan.",
+"Confirm tax period, residency, income category and payment date.":"Xác nhận kỳ tính thuế, tình trạng cư trú, loại thu nhập và ngày chi trả.",
+"Review Law 109/2025/QH15 with Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.":"Rà soát Luật 109/2025/QH15 cùng Luật 09/2026/QH16, Văn bản hợp nhất 112/VBHN-VPQH, Nghị định 253/2026/NĐ-CP và Thông tư 87/2026/TT-BTC.",
+"Validate deductions, taxable benefits, insurance deductions and withholding method against full official texts.":"Đối chiếu các khoản giảm trừ, phúc lợi chịu thuế, khoản bảo hiểm được trừ và phương pháp khấu trừ với toàn văn chính thức.",
+"Run synthetic tests across income bands and dependant counts, then reconcile the payroll result.":"Chạy kiểm thử giả lập theo các bậc thu nhập và số người phụ thuộc, sau đó đối chiếu kết quả bảng lương.",
+"Identify the exact legal instrument and provision; verify its effective date, amendment history, implementing guidance and current official text. Record unresolved gaps and obtain HR/Payroll or Legal review before applying any interpretation.":"Xác định chính xác văn bản và điều khoản; kiểm tra ngày hiệu lực, lịch sử sửa đổi, hướng dẫn thi hành và bản chính thức hiện hành. Ghi nhận điểm chưa rõ và đề nghị HR/Payroll hoặc Legal rà soát trước khi áp dụng cách hiểu."
 };
 const VI_EN=Object.create(null);
 for(const [en,vi] of Object.entries(EN_VI)){const k=vi.trim().toLocaleLowerCase();if(!VI_EN[k])VI_EN[k]=en;}
@@ -164,6 +187,7 @@ function apply(){
 }
 function setLang(next){lang=next==="en"?"en":"vi";try{localStorage.setItem("labour-law-language",lang);}catch(_){}apply();window.dispatchEvent(new CustomEvent("app:languagechange",{detail:{language:lang}}));}
 try{lang=localStorage.getItem("labour-law-language")==="en"?"en":"vi";}catch(_){}
+window.t=tr;window.appLanguage=()=>lang;window.appCountLabel=n=>lang==="vi"?n+" văn bản":n+" legal documents";
 function init(){
  const style=document.createElement("style");style.textContent=".lang-host{position:relative}.lang-toggle{border:1px solid #b9d8d3!important;border-radius:7px!important;padding:6px 11px!important;background:#fff!important;color:#254a4b!important;font:600 12px Arial,Helvetica,sans-serif!important;cursor:pointer;white-space:nowrap}.page-head .lang-toggle{position:absolute;right:0;top:4px}.shell>nav .lang-toggle{margin-left:10px;align-self:center}.lang-toggle:focus-visible{outline:2px solid #176f70;outline-offset:2px}@media(max-width:600px){.page-head .lang-toggle{top:0;right:0;padding:5px 8px!important;font-size:11px!important}.page-head h1{padding:0 75px}}";
  document.head.appendChild(style);
@@ -172,7 +196,6 @@ function init(){
  apply();
  const observer=new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes){if(node.nodeType===3)localizeText(node);else if(node.nodeType===1)localizeElement(node);}});
  observer.observe(document.body,{childList:true,subtree:true});
- window.t=tr;window.appLanguage=()=>lang;window.appCountLabel=n=>lang==="vi"?n+" văn bản":n+" legal documents";
  window.addEventListener("app:languagechange",apply);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
