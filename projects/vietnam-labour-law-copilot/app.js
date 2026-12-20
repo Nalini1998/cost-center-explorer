@@ -37,6 +37,7 @@ function render(){
  }).sort((a,b)=>(b.issuedDate||"").localeCompare(a.issuedDate||""));
  $("sourceCount").textContent=window.appCountLabel(filtered.length);
  $("sources").replaceChildren();
+ if(window.appLanguage()==="en")add("p","English titles and summaries are provided for reference. Linked legal documents are Vietnamese originals unless a link is explicitly identified as an English translation.",$("sources")).className="meta";
  for(const r of filtered){
   const card=document.createElement("article");card.className="source-card";
   const label=statusFor(r,asOf);const badge=add("span",t(label[0]),card);badge.className="status "+label[1];
