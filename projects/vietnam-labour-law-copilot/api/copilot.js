@@ -56,10 +56,10 @@ module.exports=async(req,res)=>{
  const language=body.language==="en"?"English":"Vietnamese";
  if(!question||question.length>2000)return res.status(400).json({error:"Enter a question of up to 2,000 characters."});
  const selected=retrieve(question,asOfDate),records=selected.map((s,i)=>({
-  citation:i+1,id:s.id,title:s.title,actNumber:s.actNumber,instrumentType:s.instrumentType,
+  citation:i+1,id:s.id,title:s.title,englishTitle:s.englishTitle||null,actNumber:s.actNumber,instrumentType:s.instrumentType,
   issuedDate:s.issuedDate,effectiveDate:s.effectiveDate,endDate:s.endDate,status:status(s,asOfDate),
-  statusNote:s.statusNote,amends:s.amends||[],amendmentReferences:s.amendmentReferences||[],
-  facts:s.facts,fullTextImported:!!s.fullTextImported,officialSources:s.officialSources||[]
+  statusNote:s.statusNote,englishStatusNote:s.englishStatusNote||null,amends:s.amends||[],amendmentReferences:s.amendmentReferences||[],
+  facts:s.facts,englishFacts:s.englishFacts||[],fullTextImported:!!s.fullTextImported,officialSources:s.officialSources||[]
  }));
  const checklist=checklistFor(question),model=process.env.GEMINI_MODEL||"gemini-2.5-flash";
  const token=process.env.GEMINI_API_KEY;
@@ -71,7 +71,7 @@ module.exports=async(req,res)=>{
  "Use ONLY supplied official source records and selected verified facts; never use outside knowledge. Prefer Government legal text and cross-check with Thu Vien Phap Luat links where supplied.",
  "Never invent article numbers, clauses, legal wording, rates, thresholds or effective dates.",
  "Compute legal status against the supplied as-of date. Never apply a future-effective instrument early.",
- "Keep official legal instrument titles and source quotations in their original language. Distinguish underlying instruments, consolidated texts and implementing instruments.",
+ "Keep official legal instrument titles and source quotations in their original language when quoting them. For an English answer, use the supplied englishTitle and English summaries for readable display; identify them as English renderings, not official translations unless an English source link is explicitly provided. Distinguish underlying instruments, consolidated texts and implementing instruments.",
  "When fullTextImported is false, state that article-level conclusions require checking the complete signed text.",
  "For amendment comparisons, state only differences supported by supplied facts; otherwise list the chain and say detailed clause comparison is not supported.",
  "Cite material statements with [1], [2] matching retrieved record numbers. Provide Government and Thu Vien Phap Luat links when available.",
@@ -90,7 +90,7 @@ module.exports=async(req,res)=>{
   const result=await response.json(),answer=result.candidates?.[0]?.content?.parts?.map(p=>p.text||"").join("\n").trim();
   if(!answer)return res.status(502).json({error:"Gemini returned an empty answer.",asOfDate,sources:records,checklist});
   return res.status(200).json({aiAvailable:true,answer,asOfDate,model,
-   sources:records.map(r=>({citation:r.citation,title:r.title,actNumber:r.actNumber,status:r.status,fullTextImported:r.fullTextImported,officialSources:r.officialSources})),
+   sources:records.map(r=>({citation:r.citation,title:r.title,englishTitle:r.englishTitle,actNumber:r.actNumber,status:r.status,statusNote:r.statusNote,englishStatusNote:r.englishStatusNote,fullTextImported:r.fullTextImported,officialSources:r.officialSources})),
    checklist,reviewRequired:true,payrollWriteEnabled:false});
  }catch(error){console.error("Copilot request failed:",error?.message);return res.status(500).json({error:"Unable to process request. Please retry.",asOfDate,sources:records,checklist});}
 };
