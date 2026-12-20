@@ -210,7 +210,7 @@ function apply(){
  if(toggle){toggle.textContent=lang==="vi"?"English":"Tiếng Việt";toggle.setAttribute("aria-label",lang==="vi"?"Switch to English":"Chuyển sang tiếng Việt");}
 }
 function setLang(next){lang=next==="en"?"en":"vi";try{localStorage.setItem("labour-law-language",lang);}catch(_){}apply();window.dispatchEvent(new CustomEvent("app:languagechange",{detail:{language:lang}}));}
-try{lang=localStorage.getItem("labour-law-language")==="en"?"en":"vi";}catch(_){}
+try{const forced=new URLSearchParams(window.location.search).get("lang");lang=(forced==="en"||forced==="vi")?forced:(localStorage.getItem("labour-law-language")==="en"?"en":"vi");if(forced==="en"||forced==="vi")localStorage.setItem("labour-law-language",lang);}catch(_){}
 window.t=tr;window.appLanguage=()=>lang;window.appCountLabel=n=>lang==="vi"?n+" văn bản":n+" legal documents";
 function init(){
  const style=document.createElement("style");style.textContent=".lang-host{position:relative}.lang-toggle{border:1px solid #b9d8d3!important;border-radius:7px!important;padding:6px 11px!important;background:#fff!important;color:#254a4b!important;font:600 12px Arial,Helvetica,sans-serif!important;cursor:pointer;white-space:nowrap}.page-head .lang-toggle{position:absolute;right:0;top:4px}.shell>nav .lang-toggle{margin-left:10px;align-self:center}.lang-toggle:focus-visible{outline:2px solid #176f70;outline-offset:2px}@media(max-width:600px){.page-head .lang-toggle{top:0;right:0;padding:5px 8px!important;font-size:11px!important}.page-head h1{padding:0 75px}}";
