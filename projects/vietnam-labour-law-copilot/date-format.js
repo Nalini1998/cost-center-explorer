@@ -30,7 +30,7 @@ function initInput(el){
   else if(el.value.trim()){el.setAttribute("aria-invalid","true");el.title=lang()==="vi"?"Nhập ngày theo định dạng dd-mm-yyyy":"Enter date as dd-mmm-yy";}
   else{el.dataset.isoDate="";el.removeAttribute("aria-invalid");}
  });
- el.addEventListener("input",()=>{el.removeAttribute("aria-invalid");});
+ el.addEventListener("input",()=>{el.dataset.isoDate=parse(el.value);el.removeAttribute("aria-invalid");});
 }
 function init(){document.querySelectorAll('input[type="date"]').forEach(initInput);}
 window.dateToISO=function(el){if(!el)return"";const p=parse(el.value);return p||el.dataset.isoDate||"";};
