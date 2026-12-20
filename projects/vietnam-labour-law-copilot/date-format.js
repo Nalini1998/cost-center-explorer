@@ -3,7 +3,7 @@
 const enMonths=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function lang(){return window.appLanguage?window.appLanguage():(localStorage.getItem("labour-law-language")==="en"?"en":"vi");}
 function dateParts(iso){
- const m=String(iso||"").match(/^(\\d{4})-(\\d{2})-(\\d{2})$/);
+ const m=String(iso||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);
  return m?{y:+m[1],m:+m[2],d:+m[3]}:null;
 }
 function formatISODate(iso){
