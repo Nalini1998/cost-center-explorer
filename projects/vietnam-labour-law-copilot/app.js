@@ -55,4 +55,24 @@ function render(){
   $("sources").appendChild(card);
  }
 }
+
 window.addEventListener("app:languagechange",render);
+async function loadLegalSources(){
+ const host=$("sources");
+ try{
+  host.textContent="Loading legal documents...";
+  const response=await fetch("./data/sources.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("Legal source data HTTP "+response.status);
+  const data=await response.json();
+  if(!Array.isArray(data.sources))throw new Error("Legal source data has no sources array");
+  records=data.sources;
+  render();
+ }catch(error){
+  console.error("Legal Library load failed:",error);
+  host.replaceChildren();
+  add("p","Could not load legal source data. Please reload the page.",host);
+  add("p",String(error.message||error),host).className="meta";
+ }
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",loadLegalSources);
+else loadLegalSources();
