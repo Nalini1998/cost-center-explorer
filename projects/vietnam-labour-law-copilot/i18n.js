@@ -1,6 +1,15 @@
 (function(){
 "use strict";
 const EN_VI={
+"Official Gazette — Vietnamese legal text":"Công báo — văn bản pháp luật tiếng Việt",
+"Law Library — Vietnamese legal text/reference":"Thư viện pháp luật — văn bản/tham chiếu tiếng Việt",
+"Government legal database — Vietnamese original":"Cơ sở dữ liệu pháp luật Chính phủ — bản gốc tiếng Việt",
+"Replaced from ":"Được thay thế từ ",
+"amended by Law ":"được sửa đổi bởi Luật ",
+"Effective from ":"Hiệu lực từ ",
+"English titles and summaries are provided for reference. Linked legal documents are Vietnamese originals unless a link is explicitly identified as an English translation.":"Tiêu đề và tóm tắt tiếng Anh chỉ để tham khảo. Văn bản pháp luật được liên kết là bản gốc tiếng Việt, trừ khi ghi rõ là bản dịch tiếng Anh.",
+"35 legal documents":"35 văn bản pháp luật",
+"Search by act number or":"Tìm theo số hiệu hoặc tên văn bản",
 "Vietnam Labour Law":"Pháp luật lao động Việt Nam",
 "Legal Library":"Thư viện pháp luật",
 "Payroll Impact Agent":"Công cụ đánh giá tác động tiền lương",
