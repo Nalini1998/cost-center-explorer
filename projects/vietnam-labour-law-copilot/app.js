@@ -60,7 +60,7 @@ $("askForm").addEventListener("submit",async e=>{
   const result=await response.json();if(!response.ok)throw Error(result.error||"Không thể tra cứu.");
   pending.textContent=result.answer||t("Không có câu trả lời.");
   renderCitations(pending,result.sources);
-  if(result.checklist?.length){const list=document.createElement("ul");for(const item of result.checklist)add("li",item,list);pending.appendChild(list);}
+  if(result.checklist?.length){const list=document.createElement("ul");for(const item of result.checklist)add("li",t(item),list);pending.appendChild(list);}
  }catch(err){pending.className="bubble error";pending.textContent=t(err.message);}
  finally{$("send").disabled=false;}
 });
