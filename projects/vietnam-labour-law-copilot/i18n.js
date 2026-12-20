@@ -149,7 +149,20 @@ const EN_VI={
 "Review Law 109/2025/QH15 with Law 09/2026/QH16, Consolidated Text 112/VBHN-VPQH, Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC.":"Rà soát Luật 109/2025/QH15 cùng Luật 09/2026/QH16, Văn bản hợp nhất 112/VBHN-VPQH, Nghị định 253/2026/NĐ-CP và Thông tư 87/2026/TT-BTC.",
 "Validate deductions, taxable benefits, insurance deductions and withholding method against full official texts.":"Đối chiếu các khoản giảm trừ, phúc lợi chịu thuế, khoản bảo hiểm được trừ và phương pháp khấu trừ với toàn văn chính thức.",
 "Run synthetic tests across income bands and dependant counts, then reconcile the payroll result.":"Chạy kiểm thử giả lập theo các bậc thu nhập và số người phụ thuộc, sau đó đối chiếu kết quả bảng lương.",
-"Identify the exact legal instrument and provision; verify its effective date, amendment history, implementing guidance and current official text. Record unresolved gaps and obtain HR/Payroll or Legal review before applying any interpretation.":"Xác định chính xác văn bản và điều khoản; kiểm tra ngày hiệu lực, lịch sử sửa đổi, hướng dẫn thi hành và bản chính thức hiện hành. Ghi nhận điểm chưa rõ và đề nghị HR/Payroll hoặc Legal rà soát trước khi áp dụng cách hiểu."
+"Identify the exact legal instrument and provision; verify its effective date, amendment history, implementing guidance and current official text. Record unresolved gaps and obtain HR/Payroll or Legal review before applying any interpretation.":"Xác định chính xác văn bản và điều khoản; kiểm tra ngày hiệu lực, lịch sử sửa đổi, hướng dẫn thi hành và bản chính thức hiện hành. Ghi nhận điểm chưa rõ và đề nghị HR/Payroll hoặc Legal rà soát trước khi áp dụng cách hiểu.",
+"Vietnam PIT Calculator":"Công cụ tính thuế TNCN Việt Nam",
+"Social Insurance Contribution Calculator":"Công cụ tính mức đóng bảo hiểm xã hội",
+"← Vietnam Labour Law Copilot":"← Cổng tra cứu pháp luật lao động Việt Nam",
+"From":"Từ ngày",
+"To":"Đến ngày",
+"Chính phủ:":"Government:",
+"Thư viện pháp luật:":"Law Library:",
+"AI Gateway authentication is unavailable. The source register and draft verification checklist are shown below; no AI legal interpretation was generated.":"Không thể xác thực AI Gateway. Danh mục văn bản và danh sách kiểm tra dự thảo được hiển thị bên dưới; chưa tạo kết luận pháp lý bằng AI.",
+"AI Gateway did not return a successful response (HTTP ":"AI Gateway trả về lỗi (HTTP ",
+"Unable to process request. Please retry.":"Không thể xử lý yêu cầu. Vui lòng thử lại.",
+"Enter a question of up to 2,000 characters.":"Nhập câu hỏi tối đa 2.000 ký tự.",
+"AI provider returned an empty answer.":"Nhà cung cấp AI không trả về câu trả lời.",
+"Unable to search.":"Không thể tra cứu."
 };
 const VI_EN=Object.create(null);
 for(const [en,vi] of Object.entries(EN_VI)){const k=vi.trim().toLocaleLowerCase();if(!VI_EN[k])VI_EN[k]=en;}
