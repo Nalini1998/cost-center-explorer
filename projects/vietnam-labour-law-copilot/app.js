@@ -14,7 +14,17 @@ function statusFor(r,asOf){
  return["Còn hiệu lực theo ngày tra cứu",""];
 }
 function add(tag,value,parent){const e=document.createElement(tag);e.textContent=value;parent.appendChild(e);return e;}
-function sourceLabel(value){return String(value||"").replace(/^Chính phủ:/i,t("Chính phủ:")).replace(/^Thư viện pháp luật:/i,t("Thư viện pháp luật:"));}
+function sourceLabel(source){
+ const label=typeof source==="string"?source:String(source?.label||"");
+ if(window.appLanguage()==="en"){
+  if(source&&typeof source==="object"&&source.englishLabel)return source.englishLabel;
+  if(/^Chính phủ:/i.test(label))return "Government legal database — Vietnamese original";
+  if(/^Thư viện pháp luật:/i.test(label))return "Law Library — Vietnamese legal text/reference";
+  if(/^Công báo điện tử/i.test(label))return "Official Gazette — Vietnamese legal text";
+  return label;
+ }
+ return label.replace(/^Chính phủ:/i,t("Chính phủ:")).replace(/^Thư viện pháp luật:/i,t("Thư viện pháp luật:"));
+}
 function render(){
  const q=normalize($("search").value),kind=$("docType").value,from=window.dateToISO($("fromDate"))||defaultFrom,to=window.dateToISO($("toDate"))||defaultTo,foundation=$("showFoundation").checked,asOf=to;
  const filtered=records.filter(r=>{
@@ -30,13 +40,13 @@ function render(){
  for(const r of filtered){
   const card=document.createElement("article");card.className="source-card";
   const label=statusFor(r,asOf);const badge=add("span",t(label[0]),card);badge.className="status "+label[1];
-  add("h3",window.appLanguage()==="en"?(r.englishTitle||r.title):r.title,card);
+  add("h3",window.appLanguage()==="en"?(r.englishTitle||"English title not available"):r.title,card);
   add("div",(r.actNumber||"")+" · "+(r.issuedDate?formatISODate(r.issuedDate):t("Chưa rõ ngày ban hành"))+(r.effectiveDate?" · "+t("Hiệu lực ")+formatISODate(r.effectiveDate):""),card).className="meta";
-  add("div",r.statusNote||"",card).className="meta";
-  for(const s of (r.officialSources||[])){const a=add("a",sourceLabel(s.label),card);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";}
+  add("div",window.appLanguage()==="en"?(r.englishStatusNote||"English summary not available. See the Vietnamese original source."): (r.statusNote||""),card).className="meta";
+  for(const s of (r.officialSources||[])){const a=add("a",sourceLabel(s),card);a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";}
   if((r.facts||[]).length||r.amendmentReferences?.length||r.fullTextImported===false){
    const d=document.createElement("details"),summary=add("summary",t("Chi tiết"),d);const ul=document.createElement("ul");
-   for(const f of (r.facts||[]))add("li",f,ul);d.appendChild(ul);
+   for(const f of (window.appLanguage()==="en"?(r.englishFacts||[]):(r.facts||[])))add("li",f,ul);d.appendChild(ul);
    if(r.amendmentReferences?.length)add("p",t("Liên quan: ")+r.amendmentReferences.map(x=>x.actNumber+(x.effectiveDate?" ("+formatISODate(x.effectiveDate)+")":"")).join("; "),d);
    if(r.fullTextImported===false)add("p",t("Chưa nạp toàn văn trong thư viện; mở nguồn gốc để kiểm tra điều khoản."),d);
    card.appendChild(d);
@@ -47,7 +57,7 @@ function render(){
 function bubble(value,kind){const el=add("div",value,$("chat"));el.className="bubble "+kind;$("chat").scrollTop=$("chat").scrollHeight;return el;}
 function renderCitations(parent,list){
  if(!list?.length)return;const box=document.createElement("div");box.className="citations";
- for(const s of list){add("div","["+s.citation+"] "+(s.actNumber||s.title),box);for(const link of (s.officialSources||[])){const a=add("a",sourceLabel(link.label),box);a.href=link.url;a.target="_blank";a.rel="noopener noreferrer";}}
+ for(const s of list){add("div","["+s.citation+"] "+(s.actNumber||(window.appLanguage()==="en"?(s.englishTitle||"Legal instrument"):(s.title||"Legal instrument"))),box);for(const link of (s.officialSources||[])){const a=add("a",sourceLabel(link),box);a.href=link.url;a.target="_blank";a.rel="noopener noreferrer";}}
  parent.appendChild(box);
 }
 ["search","docType","fromDate","toDate","showFoundation"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
