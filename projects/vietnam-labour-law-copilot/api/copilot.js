@@ -61,34 +61,34 @@ module.exports=async(req,res)=>{
   statusNote:s.statusNote,amends:s.amends||[],amendmentReferences:s.amendmentReferences||[],
   facts:s.facts,fullTextImported:!!s.fullTextImported,officialSources:s.officialSources||[]
  }));
- const checklist=checklistFor(question),model=process.env.AI_GATEWAY_MODEL||"anthropic/claude-sonnet-5.5";
- const token=process.env.VERCEL_OIDC_TOKEN||process.env.AI_GATEWAY_API_KEY;
+ const checklist=checklistFor(question),model=process.env.GEMINI_MODEL||"gemini-2.5-flash";
+ const token=process.env.GEMINI_API_KEY;
  if(!token)return res.status(200).json({aiAvailable:false,asOfDate,model,
-  answer:"AI Gateway authentication is unavailable. The source register and draft verification checklist are shown below; no AI legal interpretation was generated.",
+  answer:"Gemini API key is not configured on Vercel. Source records and a verification checklist are available, but no AI legal interpretation was generated.",
   sources:records,checklist,reviewRequired:true,payrollWriteEnabled:false});
  const system=[
  "You are Vietnam Labour Law Copilot for HR, Payroll and C&B research.",
  "Use ONLY supplied official source records and selected verified facts; never use outside knowledge. Prefer Government legal text and cross-check with Thu Vien Phap Luat links where supplied.",
  "Never invent article numbers, clauses, legal wording, rates, thresholds or effective dates.",
- "Compute legal status against the supplied as-of date. Never apply a future-effective instrument early.",\n "Format dates as dd-mm-yyyy in Vietnamese or dd-mmm-yy in English. Keep official legal instrument titles and source quotations in their original language.",
- "Distinguish underlying instruments, consolidated texts and implementing instruments.",
+ "Compute legal status against the supplied as-of date. Never apply a future-effective instrument early.",
+ "Keep official legal instrument titles and source quotations in their original language. Distinguish underlying instruments, consolidated texts and implementing instruments.",
  "When fullTextImported is false, state that article-level conclusions require checking the complete signed text.",
- "For amendment comparisons, state only differences supported by the supplied facts; otherwise list the chain and say detailed clause comparison is not supported.",
- "Cite material statements with [1], [2] matching retrieved record numbers. Provide both Government and Thu Vien Phap Luat links when available.",
- "Answer strictly in "+language+" regardless of the question language. Format dates as dd-mm-yyyy in Vietnamese or dd-mmm-yy in English. Keep official legal instrument titles and source quotations in their original language. Structure: conclusion; applicable date/status; HR/payroll impact; citations; gaps; verification checklist.",
+ "For amendment comparisons, state only differences supported by supplied facts; otherwise list the chain and say detailed clause comparison is not supported.",
+ "Cite material statements with [1], [2] matching retrieved record numbers. Provide Government and Thu Vien Phap Luat links when available.",
+ "Answer strictly in "+language+". Structure: conclusion; applicable date/status; HR/payroll impact; citations; gaps; verification checklist.",
  "Research support only, not legal advice. Never instruct any system to change payroll or employee records."
  ].join(" ");
  const user="AS-OF DATE: "+asOfDate+"\nQUESTION: "+question+"\nOFFICIAL RECORDS:\n"+JSON.stringify(records,null,2)+"\nDRAFT CHECKLIST:\n"+JSON.stringify(checklist,null,2)+"\nDo not infer missing statutory detail.";
  try{
-  const response=await fetch("https://ai-gateway.vercel.sh/v1/chat/completions",{
-   method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},
-   body:JSON.stringify({model,messages:[{role:"system",content:system},{role:"user",content:user}],temperature:0.1,max_tokens:1700})
+  const response=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent?key="+encodeURIComponent(token),{
+   method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({systemInstruction:{parts:[{text:system}]},contents:[{role:"user",parts:[{text:user}]}],generationConfig:{temperature:0.1,maxOutputTokens:1700}})
   });
-  if(!response.ok)return res.status(200).json({aiAvailable:false,asOfDate,model,
-   answer:"AI Gateway did not return a successful response (HTTP "+response.status+"). No AI legal opinion was generated. Use the source records and draft checklist, then verify the signed texts.",
-   sources:records,checklist,reviewRequired:true,payrollWriteEnabled:false});
-  const result=await response.json(),answer=result.choices?.[0]?.message?.content;
-  if(!answer)return res.status(502).json({error:"AI provider returned an empty answer.",asOfDate,sources:records,checklist});
+  if(!response.ok){const detail=await response.text();console.error("Gemini API error",response.status,detail.slice(0,500));return res.status(200).json({aiAvailable:false,asOfDate,model,
+   answer:"Gemini API request failed (HTTP "+response.status+"). No AI legal interpretation was generated. Check the Vercel GEMINI_API_KEY configuration and Gemini API quota.",
+   sources:records,checklist,reviewRequired:true,payrollWriteEnabled:false});}
+  const result=await response.json(),answer=result.candidates?.[0]?.content?.parts?.map(p=>p.text||"").join("\n").trim();
+  if(!answer)return res.status(502).json({error:"Gemini returned an empty answer.",asOfDate,sources:records,checklist});
   return res.status(200).json({aiAvailable:true,answer,asOfDate,model,
    sources:records.map(r=>({citation:r.citation,title:r.title,actNumber:r.actNumber,status:r.status,fullTextImported:r.fullTextImported,officialSources:r.officialSources})),
    checklist,reviewRequired:true,payrollWriteEnabled:false});
