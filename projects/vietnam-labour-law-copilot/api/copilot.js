@@ -53,6 +53,7 @@ module.exports=async(req,res)=>{
  let body=req.body||{};if(typeof body==="string"){try{body=JSON.parse(body);}catch{return res.status(400).json({error:"Invalid JSON"});}}
  const question=String(body.question||"").trim();
  const asOfDate=/^\d{4}-\d{2}-\d{2}$/.test(String(body.asOfDate||""))?String(body.asOfDate):db.asOfDate||"2026-12-20";
+ const language=body.language==="en"?"English":"Vietnamese";
  if(!question||question.length>2000)return res.status(400).json({error:"Enter a question of up to 2,000 characters."});
  const selected=retrieve(question,asOfDate),records=selected.map((s,i)=>({
   citation:i+1,id:s.id,title:s.title,actNumber:s.actNumber,instrumentType:s.instrumentType,
@@ -74,7 +75,7 @@ module.exports=async(req,res)=>{
  "When fullTextImported is false, state that article-level conclusions require checking the complete signed text.",
  "For amendment comparisons, state only differences supported by the supplied facts; otherwise list the chain and say detailed clause comparison is not supported.",
  "Cite material statements with [1], [2] matching retrieved record numbers. Provide both Government and Thu Vien Phap Luat links when available.",
- "Answer in the user's language: conclusion; applicable date/status; HR/payroll impact; citations; gaps; verification checklist.",
+ "Answer strictly in "+language+" regardless of the question language. Format dates as dd-mm-yyyy in Vietnamese or dd-mmm-yy in English. Keep official legal instrument titles and source quotations in their original language. Structure: conclusion; applicable date/status; HR/payroll impact; citations; gaps; verification checklist.",
  "Research support only, not legal advice. Never instruct any system to change payroll or employee records."
  ].join(" ");
  const user="AS-OF DATE: "+asOfDate+"\nQUESTION: "+question+"\nOFFICIAL RECORDS:\n"+JSON.stringify(records,null,2)+"\nDRAFT CHECKLIST:\n"+JSON.stringify(checklist,null,2)+"\nDo not infer missing statutory detail.";
