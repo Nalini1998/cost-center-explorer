@@ -1,6 +1,11 @@
 (function(){
 "use strict";
 const EN_VI={
+"Over VND 100m":"Trên 100 triệu đồng",
+"Over 60m to 100m":"Trên 60 đến 100 triệu đồng",
+"Over 30m to 60m":"Trên 30 đến 60 triệu đồng",
+"Over 10m to 30m":"Trên 10 đến 30 triệu đồng",
+"Up to VND 10m":"Đến 10 triệu đồng",
 "Official Gazette — Vietnamese legal text":"Công báo — văn bản pháp luật tiếng Việt",
 "Law Library — Vietnamese legal text/reference":"Thư viện pháp luật — văn bản/tham chiếu tiếng Việt",
 "Government legal database — Vietnamese original":"Cơ sở dữ liệu pháp luật Chính phủ — bản gốc tiếng Việt",
