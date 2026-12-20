@@ -32,13 +32,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 52/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=220665&orggroupid=1&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: bản PDF Luật 52/2026/QH16",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/lao-dong-tien-luong/nguyenthituuyen/2026-12-05/luat-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-hoat-dong-chu-thap-do-va-luat-viec-lam-2026.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/lao-dong-tien-luong/nguyenthituuyen/2026-12-05/luat-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-hoat-dong-chu-thap-do-va-luat-viec-lam-2026.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Law 52/2026/QH16 — Amendments to the Labour Code and Employment Law",
+      "englishFacts": [
+        "Issued on 21 November 2026; effective from 1 March 2027.",
+        "Amends and supplements certain provisions of the Labour Code and Employment Law. Check each provision against the signed official text before changing procedures."
+      ],
+      "englishStatusNote": "Not yet effective as of 20 December 2026. Effective from 1 March 2027. Do not apply it early to payroll periods before its effective date."
     },
     {
       "id": "law-53-2026",
@@ -72,17 +80,27 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 53/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=220666&orggroupid=1&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Luật 53/2026/QH16",
-          "url": "https://m.thuvienphapluat.vn/van-ban/Bao-hiem/Luat-Bao-hiem-xa-hoi-sua-doi-2026-so-53-2026-QH16-688192.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/Bao-hiem/Luat-Bao-hiem-xa-hoi-sua-doi-2026-so-53-2026-QH16-688192.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Bản PDF Luật 53/2026/QH16",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Law 53/2026/QH16 — Amendments to the Law on Social Insurance",
+      "englishFacts": [
+        "Issued on 21 November 2026; effective from 1 March 2027.",
+        "Amends the Law on Social Insurance No. 41/2024/QH15, as amended by Laws No. 73/2025, 84/2025, 113/2025 and 142/2025.",
+        "Read together with Consolidated Text No. 19/VBHN-VPQH and check the transitional provisions."
+      ],
+      "englishStatusNote": "Not yet effective as of 20 December 2026. Effective from 1 March 2027. Do not apply before that date."
     },
     {
       "id": "decree-399-2026",
@@ -108,11 +126,13 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 399/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=220166&pageid=27160&typegroupid=4"
+          "url": "https://vanban.chinhphu.vn/?docid=220166&pageid=27160&typegroupid=4",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 399/2026/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/lao-dong-tien-luong/nghi-dinh-399-2026-nd-cp-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-731671.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/lao-dong-tien-luong/nghi-dinh-399-2026-nd-cp-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-731671.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
       ],
       "instrumentType": "Decree",
@@ -120,7 +140,14 @@
       "withinFiveYearWindow": true,
       "amends": [],
       "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
+      "lastCheckedAt": "2026-12-20",
+      "englishTitle": "Decree 399/2026/ND-CP — Regional Minimum Wages from 2027",
+      "englishFacts": [
+        "Monthly minimum wages: Region I VND 5,700,000; Region II VND 5,080,000; Region III VND 4,450,000; Region IV VND 4,040,000.",
+        "Hourly minimum wages: Region I VND 27,400; Region II VND 24,400; Region III VND 21,400; Region IV VND 19,400.",
+        "Determine the applicable region using the employer's worksite location listed in the Decree's appendix."
+      ],
+      "englishStatusNote": "Not yet effective as of 20 December 2026. Effective from 1 January 2027 and replaces Decree 293/2025/ND-CP."
     },
     {
       "id": "decree-393-2026",
@@ -151,17 +178,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 393/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=220059&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=220059&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Chính phủ: Công báo điện tử",
-          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-393-2026-nd-cp-470855/69924.htm"
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-393-2026-nd-cp-470855/69924.htm",
+          "englishLabel": "Official Gazette — Vietnamese legal text"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 393/2026/ND-CP — Foreign Workers in Vietnam",
+      "englishFacts": [
+        "Issued on 20 October 2026; effective from 5 December 2026.",
+        "Regulates the conditions and procedures for issuance, re-issuance, extension and revocation of work permits, and confirmation that a foreign worker is not subject to work-permit requirements."
+      ],
+      "englishStatusNote": "In force from 5 December 2026; replaces Decree 219/2025/ND-CP."
     },
     {
       "id": "decree-253-2026",
@@ -193,13 +229,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 253/2026/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4"
+          "url": "https://vanban.chinhphu.vn/?docid=218684&pageid=27160&typegroupid=4",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: PDF Nghị định 253/2026/NĐ-CP",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/TTTT/260702/2026.06.30_N%C4%90%20253_2026_ND-CP_Thue%20TNCN.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/TTTT/260702/2026.06.30_N%C4%90%20253_2026_ND-CP_Thue%20TNCN.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Decree 253/2026/ND-CP — Guidance on Personal Income Tax",
+      "englishFacts": [
+        "Issued on 30 June 2026; effective from 1 July 2026.",
+        "Provides detailed regulations for certain provisions of the Law on Personal Income Tax."
+      ],
+      "englishStatusNote": "Guides the Law on Personal Income Tax No. 109/2025/QH15. Read together with Law 09/2026/QH16 and Circular 87/2026/TT-BTC."
     },
     {
       "id": "circular-87-2026",
@@ -231,13 +275,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Thông tư 87/2026/TT-BTC",
-          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=218772&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: PDF Thông tư 87/2026/TT-BTC",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/2026-NVPD/thong-tu-87-2026.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/2026-NVPD/thong-tu-87-2026.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Circular 87/2026/TT-BTC — Guidance on Personal Income Tax",
+      "englishFacts": [
+        "Issued on 30 June 2026; effective from 1 July 2026.",
+        "Read together with the Law on Personal Income Tax and its corresponding implementing Decree."
+      ],
+      "englishStatusNote": "Guides the implementation of the Law on Personal Income Tax No. 109/2025/QH15 and Decree 253/2026/ND-CP."
     },
     {
       "id": "pit-consolidated-112-2026",
@@ -264,18 +316,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Văn bản hợp nhất 112/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?docid=218215&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=218215&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 112/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
       ],
       "currentStatus": "reference",
       "withinFiveYearWindow": true,
       "amends": [],
       "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
+      "lastCheckedAt": "2026-12-20",
+      "englishTitle": "Consolidated Text 112/VBHN-VPQH — Law on Personal Income Tax",
+      "englishFacts": [
+        "Issued on 20 May 2026.",
+        "The introductory section records Law 109/2025/QH15 and Law 09/2026/QH16."
+      ],
+      "englishStatusNote": "Consolidates Law 109/2025/QH15 and its amendments under Law 09/2026/QH16."
     },
     {
       "id": "law-09-2026",
@@ -301,11 +361,13 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 09/2026/QH16",
-          "url": "https://vanban.chinhphu.vn/?docid=218095&pageid=27160&typegroupid=3"
+          "url": "https://vanban.chinhphu.vn/?docid=218095&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 112/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
       ],
       "instrumentType": "Law",
@@ -313,7 +375,13 @@
       "withinFiveYearWindow": true,
       "amends": [],
       "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
+      "lastCheckedAt": "2026-12-20",
+      "englishTitle": "Law 09/2026/QH16 — Amendments to Tax Laws",
+      "englishFacts": [
+        "Issued and effective on 24 April 2026.",
+        "Listed in the introductory basis of Consolidated Text 112/VBHN-VPQH concerning the Law on Personal Income Tax."
+      ],
+      "englishStatusNote": "Amends certain provisions of the laws on Personal Income Tax, Value Added Tax, Corporate Income Tax and Special Consumption Tax. The amendments are reflected in Consolidated Text 112/VBHN-VPQH."
     },
     {
       "id": "labor-consolidated-18-2026",
@@ -347,17 +415,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Văn bản hợp nhất 18/VBHN-VPQH",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=217002&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 18/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 125/VBHN-VPQH (27/08/2025)",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Consolidated Text 18/VBHN-VPQH — Labour Code",
+      "englishFacts": [
+        "Issued on 12 February 2026.",
+        "Consolidates the Labour Code No. 45/2019/QH14 and the amending laws listed in its introductory section."
+      ],
+      "englishStatusNote": "A consolidated reference text for the Labour Code and the amending laws listed in its introduction. Law 52/2026/QH16 was issued later and takes effect on 1 March 2027; it must be checked separately."
     },
     {
       "id": "si-consolidated-19-2026",
@@ -389,13 +466,21 @@
       "officialSources": [
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Bài giới thiệu bản hợp nhất 19",
-          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/107260/van-ban-hop-nhat-luat-bao-hiem-xa-hoi-moi-nhat-2026"
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/107260/van-ban-hop-nhat-luat-bao-hiem-xa-hoi-moi-nhat-2026",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Consolidated Text 19/VBHN-VPQH — Law on Social Insurance",
+      "englishFacts": [
+        "Issued on 12 February 2026.",
+        "The introductory section records the amending Laws No. 73/2025, 84/2025, 113/2025 and 142/2025."
+      ],
+      "englishStatusNote": "Consolidates the Law on Social Insurance No. 41/2024/QH15 and the amendments listed in its introductory section. Law 53/2026/QH16 was issued after this consolidated text and takes effect on 1 March 2027."
     },
     {
       "id": "decree-356-2025",
@@ -427,13 +512,22 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 356/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=216387&pageid=27160&typegroupid=4"
+          "url": "https://vanban.chinhphu.vn/?docid=216387&pageid=27160&typegroupid=4",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: PDF Nghị định 356/2025/NĐ-CP",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/DTML/Nghi-dinh-356-2025-N%C4%90-CP.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/DTML/Nghi-dinh-356-2025-N%C4%90-CP.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Decree 356/2025/ND-CP — Guidance on the Law on Personal Data Protection",
+      "englishFacts": [
+        "Issued on 31 December 2025; effective from 1 January 2026.",
+        "Provides guidance for the implementation of the Law on Personal Data Protection No. 91/2025/QH15.",
+        "Decree 13/2023/ND-CP ceased to be effective when Decree 356 took effect."
+      ],
+      "englishStatusNote": "Effective from 1 January 2026; replaces Decree 13/2023/ND-CP."
     },
     {
       "id": "law-142-2025",
@@ -464,9 +558,16 @@
       "officialSources": [
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Rehabilitation and Bankruptcy 2025",
+      "englishFacts": [
+        "Issued on 11 December 2025; effective from 1 March 2026.",
+        "Amendments made by this Law are recorded in Consolidated Text 19/VBHN-VPQH."
+      ],
+      "englishStatusNote": "Listed as an amending instrument to the Law on Social Insurance in Consolidated Text 19/VBHN-VPQH. Its principal subject is rehabilitation and bankruptcy."
     },
     {
       "id": "law-109-2025",
@@ -504,17 +605,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 109/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216495&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216495&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Luật Thuế TNCN 2025",
-          "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-QH15-665870.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-thue-thu-nhap-ca-nhan-2025-so-109-2025-QH15-665870.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 112/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/thue-phi-le-phi/Van-ban-hop-nhat-112-VBHN-VPQH-2026-Luat-Thue-thu-nhap-ca-nhan-706726.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Personal Income Tax 2025",
+      "englishFacts": [
+        "Issued on 10 December 2025; effective from 1 July 2026, except for provisions specified to apply to the 2026 tax year.",
+        "Consolidated Text 112/VBHN-VPQH dated 20 May 2026 records amendments made to Law 109/2025/QH15 by Law 09/2026/QH16."
+      ],
+      "englishStatusNote": "Regulates employment income of resident individuals from the 2026 tax year. Amended by Law 09/2026/QH16 and consolidated in Text 112/VBHN-VPQH."
     },
     {
       "id": "law-113-2025",
@@ -546,17 +656,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật Dân số 2025",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216497&orggroupid=1&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=216497&orggroupid=1&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: PDF Luật 113/2025/QH15",
-          "url": "https://cdn.thuvienphapluat.vn/uploads/khoinghiep/2026/01/08/Lu%E1%BA%ADt-113-2025-QH15-1.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/uploads/khoinghiep/2026/01/08/Lu%E1%BA%ADt-113-2025-QH15-1.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Population 2025",
+      "englishFacts": [
+        "Issued on 10 December 2025; effective from 1 July 2026.",
+        "Recorded in Consolidated Texts 18/VBHN-VPQH and 19/VBHN-VPQH as an amending law affecting related legislation."
+      ],
+      "englishStatusNote": "Listed as an instrument amending the Labour Code and the Law on Social Insurance in the respective consolidated texts. Check the specific amending provisions before applying."
     },
     {
       "id": "law-124-2025",
@@ -587,17 +706,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 124/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?docid=216505&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=216505&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Law 124/2025/QH15",
-          "url": "https://thuvienphapluat.vn/van-ban/lao-dong-tien-luong/law-124-2025-qh15-vocational-education-694295.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/lao-dong-tien-luong/law-124-2025-qh15-vocational-education-694295.aspx",
+          "englishLabel": "Law Library: Law 124/2025/QH15"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 18/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Vocational Education 2025",
+      "englishFacts": [
+        "Issued on 10 December 2025; effective from 1 January 2026.",
+        "Linked to the Labour Code through amendments recorded in Consolidated Text 18/VBHN-VPQH."
+      ],
+      "englishStatusNote": "Listed in Consolidated Text 18/VBHN-VPQH as an instrument amending the Labour Code. Its principal subject is vocational education."
     },
     {
       "id": "decree-293-2025",
@@ -622,11 +750,13 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 293/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=215832&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=215832&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Tình trạng Nghị định 293/2025/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/nghi-dinh-2932025ndcp-ve-luong-toi-thieu-vung-con-hieu-luc-khong-khi-nao-het-hieu-luc-235567.html"
+          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/nghi-dinh-2932025ndcp-ve-luong-toi-thieu-vung-con-hieu-luc-khong-khi-nao-het-hieu-luc-235567.html",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
       ],
       "instrumentType": "Decree",
@@ -634,7 +764,13 @@
       "withinFiveYearWindow": true,
       "amends": [],
       "amendmentReferences": [],
-      "lastCheckedAt": "2026-12-20"
+      "lastCheckedAt": "2026-12-20",
+      "englishTitle": "Decree 293/2025/ND-CP — Regional Minimum Wages for 2026",
+      "englishFacts": [
+        "Region I: VND 5,310,000/month; Region II: VND 4,730,000/month; Region III: VND 4,140,000/month; Region IV: VND 3,700,000/month.",
+        "Effective from 1 January 2026 through 31 December 2026."
+      ],
+      "englishStatusNote": "Applies in 2026. Replaced from 1 January 2027 by Decree 399/2026/ND-CP."
     },
     {
       "id": "resolution-110-2025",
@@ -667,13 +803,22 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị quyết 110/2025/UBTVQH15",
-          "url": "https://vanban.chinhphu.vn/?docid=215927&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=215927&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị quyết 110/2025/UBTVQH15",
-          "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-quyet-110-2025-UBTVQH15-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-665865.aspx?anchor=dieu_2"
+          "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-quyet-110-2025-UBTVQH15-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-665865.aspx?anchor=dieu_2",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Resolution 110/2025/UBTVQH15 — Personal and Dependant Deductions",
+      "englishFacts": [
+        "Personal deduction: VND 15.5 million per month.",
+        "Deduction for each dependant: VND 6.2 million per month.",
+        "Effective and applicable from the 2026 tax year."
+      ],
+      "englishStatusNote": "Applies from the 2026 tax year."
     },
     {
       "id": "decree-274-2025",
@@ -705,13 +850,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 274/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?docid=215646&pageid=27160&typegroupid=4"
+          "url": "https://vanban.chinhphu.vn/?docid=215646&pageid=27160&typegroupid=4",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Decree 274/2025/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Decree-274-2025-ND-CP-elaboration-of-the-Law-on-Social-Insurance-evasion-of-compulsory-social-insurance-679940.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Decree-274-2025-ND-CP-elaboration-of-the-Law-on-Social-Insurance-evasion-of-compulsory-social-insurance-679940.aspx",
+          "englishLabel": "Law Library: Decree 274/2025/NĐ-CP"
         }
-      ]
+      ],
+      "englishTitle": "Decree 274/2025/ND-CP — Late Payment and Evasion of SI and UI Contributions",
+      "englishFacts": [
+        "Issued on 16 October 2025; effective from 30 November 2025.",
+        "Addresses the identification and handling of late payment and evasion of compulsory social insurance and unemployment insurance contributions."
+      ],
+      "englishStatusNote": "Provides detailed rules on late payment and evasion of compulsory social insurance and unemployment insurance contributions. Apply together with the Law on Social Insurance and the Employment Law."
     },
     {
       "id": "union-consolidated-90-2025",
@@ -740,9 +893,15 @@
       "officialSources": [
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Consolidated Text 90/VBHN-VPQH — Law on Trade Unions",
+      "englishFacts": [
+        "Issued in 2025; provides a consolidated reference to the amended Law on Trade Unions 2024."
+      ],
+      "englishStatusNote": "Consolidated text of the Law on Trade Unions and related amendments."
     },
     {
       "id": "decree-219-2025",
@@ -773,13 +932,21 @@
       "officialSources": [
         {
           "label": "Thư Viện Pháp Luật: Nghị định 219/2025/NĐ-CP",
-          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-219-2025-ND-CP-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-668418.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-219-2025-ND-CP-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-668418.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 393/2026/NĐ-CP — điều khoản thay thế",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-393-2026-ND-CP-quy-dinh-ve-nguoi-lao-dong-nuoc-ngoai-lam-viec-tai-Viet-Nam-729893.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 219/2025/ND-CP — Foreign Workers in Vietnam",
+      "englishFacts": [
+        "Issued on 7 August 2025.",
+        "Article 36 of Decree 393/2026/ND-CP provides that Decree 219 ceased to be effective from 5 December 2026."
+      ],
+      "englishStatusNote": "Ceased to be effective on 5 December 2026 and was replaced by Decree 393/2026/ND-CP."
     },
     {
       "id": "law-97-2025",
@@ -810,17 +977,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 97/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214586&pageid=27160&typegroupid=3"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214586&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: PDF Luật 97/2025/QH15",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/NTMH/02072025/luat-so-97.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/NTMH/02072025/luat-so-97.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law 97/2025/QH15 — Amendments to the Law on Trade Unions",
+      "englishFacts": [
+        "Issued on 27 June 2025; effective from 1 July 2025.",
+        "Consolidated Text 90/VBHN-VPQH (2025) records the consolidated provisions of the Law on Trade Unions."
+      ],
+      "englishStatusNote": "Amends certain provisions of the Law on Trade Unions. Read together with Consolidated Text 90/VBHN-VPQH."
     },
     {
       "id": "law-91-2025",
@@ -851,13 +1027,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 91/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?docid=214590&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=214590&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Law 91/2025/QH15 — Personal Data Protection",
-          "url": "https://m.thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx",
+          "englishLabel": "Law Library: Law 91/2025/QH15 — Personal Data Protection"
         }
-      ]
+      ],
+      "englishTitle": "Law on Personal Data Protection 2025",
+      "englishFacts": [
+        "Issued on 26 June 2025; effective from 1 January 2026.",
+        "Relevant to personal data in HR records, recruitment, timekeeping, payroll and employee benefits."
+      ],
+      "englishStatusNote": "Effective from 1 January 2026. Read together with Decree 356/2025/ND-CP."
     },
     {
       "id": "law-84-2025",
@@ -888,13 +1072,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật Thanh tra 2025",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214594&pageid=27160&typegroupid=3"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214594&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Inspection 2025",
+      "englishFacts": [
+        "Issued on 25 June 2025; effective from 1 July 2025.",
+        "Amending provisions are recorded in Consolidated Text 19/VBHN-VPQH."
+      ],
+      "englishStatusNote": "Listed as an amending law to the Law on Social Insurance in Consolidated Text 19/VBHN-VPQH. Its principal subject is inspection."
     },
     {
       "id": "decree-158-2025",
@@ -926,13 +1118,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Nghị định 158/2025/NĐ-CP",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214189&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214189&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 158/2025/ND-CP — Compulsory Social Insurance",
+      "englishFacts": [
+        "Issued on 25 June 2025; effective from 1 July 2025.",
+        "Provides detailed rules on certain aspects of compulsory social insurance."
+      ],
+      "englishStatusNote": "Guides the Law on Social Insurance No. 41/2024/QH15. Read together with subsequent amendments."
     },
     {
       "id": "law-73-2025",
@@ -963,13 +1163,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật Nhà giáo",
-          "url": "https://vanban.chinhphu.vn/?docid=214559&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=214559&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất Luật BHXH 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Teachers 2025",
+      "englishFacts": [
+        "Issued on 16 June 2025; effective from 1 January 2026.",
+        "Listed as an instrument amending the Law on Social Insurance in Consolidated Text 19/VBHN-VPQH."
+      ],
+      "englishStatusNote": "Contains amendments and supplements to certain provisions of the Law on Social Insurance. Read together with Consolidated Text 19/VBHN-VPQH."
     },
     {
       "id": "law-74-2025",
@@ -1001,13 +1209,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật Việc làm 2025",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214560&pageid=27160&typegroupid=3"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214560&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Law 74/2025/QH15 — Employment",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Law-74-2025-QH15-Employment-673744.aspx?tab=1"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Law-74-2025-QH15-Employment-673744.aspx?tab=1",
+          "englishLabel": "Law Library: Law 74/2025/QH15 — Employment"
         }
-      ]
+      ],
+      "englishTitle": "Employment Law 2025",
+      "englishFacts": [
+        "Issued on 16 June 2025; effective from 1 January 2026.",
+        "Regulates employment policies, labour market information, employment services and unemployment insurance."
+      ],
+      "englishStatusNote": "Effective from 1 January 2026. Also check its implementing instruments and related social insurance and unemployment insurance rules."
     },
     {
       "id": "law-71-2025",
@@ -1035,17 +1251,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 71/2025/QH15",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214609&pageid=27160&typegroupid=3"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=214609&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: bản PDF hợp nhất Bộ luật Lao động",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/nam-2025/luat-so-125.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/LVPD/nam-2025/luat-so-125.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 125/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-125-VBHN-VPQH-2025-Labor-Code-682303.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Digital Technology Industry 2025",
+      "englishFacts": [
+        "Issued on 14 June 2025; effective from 1 January 2026.",
+        "Consolidated Text 18/VBHN-VPQH (2026) records Law 71/2025/QH15 as an amending law to the Labour Code."
+      ],
+      "englishStatusNote": "Recorded in the introduction to Consolidated Text 18/VBHN-VPQH as a law amending and supplementing certain Labour Code provisions. Its principal subject is the digital technology industry."
     },
     {
       "id": "law-56-2024",
@@ -1076,13 +1301,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 56/2024/QH15",
-          "url": "https://vanban.chinhphu.vn/default.aspx?docid=212484&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/default.aspx?docid=212484&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Bài giới thiệu Luật 56/2024/QH15",
-          "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-so-562024qh15-luat-sua-9-luat-ke-toan-chung-khoan-co-hieu-tu-dau-nam-2025-10025.html"
+          "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/luat-so-562024qh15-luat-sua-9-luat-ke-toan-chung-khoan-co-hieu-tu-dau-nam-2025-10025.html",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law 56/2024/QH15 — Amendments to Financial and Tax Laws",
+      "englishFacts": [
+        "Issued on 29 November 2024; most provisions took effect on 1 January 2025.",
+        "This Law amends multiple laws. It is not the specialist personal income tax instrument replacing Law 109/2025/QH15."
+      ],
+      "englishStatusNote": "Amends multiple laws, including provisions related to taxation. For employment income from the 2026 tax year, also check the Law on Personal Income Tax No. 109/2025/QH15 and Consolidated Text 112/VBHN-VPQH."
     },
     {
       "id": "law-50-2024",
@@ -1117,17 +1350,25 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật Công đoàn 2024",
-          "url": "https://vanban.chinhphu.vn/?docid=212478&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=212478&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Luật Công đoàn 2024",
-          "url": "https://m.thuvienphapluat.vn/van-ban/doanh-nghiep/Luat-Cong-doan-sua-doi-445264.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/doanh-nghiep/Luat-Cong-doan-sua-doi-445264.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 90/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-90-VBHN-VPQH-2025-Luat-Cong-doan-670750.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Trade Unions 2024",
+      "englishFacts": [
+        "Regulates trade union organisation, rights and responsibilities, and the responsibilities of agencies, enterprises and employers."
+      ],
+      "englishStatusNote": "Effective from 1 July 2025; amended by Law 97/2025/QH15."
     },
     {
       "id": "decree-74-2024",
@@ -1157,13 +1398,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=210536&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=210536&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 74/2024/NĐ-CP",
-          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-74-2024-ND-CP-muc-luong-toi-thieu-lao-dong-lam-viec-theo-hop-dong-603278.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Nghi-dinh-74-2024-ND-CP-muc-luong-toi-thieu-lao-dong-lam-viec-theo-hop-dong-603278.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 74/2024/ND-CP — Regional Minimum Wages",
+      "englishFacts": [
+        "Sets monthly and hourly minimum wages for employees working under labour contracts.",
+        "Effective from 1 July 2024."
+      ],
+      "englishStatusNote": "Replaced from 1 January 2026 by Decree 293/2025/ND-CP."
     },
     {
       "id": "law-41-2024",
@@ -1218,17 +1467,26 @@
       "officialSources": [
         {
           "label": "Chính phủ: Luật 41/2024/QH15",
-          "url": "https://vanban.chinhphu.vn/?docid=211199&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=211199&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Luật BHXH 2024",
-          "url": "https://m.thuvienphapluat.vn/van-ban/bao-hiem/luat-bao-hiem-xa-hoi-2024-557190.aspx"
+          "url": "https://m.thuvienphapluat.vn/van-ban/bao-hiem/luat-bao-hiem-xa-hoi-2024-557190.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         },
         {
           "label": "Thư Viện Pháp Luật: Văn bản hợp nhất 19/VBHN-VPQH",
-          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Bao-hiem/Van-ban-hop-nhat-19-VBHN-VPQH-2026-Luat-Bao-hiem-xa-hoi-696579.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Law on Social Insurance 2024",
+      "englishFacts": [
+        "Issued on 29 June 2024; effective from 1 July 2025.",
+        "Regulates eligible participants, contribution bases, compulsory and voluntary social insurance benefits, the social insurance fund and implementation responsibilities."
+      ],
+      "englishStatusNote": "Foundational law currently used for reference, consolidated in Text 19/VBHN-VPQH (2026) and amended by the laws listed in that consolidated text. Law 53/2026/QH16 takes effect on 1 March 2027."
     },
     {
       "id": "decree-70-2023",
@@ -1259,13 +1517,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=208673&orggroupid=2&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=1&docid=208673&orggroupid=2&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 70/2023/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-70-2023-ND-CP-sua-doi-Nghi-dinh-152-2020-ND-CP-lao-dong-nuoc-ngoai-579513.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-70-2023-ND-CP-sua-doi-Nghi-dinh-152-2020-ND-CP-lao-dong-nuoc-ngoai-579513.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 70/2023/ND-CP — Amendments to Rules on Foreign Workers",
+      "englishFacts": [
+        "Issued and effective on 18 September 2023.",
+        "Concerns dossiers, conditions and procedures for issuing work permits to foreign workers."
+      ],
+      "englishStatusNote": "Amends Decree 152/2020/ND-CP. Subsequent frameworks under Decrees 219/2025 and 393/2026 later replaced the relevant rules."
     },
     {
       "id": "decree-13-2023",
@@ -1296,13 +1562,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?docid=207759&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=207759&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: bản PDF văn bản",
-          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/HT/nd-bao-ve-du-lieu-ca-nhan.pdf"
+          "url": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/HT/nd-bao-ve-du-lieu-ca-nhan.pdf",
+          "englishLabel": "Law Library — PDF of Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Decree 13/2023/ND-CP — Personal Data Protection",
+      "englishFacts": [
+        "Issued on 17 April 2023; effective from 1 July 2023.",
+        "Previous personal data protection instrument; do not use as the current basis after 31 December 2025."
+      ],
+      "englishStatusNote": "Replaced from 1 January 2026 by Decree 356/2025/ND-CP."
     },
     {
       "id": "decree-38-2022",
@@ -1332,13 +1606,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?classid=0&docid=205950&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=205950&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Nghị định 38/2022/NĐ-CP",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-38-2022-ND-CP-muc-luong-toi-thieu-nguoi-lao-dong-lam-viec-theo-hop-dong-515984.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-38-2022-ND-CP-muc-luong-toi-thieu-nguoi-lao-dong-lam-viec-theo-hop-dong-515984.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Decree 38/2022/ND-CP — Regional Minimum Wages",
+      "englishFacts": [
+        "Sets monthly and hourly minimum wages for employees working under labour contracts.",
+        "Effective from 1 July 2022; applied through 30 June 2024."
+      ],
+      "englishStatusNote": "Replaced from 1 July 2024 by Decree 74/2024/ND-CP."
     },
     {
       "id": "decree-12-2022",
@@ -1370,9 +1652,16 @@
       "officialSources": [
         {
           "label": "Chính phủ: toàn văn",
-          "url": "https://vanban.chinhphu.vn/?docid=205182&lang=vi&pageid=27160"
+          "url": "https://vanban.chinhphu.vn/?docid=205182&lang=vi&pageid=27160",
+          "englishLabel": "Government legal database — Vietnamese original"
         }
-      ]
+      ],
+      "englishTitle": "Decree 12/2022/ND-CP — Administrative Penalties for Labour and Social Insurance Violations",
+      "englishFacts": [
+        "Issued and effective on 17 January 2022.",
+        "Covers administrative violations relating to labour, social insurance and Vietnamese workers working abroad."
+      ],
+      "englishStatusNote": "Administrative penalties instrument covering labour and social insurance. Read together with any amendments and supplements still in force."
     },
     {
       "id": "labour-code-foundation-2019",
@@ -1406,13 +1695,21 @@
       "officialSources": [
         {
           "label": "Chính phủ: Bộ luật Lao động 45/2019/QH14",
-          "url": "https://chinhphu.vn/?classid=1&docid=198540&pageid=27160&typegroupid=3"
+          "url": "https://chinhphu.vn/?classid=1&docid=198540&pageid=27160&typegroupid=3",
+          "englishLabel": "Government legal database — Vietnamese original"
         },
         {
           "label": "Thư Viện Pháp Luật: Bộ luật Lao động 2019 và bản hợp nhất",
-          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx"
+          "url": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Integrated-document-18-VBHN-VPQH-2026-The-Labor-Code-699248.aspx",
+          "englishLabel": "Law Library — Vietnamese legal text/reference"
         }
-      ]
+      ],
+      "englishTitle": "Labour Code 2019 — Foundational Instrument Outside the Five-Year Window",
+      "englishFacts": [
+        "Issued on 20 November 2019; effective from 1 January 2021.",
+        "Read together with amending laws and Consolidated Text 18/VBHN-VPQH."
+      ],
+      "englishStatusNote": "Outside the 20 December 2021–20 December 2026 issue-date window. Retained as a foundational reference alongside amending laws and Consolidated Text 18/VBHN-VPQH."
     },
     {
       "id": "vietnam-law-code",
@@ -1437,16 +1734,23 @@
       "officialSources": [
         {
           "label": "Vietnam Law Code",
-          "url": "https://phapdien.moj.gov.vn/"
+          "url": "https://phapdien.moj.gov.vn/",
+          "englishLabel": "Vietnam Law Code"
         },
         {
           "label": "MOJ legal database",
-          "url": "https://vbpl.moj.gov.vn/"
+          "url": "https://vbpl.moj.gov.vn/",
+          "englishLabel": "MOJ legal database"
         }
       ],
       "instrumentType": "Reference portal",
       "currentStatus": "reference",
-      "withinFiveYearWindow": false
+      "withinFiveYearWindow": false,
+      "englishTitle": "Vietnam Law Code",
+      "englishFacts": [
+        "The Ministry of Justice announced the Vietnam Law Code as a free reference portal for valid legal documents."
+      ],
+      "englishStatusNote": "Reference and cross-checking portal; not an individual legal instrument issued within the five-year window."
     }
   ],
   "coverageNote": "Curated official metadata and selected verified facts for Vietnam HR/Payroll. Full statutory texts and complete article-level amendment history are not imported; provision-level conclusions require the signed text and its amendment chain.",
