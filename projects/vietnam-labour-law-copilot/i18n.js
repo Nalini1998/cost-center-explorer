@@ -167,6 +167,8 @@ const EN_VI={
 "Government:":"Chính phủ:",
 "Law Library:":"Thư viện pháp luật:",
 "AI Gateway authentication is unavailable. The source register and draft verification checklist are shown below; no AI legal interpretation was generated.":"Không thể xác thực AI Gateway. Danh mục văn bản và danh sách kiểm tra dự thảo được hiển thị bên dưới; chưa tạo kết luận pháp lý bằng AI.",
+"Full text has not been imported into the library; open the original source to verify provisions.":"Chưa nạp toàn văn trong thư viện; mở nguồn gốc để kiểm tra điều khoản.",
+"Unable to build review pack.":"Không thể tạo bộ hồ sơ rà soát.",
 "AI Gateway did not return a successful response (HTTP ":"AI Gateway trả về lỗi (HTTP ",
 "Unable to process request. Please retry.":"Không thể xử lý yêu cầu. Vui lòng thử lại.",
 "Enter a question of up to 2,000 characters.":"Nhập câu hỏi tối đa 2.000 ký tự.",
