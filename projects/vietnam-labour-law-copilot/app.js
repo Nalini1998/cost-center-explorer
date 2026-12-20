@@ -55,25 +55,4 @@ function render(){
   $("sources").appendChild(card);
  }
 }
-function bubble(value,kind){const el=add("div",value,$("chat"));el.className="bubble "+kind;$("chat").scrollTop=$("chat").scrollHeight;return el;}
-function renderCitations(parent,list){
- if(!list?.length)return;const box=document.createElement("div");box.className="citations";
- for(const s of list){add("div","["+s.citation+"] "+(s.actNumber||(window.appLanguage()==="en"?(s.englishTitle||"Legal instrument"):(s.title||"Legal instrument"))),box);for(const link of (s.officialSources||[])){const a=add("a",sourceLabel(link),box);a.href=link.url;a.target="_blank";a.rel="noopener noreferrer";}}
- parent.appendChild(box);
-}
-["search","docType","fromDate","toDate","showFoundation"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
-fetch("/data/sources.json").then(r=>{if(!r.ok)throw Error("Không tải được thư viện văn bản.");return r.json();}).then(j=>{records=j.sources||[];render();}).catch(e=>{$("sources").textContent=t(e.message);$("sourceCount").textContent="";});
-$("askForm").addEventListener("submit",async e=>{
- e.preventDefault();const question=$("question").value.trim();if(!question)return;
- bubble(question,"user");$("question").value="";$("send").disabled=true;
- const pending=bubble(t("Đang tra cứu văn bản..."),"assistant");
- try{
-  const response=await fetch("/api/copilot",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question,asOfDate:window.dateToISO($("toDate"))||defaultTo,language:window.appLanguage()})});
-  const result=await response.json();if(!response.ok)throw Error(result.error||"Không thể tra cứu.");
-  pending.textContent=result.answer||t("Không có câu trả lời.");
-  renderCitations(pending,result.sources);
-  if(result.checklist?.length){const list=document.createElement("ul");for(const item of result.checklist)add("li",t(item),list);pending.appendChild(list);}
- }catch(err){pending.className="bubble error";pending.textContent=t(err.message);}
- finally{$("send").disabled=false;}
-});
 window.addEventListener("app:languagechange",render);
