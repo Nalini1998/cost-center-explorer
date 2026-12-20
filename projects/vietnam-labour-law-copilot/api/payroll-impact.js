@@ -7,6 +7,7 @@ function urlFor(n){const s=sources.sources.find(x=>x.actNumber===n);return s?.of
 module.exports=async(req,res)=>{
  if(req.method!=="POST"){res.setHeader("Allow","POST");return res.status(405).json({error:"Method not allowed"});}
  let b=req.body||{};if(typeof b==="string"){try{b=JSON.parse(b);}catch{return res.status(400).json({error:"Invalid JSON"});}}
+ const language=b.language==="en"?"English":"Vietnamese";
  const region=String(b.region||"").toUpperCase();if(!["I","II","III","IV"].includes(region))return res.status(400).json({error:"Choose Region I, II, III or IV."});
  const asOfDate=/^\d{4}-\d{2}-\d{2}$/.test(String(b.asOfDate||""))?String(b.asOfDate):"2026-12-20";
  const year=asOfDate>="2027-01-01"?"2027":"2026",cur=wage["2026"][region],next=wage["2027"][region],selected=wage[year][region];
@@ -36,7 +37,7 @@ module.exports=async(req,res)=>{
  const token=process.env.VERCEL_OIDC_TOKEN||process.env.AI_GATEWAY_API_KEY,model=process.env.AI_GATEWAY_MODEL||"anthropic/claude-sonnet-5.5";
  if(token){try{
   const response=await fetch("https://ai-gateway.vercel.sh/v1/chat/completions",{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify({model,temperature:.1,max_tokens:950,messages:[
-   {role:"system",content:"You are a Vietnam HR/Payroll change impact reviewer. Use only the supplied legal facts and arithmetic. Do not invent rules or article numbers. Explain likely review areas, missing information and test cases. The selected region is user-supplied; never claim locality validation. Do not make employee-level determinations. This is a draft for human approval, not an instruction to change payroll."},
+   {role:"system",content:"You are a Vietnam HR/Payroll change impact reviewer. Answer strictly in "+language+". Format dates as dd-mm-yyyy in Vietnamese or dd-mmm-yy in English. Use only the supplied legal facts and arithmetic. Do not invent rules or article numbers. Explain likely review areas, missing information and test cases. The selected region is user-supplied; never claim locality validation. Do not make employee-level determinations. This is a draft for human approval, not an instruction to change payroll."},
    {role:"user",content:"Prepare a concise draft impact note from this data. State known facts, checks and what must not be actioned yet:\n"+JSON.stringify(result)}
   ]})});
   if(response.ok){const payload=await response.json();result.aiSummary=payload.choices?.[0]?.message?.content||null;result.aiAvailable=!!result.aiSummary;result.model=model;}
