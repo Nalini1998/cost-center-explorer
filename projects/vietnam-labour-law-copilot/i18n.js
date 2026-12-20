@@ -1,0 +1,179 @@
+(function(){
+"use strict";
+const EN_VI={
+"Vietnam Labour Law":"Pháp luật lao động Việt Nam",
+"Legal Library":"Thư viện pháp luật",
+"Payroll Impact Agent":"Công cụ đánh giá tác động tiền lương",
+"PIT Calculator":"Tính thuế TNCN",
+"Personal Income Tax":"Thuế thu nhập cá nhân",
+"Social Insurance Calculator":"Tính bảo hiểm xã hội",
+"Payroll Change":"Thay đổi tiền lương",
+"Impact Agent":"Đánh giá tác động",
+"Home":"Trang chủ",
+"HR & PAYROLL REVIEW":"RÀ SOÁT NHÂN SỰ & TIỀN LƯƠNG",
+"2026 TAX YEAR · RESIDENT EMPLOYEE":"NĂM TÍNH THUẾ 2026 · CÁ NHÂN CƯ TRÚ",
+"VIETNAM · STANDARD VIETNAMESE EMPLOYEE":"VIỆT NAM · NGƯỜI LAO ĐỘNG VIỆT NAM",
+"Estimate monthly take-home pay using the 2026 resident employment-income tax bands and family deductions.":"Ước tính lương thực nhận hằng tháng theo biểu thuế thu nhập từ tiền lương năm 2026 và các khoản giảm trừ gia cảnh.",
+"Prepare a source-backed review pack for the 2027 regional minimum-wage change. Inputs are synthetic only. The agent will not change payroll or employee records.":"Tạo bộ hồ sơ rà soát có dẫn nguồn cho thay đổi lương tối thiểu vùng năm 2027. Dữ liệu nhập chỉ mang tính giả lập. Công cụ không chỉnh sửa bảng lương hoặc hồ sơ nhân viên.",
+"Estimate employee and employer social insurance, health insurance and unemployment insurance contributions from a verified monthly contribution base.":"Ước tính mức đóng bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp của người lao động và người sử dụng lao động dựa trên mức lương tháng đã xác minh.",
+"Scenario":"Kịch bản",
+"Review date":"Ngày rà soát",
+"Worksite region":"Vùng làm việc",
+"Illustrative current monthly wage (VND)":"Mức lương tháng hiện tại (VND, giả lập)",
+"Optional synthetic amount":"Số tiền giả lập (không bắt buộc)",
+"Select the region only after confirming the actual employer worksite against the Decree 399/2026 appendix. Do not enter employee names or company data.":"Chỉ chọn vùng sau khi đối chiếu địa điểm làm việc thực tế với phụ lục Nghị định 399/2026. Không nhập tên nhân viên hoặc dữ liệu công ty.",
+"Generate review pack":"Tạo bộ hồ sơ rà soát",
+"Impact summary":"Tóm tắt tác động",
+"HR & Payroll checklist":"Danh sách rà soát HR & Payroll",
+"AI reviewer notes":"Ghi chú của AI",
+"Official source records":"Văn bản nguồn chính thức",
+"Human approval":"Phê duyệt của người rà soát",
+"This is a draft review pack. HR/Payroll and the appropriate Legal/Finance reviewer must validate the source text, worksite region, affected population and test results. Nothing is approved or written to payroll.":"Đây là bộ hồ sơ dự thảo. HR/Payroll và người rà soát phù hợp thuộc Legal/Finance cần xác minh văn bản nguồn, vùng làm việc, nhóm nhân viên bị ảnh hưởng và kết quả kiểm thử. Chưa có nội dung nào được phê duyệt hoặc ghi vào bảng lương.",
+"Reviewer":"Người rà soát",
+"Reviewer name (optional for draft)":"Tên người rà soát (không bắt buộc với bản nháp)",
+"Review status":"Trạng thái rà soát",
+"Pending — not approved":"Đang chờ — chưa phê duyệt",
+"Approved after independent review":"Đã phê duyệt sau khi rà soát độc lập",
+"Rejected — action required":"Từ chối — cần xử lý",
+"The approval selection is included only in the downloaded local review file; it is not recorded on a server.":"Lựa chọn phê duyệt chỉ được lưu trong tệp rà soát tải xuống trên thiết bị; không được ghi nhận trên máy chủ.",
+"Download review pack (.json)":"Tải bộ hồ sơ rà soát (.json)",
+"Gross monthly salary (VND)":"Lương gross hằng tháng (VND)",
+"Monthly SI/HI/UI contribution base (VND)":"Mức lương tháng đóng BHXH/BHYT/BHTN (VND)",
+"Number of registered dependants":"Số người phụ thuộc đã đăng ký",
+"Other taxable monthly adjustments (VND)":"Khoản điều chỉnh chịu thuế khác hằng tháng (VND)",
+"Assumptions: Vietnamese resident employee, full monthly tax period, standard employee insurance rates, and insured salary base independently checked for eligibility and statutory ceilings.":"Giả định: người lao động cư trú tại Việt Nam, đủ kỳ tính thuế tháng, áp dụng tỷ lệ bảo hiểm tiêu chuẩn; mức lương đóng bảo hiểm đã được kiểm tra độc lập về điều kiện và mức trần theo luật định.",
+"Calculate estimate":"Tính ước tính",
+"Estimated result":"Kết quả ước tính",
+"Tax calculation":"Tính thuế",
+"Progressive tax bands for 2026":"Biểu thuế lũy tiến năm 2026",
+"Monthly taxable portion":"Phần thu nhập tính thuế tháng",
+"Rate":"Thuế suất",
+"Estimate only, not a tax filing or payroll instruction. Excludes non-resident withholding, tax treaty issues, tax ceilings, irregular income, exempt benefits, annual bonus reconciliation and special cases. Verify current law and personal facts before use.":"Chỉ mang tính ước tính, không phải tờ khai thuế hoặc chỉ dẫn xử lý bảng lương. Chưa bao gồm khấu trừ đối với cá nhân không cư trú, hiệp định thuế, mức trần, thu nhập không thường xuyên, phúc lợi miễn thuế, quyết toán thưởng năm và trường hợp đặc biệt. Cần kiểm tra quy định hiện hành và dữ liệu thực tế trước khi sử dụng.",
+"Estimated net pay":"Lương thực nhận ước tính",
+"Estimated monthly PIT":"Thuế TNCN tháng ước tính",
+"Employee insurance (10.5%)":"Khoản bảo hiểm người lao động đóng (10,5%)",
+"Employer contribution estimate":"Ước tính khoản người sử dụng lao động đóng",
+"Gross + taxable adjustments":"Lương gross + khoản điều chỉnh chịu thuế",
+"Employee SI/HI/UI (10.5% of entered base)":"BHXH/BHYT/BHTN người lao động đóng (10,5% mức lương đã nhập)",
+"Personal deduction":"Giảm trừ bản thân",
+"Dependants deduction":"Giảm trừ người phụ thuộc",
+"Estimated taxable income":"Thu nhập tính thuế ước tính",
+"Estimated PIT":"Thuế TNCN ước tính",
+"Employer cost before other costs":"Chi phí người sử dụng lao động trước chi phí khác",
+"The calculator uses 10.5% of the contribution base entered. It does not enforce statutory ceilings or test eligibility; verify the contribution base before use.":"Công cụ áp dụng tỷ lệ 10,5% trên mức lương đóng bảo hiểm đã nhập. Công cụ không tự áp dụng mức trần hoặc kiểm tra điều kiện tham gia; cần xác minh mức lương đóng trước khi sử dụng.",
+"Monthly contribution salary base (VND)":"Mức lương tháng làm căn cứ đóng bảo hiểm (VND)",
+"Enter the lawful contribution base after applying relevant caps and eligibility rules. Standard rates shown for Vietnamese employees; foreign employees and special categories are not modeled.":"Nhập mức lương đóng bảo hiểm hợp lệ sau khi áp dụng mức trần và điều kiện tham gia liên quan. Tỷ lệ hiển thị áp dụng cho người lao động Việt Nam; chưa mô phỏng lao động nước ngoài và nhóm đặc thù.",
+"Calculate contributions":"Tính mức đóng",
+"Contribution estimate":"Ước tính mức đóng",
+"Breakdown":"Chi tiết mức đóng",
+"Contribution":"Khoản đóng",
+"Employee":"Người lao động",
+"Employer":"Người sử dụng lao động",
+"Social Insurance":"Bảo hiểm xã hội",
+"Health Insurance":"Bảo hiểm y tế",
+"Unemployment Insurance":"Bảo hiểm thất nghiệp",
+"Employee contribution":"Người lao động đóng",
+"Employer contribution":"Người sử dụng lao động đóng",
+"Total contributions":"Tổng mức đóng",
+"Employer cost (salary + employer contribution)":"Chi phí người sử dụng lao động (lương + khoản đóng)",
+"Reference rates: employee social insurance 8%, health insurance 1.5%, unemployment insurance 1%; employer social insurance 17.5% (including 0.5% occupational accident/disease), health insurance 3%, unemployment insurance 1%. This is not a determination of eligibility, salary base, ceilings or reduced-rate approval.":"Tỷ lệ tham khảo: người lao động đóng BHXH 8%, BHYT 1,5%, BHTN 1%; người sử dụng lao động đóng BHXH 17,5% (bao gồm 0,5% bảo hiểm tai nạn lao động, bệnh nghề nghiệp), BHYT 3%, BHTN 1%. Kết quả không xác định điều kiện tham gia, mức lương đóng, mức trần hoặc phê duyệt mức đóng giảm.",
+"Văn bản pháp luật":"Legal documents",
+"Tìm số hiệu hoặc nội dung":"Search by act number or content",
+"Tất cả loại văn bản":"All instrument types",
+"Luật":"Law",
+"Nghị định":"Decree",
+"Thông tư":"Circular",
+"Nghị quyết":"Resolution",
+"Văn bản hợp nhất":"Consolidated text",
+"Văn bản nền":"Foundational instrument",
+"Hiện văn bản nền":"Show foundational instruments",
+"Từ ngày":"From",
+"Đến ngày":"To",
+"Đang tải văn bản...":"Loading legal documents...",
+"Đang tra cứu văn bản...":"Searching legal documents...",
+"Gửi câu hỏi":"Ask",
+"Nhập câu hỏi về luật lao động, BHXH, PIT...":"Ask about labour law, social insurance or personal income tax...",
+"Chi tiết":"Details",
+"Liên quan: ":"Related: ",
+"Chưa rõ ngày ban hành":"Issue date unavailable",
+"Hiệu lực ":"Effective ",
+"Sắp có hiệu lực":"Upcoming",
+"Hết hiệu lực":"Expired",
+"Văn bản hợp nhất / tham chiếu":"Consolidated text / reference",
+"Đã sửa đổi / cần đối chiếu":"Amended / requires verification",
+"Chưa xác minh tình trạng":"Status not verified",
+"Còn hiệu lực theo ngày tra cứu":"In force as of selected date",
+"Chưa xác minh ngày hiệu lực":"Effective date not verified",
+"Không tải được thư viện văn bản.":"Could not load the legal library.",
+"Không thể tra cứu.":"Unable to search.",
+"Không có câu trả lời.":"No answer available.",
+"2026 RULES APPLY; 2027 RULE IS UPCOMING":"ÁP DỤNG QUY ĐỊNH NĂM 2026; QUY ĐỊNH NĂM 2027 CHƯA CÓ HIỆU LỰC",
+"DRAFT_REQUIRES_HUMAN_REVIEW":"BẢN NHÁP — CẦN NGƯỜI RÀ SOÁT",
+"Building review…":"Đang tạo bộ hồ sơ rà soát…",
+"Could not generate pack":"Không thể tạo bộ hồ sơ",
+"AI note not available. Deterministic comparison and checklist are shown; no AI conclusion was generated.":"Chưa có ghi chú AI. Hệ thống hiển thị phần so sánh và danh sách rà soát; chưa tạo kết luận AI.",
+"AI Gateway authentication unavailable; deterministic comparison and checklist remain available.":"Không xác thực được AI Gateway; vẫn có thể sử dụng phần so sánh và danh sách rà soát.",
+"Not provided":"Chưa cung cấp",
+"Applicable instrument":"Văn bản áp dụng",
+"Monthly minimum":"Mức tối thiểu tháng",
+"Hourly minimum":"Mức tối thiểu giờ",
+"Monthly increase":"Mức tăng tháng",
+"Hourly increase":"Mức tăng giờ",
+"Illustrative wage gap":"Chênh lệch lương giả lập",
+"Consolidated PIT Law":"Luật Thuế TNCN hợp nhất",
+"Official tax-band summary":"Tóm tắt biểu thuế chính thức",
+"Vietnam Social Security — contribution rates":"BHXH Việt Nam — tỷ lệ đóng",
+"Vietnam Social Security — contribution rates ↗":"BHXH Việt Nam — tỷ lệ đóng ↗",
+"Consolidated PIT Law 112/VBHN-VPQH ↗":"Luật Thuế TNCN hợp nhất 112/VBHN-VPQH ↗",
+"Official tax-band summary ↗":"Tóm tắt biểu thuế chính thức ↗",
+"Payroll Change Impact Agent":"Công cụ đánh giá tác động thay đổi tiền lương"
+};
+const VI_EN=Object.create(null);
+for(const [en,vi] of Object.entries(EN_VI)){const k=vi.trim().toLocaleLowerCase();if(!VI_EN[k])VI_EN[k]=en;}
+const key=s=>String(s).trim().replace(/\s+/g," ").toLocaleLowerCase();
+const rawText=new WeakMap(),rawAttr=new WeakMap();
+let lang="vi",toggle;
+function tr(value){
+ const k=key(value);
+ if(lang==="vi")return EN_VI[Object.keys(EN_VI).find(x=>key(x)===k)]||value;
+ if(VI_EN[k])return VI_EN[k];
+ return value;
+}
+function localizeText(node){
+ if(!rawText.has(node))rawText.set(node,node.nodeValue);
+ const original=rawText.get(node),trimmed=original.trim();
+ if(!trimmed)return;
+ const translated=tr(trimmed);
+ if(translated!==trimmed){const start=original.match(/^\s*/)[0],end=original.match(/\s*$/)[0];node.nodeValue=start+translated+end;}
+ else if(node.nodeValue!==original)node.nodeValue=original;
+}
+function localizeElement(el){
+ for(const attr of ["placeholder","title","aria-label"]){
+  if(!el.hasAttribute?.(attr))continue;
+  let saved=rawAttr.get(el);if(!saved){saved={};rawAttr.set(el,saved);}
+  if(!(attr in saved))saved[attr]=el.getAttribute(attr);
+  el.setAttribute(attr,tr(saved[attr]));
+ }
+ if(el.childNodes)for(const n of el.childNodes){if(n.nodeType===3)localizeText(n);else if(n.nodeType===1)localizeElement(n);}
+}
+function apply(){
+ document.documentElement.lang=lang;
+ const title=document.querySelector("title");if(title){if(!rawAttr.has(title))rawAttr.set(title,{text:document.title});const saved=rawAttr.get(title);document.title=lang==="vi"?(EN_VI[Object.keys(EN_VI).find(x=>key(x)===key(saved.text))]||saved.text):(VI_EN[key(saved.text)]||saved.text);}
+ localizeElement(document.body);
+ if(toggle){toggle.textContent=lang==="vi"?"English":"Tiếng Việt";toggle.setAttribute("aria-label",lang==="vi"?"Switch to English":"Chuyển sang tiếng Việt");}
+}
+function setLang(next){lang=next==="en"?"en":"vi";try{localStorage.setItem("labour-law-language",lang);}catch(_){}apply();window.dispatchEvent(new CustomEvent("app:languagechange",{detail:{language:lang}}));}
+try{lang=localStorage.getItem("labour-law-language")==="en"?"en":"vi";}catch(_){}
+function init(){
+ const style=document.createElement("style");style.textContent=".lang-host{position:relative}.lang-toggle{border:1px solid #b9d8d3!important;border-radius:7px!important;padding:6px 11px!important;background:#fff!important;color:#254a4b!important;font:600 12px Arial,Helvetica,sans-serif!important;cursor:pointer;white-space:nowrap}.page-head .lang-toggle{position:absolute;right:0;top:4px}.shell>nav .lang-toggle{margin-left:10px;align-self:center}.lang-toggle:focus-visible{outline:2px solid #176f70;outline-offset:2px}@media(max-width:600px){.page-head .lang-toggle{top:0;right:0;padding:5px 8px!important;font-size:11px!important}.page-head h1{padding:0 75px}}";
+ document.head.appendChild(style);
+ const host=document.querySelector(".page-head")||document.querySelector("main.shell nav");
+ if(host){host.classList.add("lang-host");toggle=document.createElement("button");toggle.type="button";toggle.className="lang-toggle";toggle.addEventListener("click",()=>setLang(lang==="vi"?"en":"vi"));host.appendChild(toggle);}
+ apply();
+ const observer=new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes){if(node.nodeType===3)localizeText(node);else if(node.nodeType===1)localizeElement(node);}});
+ observer.observe(document.body,{childList:true,subtree:true});
+ window.t=tr;window.appLanguage=()=>lang;window.appCountLabel=n=>lang==="vi"?n+" văn bản":n+" legal documents";
+ window.addEventListener("app:languagechange",apply);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
